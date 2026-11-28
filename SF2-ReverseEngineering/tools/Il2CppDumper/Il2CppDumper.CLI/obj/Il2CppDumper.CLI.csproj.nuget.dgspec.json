@@ -1,0 +1,134 @@
+{
+  "format": 1,
+  "restore": {
+    "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/Il2CppDumper.CLI.csproj": {}
+  },
+  "projects": {
+    "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/Il2CppDumper.CLI.csproj": {
+      "version": "3.2.1",
+      "restore": {
+        "projectUniqueName": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/Il2CppDumper.CLI.csproj",
+        "projectName": "Il2CppDumper",
+        "projectPath": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/Il2CppDumper.CLI.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/Il2CppDumper.Core.csproj": {
+                "projectPath": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/Il2CppDumper.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/root/.dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/Il2CppDumper.Core.csproj": {
+      "version": "3.2.1",
+      "restore": {
+        "projectUniqueName": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/Il2CppDumper.Core.csproj",
+        "projectName": "Il2CppDumper.Core",
+        "projectPath": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/Il2CppDumper.Core.csproj",
+        "packagesPath": "/root/.nuget/packages/",
+        "outputPath": "/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/root/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Mono.Cecil": {
+              "target": "Package",
+              "version": "[0.11.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/root/.dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
