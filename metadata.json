@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "SF2 Combat Hub",
+  "description": "Shadow Fight 2 Reverse Engineering Companion, Il2Cpp Class Inspector & Combat Arena",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
