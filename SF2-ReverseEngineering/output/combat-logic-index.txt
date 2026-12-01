@@ -1,0 +1,791 @@
+	private PerkProgressBar _ProgressBar; // 0x30
+	public const AJEILKOPHHM GiveItemPerk = 22;
+	public const AJEILKOPHHM ResetPerks = 40;
+	public const AJEILKOPHHM GivePerk = 72;
+	public const AJEILKOPHHM StoryTutorialLearnPerk = 94;
+	public const AJEILKOPHHM SetPerkAspect = 107;
+	public const AJEILKOPHHM SetDamageMod = 113;
+	public const AJEILKOPHHM RestoreOfferItemsPerks = 147;
+	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerBattle = 3;
+	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerRound = 4;
+	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerSeason = 5;
+	private const string CELIKCJKJLI = "unity/ServerPerks.xml";
+	public void SetHealthBarVisible(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+	public void ViewerDisplayDamage(string GIHPFBNPHMP) { }
+	public void ViewerStrike(ECENNHNBAME CAMAHOAFAPK, float LINBBAKAFCP, int JNFKICLFJMG, bool JHMMNIMBIKL, bool JFOKCHFLFJG, bool CPKEPNCILEN, bool JECKCMKCNCH, bool ABOGGPJGIAI) { }
+private sealed class PropertiesPerksPanel.OCJHKJCJAIO // TypeDefIndex: 117
+	public PropertiesPerksPanel <>4__this; // 0x10
+	public HEFOANCOHDC p_perk; // 0x18
+public class PropertiesPerksPanel : PerksPanel // TypeDefIndex: 118
+	private const string JJFEPHHNHBO = "PropertiesPerksPanel";
+	public const ECENNHNBAME.HLOKMMLPCKJ AnimationAttack = 2;
+	public int CalculateSize() { }
+	public const KJFPGDFNFCL.MIFHAKDMDJH EVENT_STRIKE = 7;
+public class PerkProgressBar : ProgressBar // TypeDefIndex: 193
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+public class PhasePerks : PhaseItem // TypeDefIndex: 230
+	private List<PerkItem> _Perks; // 0x48
+	private GameObject _PerksParent; // 0x50
+	private GameObject _RandomPerksParent; // 0x58
+	public PhaseWeapon WeaponPhase; // 0x60
+	public const POIJDKLHHKO Weapon = 0;
+	public const POIJDKLHHKO Armor = 1;
+	public int CalculateSize() { }
+	private bool <WriteDamage>k__BackingField; // 0x11
+	[JsonProperty("Damage")]
+	public bool WriteDamage { get; set; }
+	public bool get_WriteDamage() { }
+	public void set_WriteDamage(bool value) { }
+	private RaidDamageResultContent _RaidDamageResultContentPrefab; // 0x90
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const EBGNICNEJFJ Perks = 0;
+	public virtual void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public ResolutionImage WeaponItem; // 0xC8
+	public ResolutionImage ArmorItem; // 0xD0
+	public void ShowNotEnoughDamageHint_ForPlayer() { }
+	public const OHFNEFFMKIA StrikeEvent = 6;
+	public const OHFNEFFMKIA DamageCheckEvent = 10;
+	internal int PLNDGIALHJB(HEFOANCOHDC p_perk1, HEFOANCOHDC p_perk2) { }
+	public int CalculateSize() { }
+	public static float ReleaseSendLogChance_NuR; // 0x18
+	public static float ReleaseSendLogChance_Exc; // 0x1C
+	public static float ReleaseSendLogChance_Hack; // 0x20
+	public static float ReleaseSendLogChance_DuplicatedItems; // 0x24
+	public static float ReleaseSendLogChance_AdditionalLog; // 0x28
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const AJNNHGGLGIF.NJHOEHEJNPH RuleDamageFactor = 11;
+	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoHealthBar = 15;
+	public const AJNNHGGLGIF.NJHOEHEJNPH RulePerk = 24;
+	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoPerks = 25;
+	private LabelAlias _damage; // 0x180
+	private SFButton _damageHintButton; // 0x190
+	private Transform _damageHintMountRoot; // 0x198
+	public void ShowDamageHint() { }
+	public int CalculateSize() { }
+	public LabelAlias damageLabel; // 0x10
+	private LabelAlias _damageLabel; // 0x40
+	private float damageLabelStartY; // 0x48
+	private float damageLabelEndY; // 0x4C
+	private float damageLabelMoveDuration; // 0x50
+	public void SetHealthBarVisible(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+	public void DisplayDamage(string GIHPFBNPHMP) { }
+	public void Strike(ECENNHNBAME CAMAHOAFAPK, float LINBBAKAFCP, int ACCIHBHMFPN, bool JHMMNIMBIKL, bool JFOKCHFLFJG, bool CPKEPNCILEN, bool JECKCMKCNCH, bool ABOGGPJGIAI) { }
+	public int CalculateSize() { }
+	public const HPPDIEDAKEC SliderWeapon = 1;
+	public const HPPDIEDAKEC SliderArmor = 2;
+	public const HPPDIEDAKEC SliderPerks = 10;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const MPNLBKPJPEI TypeFirstStrike = 0;
+	public const MPNLBKPJPEI TypeCritical = 2;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const CPNHNIKFGFB.KFMAKGKGFFM DamageRejectTitle = 10693;
+	public const CPNHNIKFGFB.KFMAKGKGFFM DamageRejectText = 10694;
+public class ActivePerkItem : MonoBehaviour, IComparable<ActivePerkItem> // TypeDefIndex: 849
+	public int CompareTo(ActivePerkItem IBKIPBJJCPG) { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const MAHLPIPJBFB ShowDebugPerksButton = 2;
+	public const MAHLPIPJBFB SetPlayerAllHitsCritical = 22;
+	private string goldFirstStrikeAlias; // 0x30
+	public PKKLIJLIKGF perkStruct; // 0x10
+	internal bool LBHBEHKKCFC(HEFOANCOHDC perk) { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const EDELKOLBNDG.DAHGIJELHLL STRIKE_ZONE_HEAD = 0;
+	public const EDELKOLBNDG.DAHGIJELHLL STRIKE_ZONE_BODY = 1;
+	public const EDELKOLBNDG.DAHGIJELHLL STRIKE_ZONE_ALL = 2;
+	private StrikeThroughTextLine KALCEPKCEPP; // 0x160
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public void ShowNotEnoughDamageHint() { }
+	public const string PICJCJPLOKI = "Weapon";
+	public const string FCNPOGHBHMI = "Armor";
+	public const string IPFNGIJLEDP = "PerkReset";
+	public const IENLNOEDCFF.ACAJADECPLB WEAPONS = 5;
+	public const IENLNOEDCFF.ACAJADECPLB HEALTH = 7;
+	public const IENLNOEDCFF.ACAJADECPLB PERK = 15;
+	private PerksPanel _perksPanel; // 0x168
+	public PerksPanel OFLNKJFGLHH { get; }
+	public PerksPanel get_PerksPanel() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public void ShowPerkHintByIndex(int JJMCKHDALCF, bool DBKMEBGOHLP) { }
+	private string criticalHitsAlias; // 0x30
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	private RaidPlayerEquipmentImage _armorImg; // 0x30
+	private RaidPlayerEquipmentImage _weaponImg; // 0x40
+	public int CalculateSize() { }
+	public const JADGCGOJLJB.IMLPLLLPALI INTERVAL_ATTACK = 4;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	private PerksPanel _perksPanel; // 0xA8
+	public PerksPanel OFLNKJFGLHH { get; }
+	public PerksPanel get_PerksPanel() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+public class PerkItem : MonoBehaviour // TypeDefIndex: 1544
+	public ResolutionImage perkImage; // 0x20
+	public LabelAlias perkLabel; // 0x28
+	[Tooltip("Size which is used to calculate result font size.")]
+	private LabelAlias _DamageLabel; // 0x28
+	public int CalculateSize() { }
+public enum ActivePerkModel.HPPIGDKEJAN // TypeDefIndex: 1651
+	public const ActivePerkModel.HPPIGDKEJAN ActivePerkLeft = 0;
+	public const ActivePerkModel.HPPIGDKEJAN ActivePerkRight = 1;
+private sealed class ActivePerkModel.<>c // TypeDefIndex: 1652
+	public static readonly ActivePerkModel.<>c <>9; // 0x0
+	public static Action<ActivePerkItem> <>9__13_0; // 0x8
+	public static Action<ActivePerkItem> <>9__14_0; // 0x10
+	public static Action<ActivePerkItemContainer> <>9__14_1; // 0x18
+	internal void BEJBCPLFCPG(ActivePerkItem x) { }
+	internal void ODEMJMABDKA(ActivePerkItemContainer x) { }
+	internal void MMGBICLDKCM(ActivePerkItem x) { }
+private sealed class ActivePerkModel.PFENGGNDFDI // TypeDefIndex: 1653
+	internal bool CCGNBDIIKLM(ActivePerkItemContainer x) { }
+public class ActivePerkModel : MonoBehaviour // TypeDefIndex: 1654
+	private ActivePerkModel.HPPIGDKEJAN _align; // 0x20
+	private GameObject _activePerkItemPrefab; // 0x28
+	private GameObject _activePerkItemContainerPrefab; // 0x30
+	private List<ActivePerkItem> DOKOOFIPJGJ; // 0x50
+	private List<ActivePerkItemContainer> MHHBMNPJOOF; // 0x58
+	public void RemoveActivePerkItem(MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void DestroyAllPerkItems() { }
+	public void AddEffectPerk(MMDDDDFHOLG.DOCBHLNBECF DKAENNPDMIH, MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void AddActivePerkItem(MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void RemoveAllActivePerkItem() { }
+	public int CalculateSize() { }
+public class ActivePerkItemContainer : MonoBehaviour // TypeDefIndex: 1716
+	private List<ActivePerkItem> DOKOOFIPJGJ; // 0x38
+	public void AddActivePerk(ActivePerkItem EIKFGOCCOIE) { }
+	private void OCFPDBGAFPE(ActivePerkItem KEFILECBPMF) { }
+	public const ONEDJCACCGM.LPJPCOOMIIP Perk = 7;
+	public static void IDLABKHCAFO(JSONObject JHMENEKPIBO, string IKKKILCDMMB = "perks") { }
+	public int CalculateSize() { }
+	public PerkUI perkIcon; // 0x10
+	private GameObject _perkIconPrefab; // 0x30
+	private Transform _perkIconHolder; // 0x38
+	private readonly List<PerkUI> AHJLOHFIEGJ; // 0x48
+public class SpeedlinkStrikeMacProfile : UnityInputDeviceProfile // TypeDefIndex: 1853
+	public const JLGNBOILFLN.HJIOBMEBKOF PerkStateUpdate = 0;
+	public const JLGNBOILFLN.HJIOBMEBKOF PerkDesroyed = 1;
+	public const JLGNBOILFLN.HJIOBMEBKOF PerkChanged = 2;
+	public const JLGNBOILFLN.HJIOBMEBKOF PerkInfoChanged = 3;
+	public const JLGNBOILFLN.CFOMPHCOCOI PERK_AVAILABLE = 0;
+	public const JLGNBOILFLN.CFOMPHCOCOI PERK_UNAVAILABLE = 1;
+	public const JLGNBOILFLN.CFOMPHCOCOI PERK_SELECTED = 2;
+	public const JLGNBOILFLN.CFOMPHCOCOI PERK_LOCK = 3;
+	public const JLGNBOILFLN.LIHPLIFKLDM TYPE_PERK = 1;
+	public const JLGNBOILFLN.LIHPLIFKLDM TYPE_PERK_SELETED = 3;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+public class PerkTreeLines : MonoBehaviour // TypeDefIndex: 1902
+	private GameObject _LinesForTwoPerks; // 0x30
+	public int CalculateSize() { }
+public class StrikeThroughTextLine.NLGMBKIAOPD // TypeDefIndex: 1945
+	public StrikeThroughTextLine.NLGMBKIAOPD MOKLOIFMABD(int FEDCJPALCBN, int LCOKDKPMKIE) { }
+public class StrikeThroughTextLine : MaskableGraphic // TypeDefIndex: 1946
+	private List<StrikeThroughTextLine.NLGMBKIAOPD> <KHPCAICPJCK>k__BackingField; // 0xD8
+	private List<StrikeThroughTextLine.NLGMBKIAOPD> <IAGANEPIJNF>k__BackingField; // 0xE0
+	public List<StrikeThroughTextLine.NLGMBKIAOPD> KODGEPMEHFN { get; set; }
+	public List<StrikeThroughTextLine.NLGMBKIAOPD> KLLIBEGPHMF { get; set; }
+	public List<StrikeThroughTextLine.NLGMBKIAOPD> get_RenderedLines() { }
+	public List<StrikeThroughTextLine.NLGMBKIAOPD> get_PrototypeLines() { }
+	public static StrikeThroughTextLine Instantiate(Transform JJHEGPBBMLG) { }
+	private void HBDNLIGALLI(List<StrikeThroughTextLine.NLGMBKIAOPD> CJNHFNHJHPE) { }
+	private void PPILEILAHDI(List<StrikeThroughTextLine.NLGMBKIAOPD> CJNHFNHJHPE) { }
+	internal string PGFJPEICPMP(HEFOANCOHDC perk) { }
+	internal string MFKFCHNOEMM(PKKLIJLIKGF perk) { }
+	public const OCMLPCKBHPN.HFDKHELIKGE outcometablesforattack = 0;
+	public const OCMLPCKBHPN.HFDKHELIKGE attackTable = 3;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_HEALTH = 7;
+	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_PERK_START = 16;
+	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_PERK_COMPARISON = 17;
+public class PerkContent : MonoBehaviour // TypeDefIndex: 2012
+	public int CalculateSize() { }
+	public IEnumerator LoadWeaponImages() { }
+	public HOOAAGABMBL GetPlayerWeapon(string CDLKGCOIGNA, AMJPDLOCCNP HEHMPFLAEGE) { }
+	public int CalculateSize() { }
+	private string _AliasTotalDamage; // 0x58
+	public int CalculateSize() { }
+public class PerksController.MIJHABAAONP : UnityEvent<ProfileCell> // TypeDefIndex: 2134
+private sealed class PerksController.NGLKEAEAKEO : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 2135
+	public PerksController <>4__this; // 0x20
+	public JLGNBOILFLN p_perk; // 0x28
+public class PerksController : ItemsController // TypeDefIndex: 2136
+	private PerksController.MIJHABAAONP _OnCellSelected; // 0x40
+	public PerksController.MIJHABAAONP PGMEJIGDFIK { get; }
+	public bool get_IsAvailablePerk() { }
+	public PerkCell GetCellByPerk(JLGNBOILFLN CDEABOAKDEJ) { }
+	public PerksController.MIJHABAAONP get_OnCellSelected() { }
+	[IteratorStateMachine(typeof(PerksController.NGLKEAEAKEO))]
+	public int CalculateSize() { }
+	public const PhaseBox.HBDMHAPFEGH Weapon = 0;
+	public const PhaseBox.HBDMHAPFEGH Perks = 1;
+	private PhaseWeapon DMDMEPCFHKF { get; }
+	private PhasePerks CKADOOEDIEJ { get; }
+	public HOOAAGABMBL get_PlayerWeapon() { }
+	private PhaseWeapon GJANJPLLOPH() { }
+	private PhasePerks CJODABFPHPB() { }
+	public const NOMBKAHPOHM.GOODCKLHCDD FOREACH_LAST_CHANCE_OFFERS = 12;
+	public const GeneralPlayerInfoView.DLEOKEPCMEO AvgRoundDamage = 1;
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	private const string CMLMGPGLHDK = "<strike";
+	private const string MEEFLNGACHO = "</strike>";
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public ComboModel.IADNCANFNJH CreateComboStrike(int CJNHFNHJHPE) { }
+	public ComboModel.IADNCANFNJH CreateHeadStrike() { }
+	public void ResetComboStrike() { }
+	public ComboModel.IADNCANFNJH CreateCritical() { }
+	public ComboModel.IADNCANFNJH CreateFirstStrike() { }
+	public int CalculateSize() { }
+	private PerkContent _PerkContent; // 0x30
+	public void Refresh(PerkSubItem OLNJMPMPLOB) { }
+	public LabelButton get_PerkImproveButton() { }
+	public const JAKHNKEHNBE STEP_GO_TO_PROFILE_PERK = 14;
+	public const JAKHNKEHNBE STEP_LEARN_PERK = 15;
+public class PerksPanel.DCBCPMKGJEA : UnityEvent<bool, bool> // TypeDefIndex: 2462
+private sealed class PerksPanel.<>c // TypeDefIndex: 2463
+	public static readonly PerksPanel.<>c <>9; // 0x0
+	internal int KEGJNHDEKNM(HEFOANCOHDC p_perk1, HEFOANCOHDC p_perk2) { }
+private sealed class PerksPanel.AABMACMOENA // TypeDefIndex: 2464
+	public PerksPanel <>4__this; // 0x10
+	public PerkUI perk; // 0x18
+public class PerksPanel : MonoBehaviour // TypeDefIndex: 2465
+	protected GameObject _PerkPrefab; // 0x30
+	protected PerksPanel.DCBCPMKGJEA _OnPerkHintShowed; // 0x38
+	private readonly List<PerkUI> LLMOAIMNMHM; // 0x40
+	public PerksPanel.DCBCPMKGJEA JCGGJDKMGKJ { get; }
+	public IReadOnlyList<PerkUI> INGEFFGPJPB { get; }
+	public void ShowPerkHintByIndex(int JJMCKHDALCF, bool DBKMEBGOHLP = False, bool LCPACBDHJCH = False) { }
+	public virtual void SetPerks(List<HEFOANCOHDC> BJAHLFLBNDJ, HOOAAGABMBL IHGFKLOLPOK) { }
+	public IReadOnlyList<PerkUI> get_Perks() { }
+	public bool IsPerkHintShowed(PerkUI FLLFOOBLPLJ) { }
+	public PerksPanel.DCBCPMKGJEA get_OnPerkHintShowed() { }
+	public void ShowPerkHint(PerkUI FLLFOOBLPLJ, bool DBKMEBGOHLP = False, bool LCPACBDHJCH = False) { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public JLGNBOILFLN p_perk; // 0x28
+	private UserPerksPanel _LeftPanel; // 0xA0
+	private PerksController _PerksController; // 0xB8
+	private SFButton _PerksResetButton; // 0xF8
+	public void OnPerkResetButtonClick() { }
+	public bool CanStartImprovePerk() { }
+	public bool ImprovePerk(JLGNBOILFLN CDEABOAKDEJ) { }
+	public int CalculateSize() { }
+	private PerksLogRulesSettings <Perks>k__BackingField; // 0x38
+	[JsonProperty("Perks")]
+	public PerksLogRulesSettings Perks { get; set; }
+	public PerksLogRulesSettings get_Perks() { }
+	public void set_Perks(PerksLogRulesSettings value) { }
+public class RaidDamageResultContent : RaidEndFightBaseContent // TypeDefIndex: 2603
+	public const DNKALCKOJKC SceneShopArmor = 1;
+	public const DNKALCKOJKC SceneShopWeapon = 2;
+	public PerkUI perk; // 0x10
+	private PerksPanel _perks; // 0x28
+	private void AMKNLFPFLPK(PerkUI KNLOLPGHDEG) { }
+	public const FEEECOADFNH Profile_ResetPerks = 401;
+public class PerkSubItem : SubItem // TypeDefIndex: 2653
+	public JLGNBOILFLN get_Perk() { }
+public class WeaponPvpCell : TableViewCell // TypeDefIndex: 2685
+	private ResolutionImage _PerkIcon; // 0x48
+	private LabelAlias _DefaultWeaponLabel; // 0x50
+	public int CalculateSize() { }
+private sealed class PhaseWeapon.FJJIGIKCJNI // TypeDefIndex: 2722
+	public string weapon; // 0x10
+private sealed class PhaseWeapon.DJCPEOFGOLJ // TypeDefIndex: 2723
+public class PhaseWeapon : PhaseItem, CPFMNHBNOEN, MLIIECFHJAM // TypeDefIndex: 2724
+	public HOOAAGABMBL get_SelectedWeapon() { }
+	public void ResetToDefaultWeapon() { }
+	public HOOAAGABMBL get_ResultWeapon() { }
+public class PerkUI : MonoBehaviour, IKIHIGCOLOF // TypeDefIndex: 2747
+	public HEFOANCOHDC get_Perk() { }
+	public void set_Perk(HEFOANCOHDC CJNHFNHJHPE) { }
+	public const MGNPHCAAEIO.LGLCMNNLHMI FromPerk = 2;
+	public int CalculateSize() { }
+	private ResolutionImage _healthPic; // 0x48
+	public PerksPanel perksPanel; // 0x18
+	public PerksPanel p_perksPanel; // 0x10
+	public PerkUI perk; // 0x10
+	private Vector2 _WeaponImageSize; // 0x90
+	private Vector2 _ArmorImageSize; // 0x98
+	private void HAIAOFHBGAP(PerksPanel EODPHEMEFIP, bool MNPLAGPNGCO = True) { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+public class PerksLogRulesSettings // TypeDefIndex: 2905
+	internal float OBOLNPNGGBH(JMDPBFOCHHP.FNILDHLJBBJ.FICOAMDKLKJ container, JMDPBFOCHHP.FNILDHLJBBJ.FICOAMDKLKJ parentContainer, float parentContChance = 1) { }
+	private RectTransform _chanceContent; // 0x30
+	public void FillContainerItemChances(JMDPBFOCHHP.FNILDHLJBBJ.FICOAMDKLKJ PBDIPLHDHHD, JMDPBFOCHHP.FNILDHLJBBJ.FICOAMDKLKJ AOCJBPCEMHL, float CMPEHJEKAJB) { }
+	public const KNDEADMMCPO EndRoundTypeZeroHealth = 5;
+	public int CalculateSize() { }
+	public const NGKBNOEJLPH.FFGAJLKHNLJ SetWaitRandAttack = 1;
+	public const NGKBNOEJLPH.BKEOPPOPLAE DefenceUseCounterAttack = 2;
+	public int CalculateSize() { }
+public class UserPerksPanel : MonoBehaviour, JEIEEMKCNOJ, CPFMNHBNOEN, MLIIECFHJAM // TypeDefIndex: 3003
+	private LabelAlias _NoPerksLabel; // 0x20
+	private PerkCell KFDAGNGDHNL(PerkCell AHICPBEJIKJ) { }
+	public List<EANNACPOJFA> get_PerkContainers() { }
+	public void AddPerk(HEFOANCOHDC MNDCHBGOKMD, bool CELDNFDOLEH = True) { }
+	private PerkCell HDIADKGHLNC(PerkCell AHICPBEJIKJ) { }
+	|-UserPerksPanel.DLHMNFBGOGN<object>
+	private PerkCell COKANBDIAPH(EANNACPOJFA EOFJCNMEMNM) { }
+	public bool get_IsUserPerksExists() { }
+	private const string ALPIGGKDDPF = "FightUI.Critical";
+	private const string LFEJNKPKKDC = "FightUI.First_Strike";
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	private PropertiesPerksPanel _PropertiesPanel; // 0x30
+	public PropertiesPerksPanel MFCPHEJCNJH { get; }
+	public PropertiesPerksPanel get_PropertiesPanel() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public const ELMGFLNCPAB.CENJCOHIIJK ItemPerk = 0;
+	public int CalculateSize() { }
+	public HEFOANCOHDC perk; // 0x10
+	public IEnumerable<HEFOANCOHDC> itemPerks; // 0x18
+	public const NGOAAMJBCGI ACTION_MOD_HEALTH_CHANGE = 13;
+	public const NGOAAMJBCGI ACTION_CHANGE_ADD_DAMAGE_VALUE = 23;
+	public const NGOAAMJBCGI ACTION_MARK_PERK_AS_USED = 25;
+	public int CalculateSize() { }
+	private ResolutionImageSkew _healthBar; // 0x28
+	private string _healthBarSpriteName; // 0x50
+	private string _raidHealthBarSpriteName; // 0x58
+	private string _pvpFirst_HealthBarSpriteName; // 0x60
+	public void set_RaidHealthBarSpriteName(string CJNHFNHJHPE) { }
+	public void set_HealthBarSpriteName(string CJNHFNHJHPE) { }
+	public string get_RaidHealthBarSpriteName() { }
+	public string get_HealthBarSpriteName() { }
+	public Action<GameObject> p_onPerkClickAction; // 0x10
+	public const EPFMFHDGMCE.OKDNMACPDFA TYPE_PERK = 1;
+public class PerkCell : ProfileCell // TypeDefIndex: 3372
+	private PerkSubItem _LeftSubItem; // 0x48
+	private PerkSubItem _RightSubItem; // 0x50
+	private PerkTreeLines _PerkLines; // 0x60
+	public PerkSubItem CKMBPGEEHAJ { get; }
+	public PerkSubItem HHKGBFGOPGE { get; }
+	public PerkSubItem GetSubItemByCurrentSubItemAndLastPosition(PerkSubItem GNFENDJPCFD, CMEMKGEPJMH EHFBCDNCMDM) { }
+	public PerkSubItem get_RightSubItem() { }
+	public void ChoosePerkByName(string LMPMHKIABOM) { }
+	public PerkSubItem GetSubItemByPosition(CMEMKGEPJMH EEGKJKNENDE) { }
+	public PerkSubItem get_LeftSubItem() { }
+	private void GJNMBGMOEHH(PerkSubItem BCBJCIDEALA) { }
+	public const DPJEINFKCGA LastChance = 4;
+	public int CalculateSize() { }
+	public string perkName; // 0x10
+	public int CalculateSize() { }
+	public const KFKFNDEJLKK.PCJFAKMBHCE QUEST_EVENT_ACTIVATE_PERK = 29;
+	public const KFKFNDEJLKK.PCJFAKMBHCE QUEST_EVENT_DEACTIVATE_PERK = 30;
+	private ActivePerkModel _activePerkModel; // 0x68
+	public void ShowCritical() { }
+	public void SetHealthBarVisible(bool CJNHFNHJHPE) { }
+	public void HideActivePerkInfo(MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void ShowFirstStrike() { }
+	public void ResetActivePerk() { }
+	public void ShowActivePerkInfo(MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void AddEffectPerk(MMDDDDFHOLG.DOCBHLNBECF DKAENNPDMIH, MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+	public void ShowHeadStrike() { }
+	public void RenderActivePerkModel() { }
+	public void HideAllActivePerk() { }
+	public int CalculateSize() { }
+	public Transform PerkContainer; // 0x48
+	private Image _newPerksCircle; // 0x78
+	private Image _newPerksEllipse; // 0x80
+	private LabelAlias _newPerksLabel; // 0x88
+	public void UpdateNewPerks() { }
+	public int CalculateSize() { }
+public class SpeedlinkStrikeWinProfile : UnityInputDeviceProfile // TypeDefIndex: 3483
+	public static void BuildTailoringTables(CultureInfo culture, TailoringInfo t, ref Contraction[] contractions, ref Level2Map[] diacriticals) { }
+	private static TimeSpan TZif_CalculateTransitionOffsetFromBase(TimeSpan transitionOffset, TimeSpan timeZoneBaseUtcOffset) { }
+	private static int ToBase64_CalculateAndValidateOutputLength(int inputLength, bool insertLineBreaks) { }
+internal sealed class Gen2GcCallback : CriticalFinalizerObject // TypeDefIndex: 3697
+	internal static TimeSpan CalculateUtcOffset(DateTime time, DaylightTime daylightTimes) { }
+	internal static BindingFlags FilterPreCalculate(bool isPublic, bool isInherited, bool isStatic) { }
+	private EventHandler<FirstChanceExceptionEventArgs> FirstChanceException; // 0x70
+public sealed class Thread : CriticalFinalizerObject // TypeDefIndex: 4043
+	public static void BeginCriticalRegion() { }
+	public static void EndCriticalRegion() { }
+public sealed class ReaderWriterLock : CriticalFinalizerObject // TypeDefIndex: 4065
+internal sealed class InternalThread : CriticalFinalizerObject // TypeDefIndex: 4067
+	internal int critical_region_level; // 0xB4
+internal struct ForceAsyncAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4089
+public abstract class SafeHandle : CriticalFinalizerObject, IDisposable // TypeDefIndex: 4605
+public class FirstChanceExceptionEventArgs : EventArgs // TypeDefIndex: 4617
+public abstract class CriticalFinalizerObject // TypeDefIndex: 4624
+public struct ConfiguredValueTaskAwaitable.ConfiguredValueTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4631
+public struct ConfiguredValueTaskAwaitable.ConfiguredValueTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4633
+public interface ICriticalNotifyCompletion : INotifyCompletion // TypeDefIndex: 4644
+public struct ValueTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4661
+public struct ValueTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4662
+public struct TaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4664
+public struct TaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4665
+public struct ConfiguredTaskAwaitable.ConfiguredTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4666
+public struct ConfiguredTaskAwaitable.ConfiguredTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4668
+public struct YieldAwaitable.YieldAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4680
+	public virtual bool IsSecurityCritical { get; }
+	public virtual bool get_IsSecurityCritical() { }
+	public override bool IsSecurityCritical { get; }
+	public override bool get_IsSecurityCritical() { }
+	public override bool IsSecurityCritical { get; }
+	public override bool get_IsSecurityCritical() { }
+public abstract class FileSystemEnumerator<TResult> : CriticalFinalizerObject, IEnumerator<TResult>, IDisposable, IEnumerator // TypeDefIndex: 4920
+	public const EventLevel Critical = 1;
+	public static void YGNodeCalculateLayout(IntPtr node, float availableWidth, float availableHeight, YogaDirection parentDirection) { }
+	public void CalculateLayout(float width = NaN, float height = NaN) { }
+	private float CalculateProgressWidth(float width) { }
+	internal static Rect CalculateConservativeRect(ref Matrix4x4 matrix, Rect rect) { }
+	internal bool <CalculateHashes>b__27_0(StyleSelectorPart p) { }
+	internal void CalculateHashes() { }
+	private BitSet[] CalculateTotalFollowposForRangeNodes(BitSet firstpos, BitSet[] followpos, out BitSet posWithRangeTerminals) { }
+	private void CalculateSequenceRange(XmlSchemaSequence sequence, out Decimal minOccurs, out Decimal maxOccurs) { }
+	private void CalculateEffectiveTotalRange(XmlSchemaParticle particle, out Decimal minOccurs, out Decimal maxOccurs) { }
+	private void CalculateEffectiveTotalRange(XmlSchemaParticle particle, out Decimal minOccurs, out Decimal maxOccurs) { }
+	internal static int CalculateCaseInsensitiveHashCode(string text) { }
+	private static int CalculateRoundedInterval(double interval, bool argumentCheck = False) { }
+	private void CalculateFC(int NodeType, RegexNode node, int CurIndex) { }
+	public const X509ChainStatusFlags HasNotSupportedCriticalExtension = 134217728;
+	public void .ctor(AsnEncodedData encodedBasicConstraints, bool critical) { }
+	public void .ctor(bool certificateAuthority, bool hasPathLengthConstraint, int pathLengthConstraint, bool critical) { }
+	public void .ctor(AsnEncodedData encodedEnhancedKeyUsages, bool critical) { }
+	public void .ctor(OidCollection enhancedKeyUsages, bool critical) { }
+	private bool _critical; // 0x20
+	public bool Critical { get; set; }
+	public void .ctor(string oid, byte[] rawData, bool critical) { }
+	public bool get_Critical() { }
+	public void set_Critical(bool value) { }
+	public void .ctor(AsnEncodedData encodedKeyUsage, bool critical) { }
+	public void .ctor(X509KeyUsageFlags keyUsages, bool critical) { }
+	public void .ctor(AsnEncodedData encodedSubjectKeyIdentifier, bool critical) { }
+	public void .ctor(byte[] subjectKeyIdentifier, bool critical) { }
+	public void .ctor(string subjectKeyIdentifier, bool critical) { }
+	public void .ctor(PublicKey key, bool critical) { }
+	public void .ctor(PublicKey key, X509SubjectKeyIdentifierHashAlgorithm algorithm, bool critical) { }
+	private void CriticalFailure(string thisOrContextObject, string memberName, string message) { }
+	private byte CalculatePrecision() { }
+	public bool forceCalculateRange; // 0x38
+public class CriticalErrorDialog : MonoBehaviour // TypeDefIndex: 8563
+	private static CriticalErrorDialog CBDMFFMCJBK; // 0x0
+	public static CriticalErrorDialog NIAGALCLNIK { get; }
+	private CriticalErrorDialog GIENGNEGHPJ() { }
+	public static CriticalErrorDialog get_Instance() { }
+	private uint[] CalculateHuffmanCode() { }
+	private uint RecalculateHash(int position) { }
+private sealed class DisposableExtensions.<MonitorTriggerHealth>d__2 : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 8799
+	[IteratorStateMachine(typeof(DisposableExtensions.<MonitorTriggerHealth>d__2))]
+	private static IEnumerator MonitorTriggerHealth(ObservableDestroyTrigger trigger, GameObject targetGameObject) { }
+internal class ReactivePropertyReusablePromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IResolvePromise<T> // TypeDefIndex: 9093
+	public const ApplicationMemoryUsage Critical = 4;
+	private void SetIndicesImpl(int submesh, MeshTopology topology, IndexFormat indicesFormat, Array indices, int arrayStart, int arraySize, bool calculateBounds, int baseVertex) { }
+	[NativeMethod("RecalculateBounds")]
+	private void RecalculateBoundsImpl(MeshUpdateFlags flags) { }
+	private void SetTrianglesImpl(int submesh, IndexFormat indicesFormat, Array triangles, int trianglesArrayLength, int start, int length, bool calculateBounds, int baseVertex) { }
+	public void SetTriangles(List<int> triangles, int submesh, bool calculateBounds, int baseVertex) { }
+	public void SetTriangles(List<int> triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds = True, int baseVertex = 0) { }
+	public void RecalculateBounds() { }
+	public void RecalculateBounds(MeshUpdateFlags flags) { }
+	private void ReadPixelsImpl(Rect source, int destX, int destY, bool recalculateMipMaps) { }
+	public void ReadPixels(Rect source, int destX, int destY, bool recalculateMipMaps) { }
+	private void ReadPixelsImpl_Injected(ref Rect source, int destX, int destY, bool recalculateMipMaps) { }
+	internal static double CalculateFloatDragSensitivity(double value) { }
+	internal static double CalculateFloatDragSensitivity(double value, double minValue, double maxValue) { }
+	internal static long CalculateIntDragSensitivity(long value) { }
+	internal static ulong CalculateIntDragSensitivity(ulong value) { }
+	private static double CalculateIntDragSensitivity(double value) { }
+	internal static long CalculateIntDragSensitivity(long value, long minValue, long maxValue) { }
+	public const MeshUpdateFlags DontRecalculateBounds = 8;
+	internal int CalculateLength() { }
+	private int CalculateWriteTokenInitialDepth(JsonReader reader) { }
+	private int CalculateWriteTokenFinalDepth(JsonReader reader) { }
+	private int CalculateLevelsToComplete(JsonContainerType type) { }
+	private bool CalculatePropertyDetails(JsonProperty property, ref JsonConverter propertyConverter, JsonContainerContract containerContract, JsonProperty containerProperty, JsonReader reader, object target, out bool useExistingValue, out object currentValue, out JsonContract propertyContract, out bool gottenCurrentValue, out bool ignoredValue) { }
+	private bool CalculatePropertyValues(JsonWriter writer, object value, JsonContainerContract contract, JsonProperty member, JsonProperty property, out JsonContract memberContract, out object memberValue) { }
+	private static ProfilerMarker k_CalculateVerticesPositionMarker; // 0x30
+	public void CalculateLayoutInputHorizontal() { }
+	public void CalculateLayoutInputVertical() { }
+	private static ProfilerMarker k_CalculateVerticesPositionMarker; // 0x30
+	public void CalculateLayoutInputHorizontal() { }
+	public void CalculateLayoutInputVertical() { }
+	public override void RecalculateClipping() { }
+	public Color32 strikethroughColor; // 0xFC
+	public TMP_TextProcessingStack<Color32> strikethroughColorStack; // 0x170
+	public Color32 strikethroughColor; // 0x150
+	public int strikethroughVertexIndex; // 0x154
+	public float strikethrough; // 0x50
+	public float strikethroughThickness; // 0x54
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+	public const MarkupTag STRIKETHROUGH = 83;
+	public const MarkupTag SLASH_STRIKETHROUGH = 1628;
+	public override void RecalculateClipping() { }
+	public const FontStyles Strikethrough = 64;
+	protected Color32 m_strikethroughColor; // 0x15C
+	protected TMP_TextProcessingStack<Color32> m_strikethroughColorStack; // 0x530
+	protected virtual Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, bool isWordWrappingEnabled) { }
+	public byte strikethrough; // 0x3
+	public int CalculateSize() { }
+	|-ExtensionSet<object>.CalculateSize
+	|-ExtensionSet<__Il2CppFullySharedGenericType>.CalculateSize
+	public abstract int CalculateSize();
+	public int CalculateSize() { }
+	|-ExtensionValue<__Il2CppFullySharedGenericType>.CalculateSize
+	public int CalculateSize() { }
+	|-RepeatedExtensionValue<__Il2CppFullySharedGenericType>.CalculateSize
+	internal static int CalculateSize<T>(T value, FieldCodec<T> codec) { }
+	|-FieldCodec.WrapperCodecs.CalculateSize<int>
+	|-FieldCodec.WrapperCodecs.CalculateSize<long>
+	|-FieldCodec.WrapperCodecs.CalculateSize<object>
+	|-FieldCodec.WrapperCodecs.CalculateSize<__Il2CppFullySharedGenericType>
+	public int CalculateSizeWithTag(T value) { }
+	|-FieldCodec<Nullable<int>>.CalculateSizeWithTag
+	|-FieldCodec<Nullable<long>>.CalculateSizeWithTag
+	|-FieldCodec<bool>.CalculateSizeWithTag
+	|-FieldCodec<double>.CalculateSizeWithTag
+	|-FieldCodec<int>.CalculateSizeWithTag
+	|-FieldCodec<long>.CalculateSizeWithTag
+	|-FieldCodec<object>.CalculateSizeWithTag
+	|-FieldCodec<float>.CalculateSizeWithTag
+	|-FieldCodec<uint>.CalculateSizeWithTag
+	|-FieldCodec<ulong>.CalculateSizeWithTag
+	|-FieldCodec<__Il2CppFullySharedGenericType>.CalculateSizeWithTag
+	public abstract int CalculateSize();
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	public int CalculateSize() { }
+	|-MapField.Codec.MessageAdapter<object, object>.CalculateSize
+	|-MapField.Codec.MessageAdapter<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.CalculateSize
+	public static int CalculateSize(MapField.Codec<TKey, TValue> codec, TKey key, TValue value) { }
+	|-MapField.Codec.MessageAdapter<object, object>.CalculateSize
+	|-MapField.Codec.MessageAdapter<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.CalculateSize
+	public int CalculateSize(MapField.Codec<TKey, TValue> codec) { }
+	|-MapField<object, object>.CalculateSize
+	|-MapField<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.CalculateSize
+	public int CalculateSize(FieldCodec<T> codec) { }
+	|-RepeatedField<int>.CalculateSize
+	|-RepeatedField<long>.CalculateSize
+	|-RepeatedField<object>.CalculateSize
+	|-RepeatedField<__Il2CppFullySharedGenericType>.CalculateSize
+	private int CalculatePackedDataSize(FieldCodec<T> codec) { }
+	|-RepeatedField<int>.CalculatePackedDataSize
+	|-RepeatedField<long>.CalculatePackedDataSize
+	|-RepeatedField<object>.CalculatePackedDataSize
+	|-RepeatedField<__Il2CppFullySharedGenericType>.CalculatePackedDataSize
+	public abstract void RecalculateClipping();
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+	public abstract void RecalculateMasking();
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+	public override void CalculateLayoutInputHorizontal() { }
+	public override void CalculateLayoutInputVertical() { }
+	public override void CalculateLayoutInputHorizontal() { }
+	public override void CalculateLayoutInputVertical() { }
+	public abstract void CalculateLayoutInputHorizontal();
+	public abstract void CalculateLayoutInputVertical();
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public abstract void CalculateLayoutInputVertical();
+	public override void CalculateLayoutInputHorizontal() { }
+	public override void CalculateLayoutInputVertical() { }
+	protected bool m_ShouldRecalculateStencil; // 0xA1
+	protected bool m_ShouldRecalculate; // 0xC8
+	public virtual void RecalculateClipping() { }
+	public virtual void RecalculateMasking() { }
+	private bool m_ShouldRecalculateClipRects; // 0x40
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+	private Vector2 CalculateOffset(Vector2 delta) { }
+	internal static Vector2 InternalCalculateOffset(ref Bounds viewBounds, ref Bounds contentBounds, bool horizontal, bool vertical, ScrollRect.MovementType movementType, ref Vector2 delta) { }
+	public virtual void CalculateLayoutInputHorizontal() { }
+	public virtual void CalculateLayoutInputVertical() { }
+private class EnumeratorAsyncExtensions.EnumeratorAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12120
+public interface IAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12123
+public interface IAwaiter<T> : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12124
+private class UniTask.AsyncUnitAwaiter : IAwaiter<AsyncUnit>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12148
+private class UniTask.IsCanceledAwaiter : IAwaiter<bool>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12149
+public struct UniTask.Awaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12150
+public struct UniTask.WhenAllPromise.Awaiter<T> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12160
+public struct UniTask.WhenAllPromise.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12163
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12166
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12170
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12175
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12181
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5, T6> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12188
+public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5, T6, T7> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12196
+public struct UniTask.UnitWhenAnyPromise.Awaiter<T0> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12205
+public struct UniTask.WhenAnyPromise.Awaiter<T> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12209
+public struct UniTask.WhenAnyPromise.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12212
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12215
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12219
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12224
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12230
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12237
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5, T6> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12245
+public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5, T6, T7> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12254
+private class UniTask.IsCanceledAwaiter<T> : IAwaiter<ValueTuple<bool, T>>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12290
+public struct UniTask.Awaiter<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12291
+public struct YieldAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12293
+public struct SwitchToMainThreadAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12296
+public struct SwitchToThreadPoolAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12298
+public struct SwitchToTaskPoolAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12300
+public struct SwitchToSynchronizationContextAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12302
+public class UniTaskCompletionSource : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPromise, IResolvePromise, IRejectPromise, ICancelPromise // TypeDefIndex: 12311
+	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+public class UniTaskCompletionSource<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPromise<T>, IResolvePromise<T>, IRejectPromise, ICancelPromise // TypeDefIndex: 12312
+	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+	|-UniTaskCompletionSource<ValueTuple<bool, ValueTuple<bool, AsyncUnit>>>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<ValueTuple<bool, AsyncUnit>>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<AsyncUnit>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<bool>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<int>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<object>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<float>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<Unit>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-UniTaskCompletionSource<__Il2CppFullySharedGenericType>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+public struct UniTaskVoid.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12342
+public struct UnityAsyncExtensions.AsyncOperationAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12344
+private class UnityAsyncExtensions.AsyncOperationConfiguredAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12345
+public struct UnityAsyncExtensions.ResourceRequestAwaiter : IAwaiter<Object>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12346
+private class UnityAsyncExtensions.ResourceRequestConfiguredAwaiter : IAwaiter<Object>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12347
+private class UnityAsyncExtensions.WWWConfiguredAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12348
+public struct UnityAsyncExtensions.UnityWebRequestAsyncOperationAwaiter : IAwaiter<UnityWebRequest>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12349
+private class UnityAsyncExtensions.UnityWebRequestAsyncOperationConfiguredAwaiter : IAwaiter<UnityWebRequest>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12350
+private class UnityAsyncExtensions.JobHandleAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12351
+public class AsyncUnityEventHandler : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IDisposable, IAsyncClickEventHandler // TypeDefIndex: 12356
+	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+public class AsyncUnityEventHandler<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IDisposable, IAsyncValueChangedEventHandler<T>, IAsyncEndEditEventHandler<T> // TypeDefIndex: 12357
+	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+	|-AsyncUnityEventHandler<bool>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-AsyncUnityEventHandler<int>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-AsyncUnityEventHandler<object>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-AsyncUnityEventHandler<float>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-AsyncUnityEventHandler<Vector2>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	|-AsyncUnityEventHandler<__Il2CppFullySharedGenericType>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+	private static int CalculateSize(int size) { }
+	|-ArrayPool<CancellationTokenRegistration>.CalculateSize
+	|-ArrayPool<object>.CalculateSize
+	|-ArrayPool<UniTask>.CalculateSize
+	|-ArrayPool<__Il2CppFullySharedGenericType>.CalculateSize
+internal sealed class LazyPromise : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12416
+internal sealed class LazyPromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12417
+public abstract class ReusablePromise : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12422
+public abstract class ReusablePromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12423
+	private static int CalculateCapacity(int collectionSize, float loadFactor) { }
+	|-WeakDictionary<object, ValueTuple<int, DateTime, object>>.CalculateCapacity
+	|-WeakDictionary<object, __Il2CppFullySharedGenericType>.CalculateCapacity
+	private static ProfilerMarker k_UpdateDiacriticalMarkAdjustmentRecordsMarker; // 0x28
+	public Color32 strikethroughColor; // 0x15C
+	public int strikethroughVertexIndex; // 0x160
+	private Color32 m_StrikethroughColor; // 0x1B4
+	private TextProcessingStack<Color32> m_StrikethroughColorStack; // 0x1F8
+	protected virtual Vector2 CalculatePreferredValues(ref float fontSize, Vector2 marginSize, bool isTextAutoSizingEnabled, TextWrappingMode textWrapMode, TextGenerationSettings generationSettings, TextInfo textInfo) { }
+	public const FontStyles Strikethrough = 64;
+	public Color32 strikethroughColor; // 0xE8
+	public TextProcessingStack<Color32> strikethroughColorStack; // 0x170
+	public const MarkupTag STRIKETHROUGH = 83;
+	public const MarkupTag SLASH_STRIKETHROUGH = 1628;
+	public byte strikethrough; // 0x3
+	public const BMCMPFOAIFG FileDamaged = 10;
+	private static byte[] CalculateS(byte[] r, byte[] k, byte[] s) { }
+	public byte[] CalculatedMac; // 0x60
+	private bool _crcCalculated; // 0xC4
+	internal static bool CalculateScaledTextureRects(Rect position, ScaleMode scaleMode, float imageAspect, ref Rect outScreenRect, ref Rect outSourceRect) { }
+	protected bool extnCritical; // 0x18
+	public bool Critical { get; }
+	public bool get_Critical() { }
+	private bool VerifySignature(PKCS7.SignedData sd, byte[] calculatedMessageDigest, HashAlgorithm ha) { }
+	public static string CalculateCodeChallenge(string codeVerifier, UniWebViewAuthenticationPKCE method) { }
+	public const UniWebViewLogger.Level Critical = 80;
+	public void Critical(string message) { }
+	[NativeName("strikethroughOffset")]
+	private float m_StrikethroughOffset; // 0x54
+	[NativeName("strikethroughThickness")]
+	private float m_StrikethroughThickness; // 0x58
+	public float strikethroughOffset { get; set; }
+	public float strikethroughThickness { set; }
+	public float get_strikethroughOffset() { }
+	public void set_strikethroughOffset(float value) { }
+	public void set_strikethroughThickness(float value) { }
+	private bool requireRecalculatePar; // 0x60
+	protected bool RequireRecalculatePar { set; }
+	protected void set_RequireRecalculatePar(bool value) { }
+	protected void RecalculateTreePar() { }
+	private long CalculateListEncodeFieldBytesAndOffset(Stream xdata, long start) { }
+	public int CalculateSize() { }
