@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Command-line version of Il2CppDumper GUI by AndnixSH. This is the fork of Il2CppD" +
     "umper by Perfare")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("3.2.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("3.2.1+526f7c13cbc33fc7f738e3935a8c4d8085912a8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("3.2.1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Il2CppDumper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Il2CppDumper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("3.2.1.0")]

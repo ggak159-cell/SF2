@@ -1,0 +1,67 @@
+375:private sealed class EndFightScreen.<>c // TypeDefIndex: 8
+394:public class EndFightScreen : MonoBehaviour, HAFLPBGEGCI // TypeDefIndex: 9
+2698:public class PreFight.JNJIBDGLBPC : UnityEvent<ViewerFight.GHOHIFCGFBO> // TypeDefIndex: 82
+2707:public class PreFight : UIModule // TypeDefIndex: 83
+9246:public class HitsLogRulesSettings // TypeDefIndex: 245
+9985:public class EndRaidRoundFightScreen : EndRaidFightScreenBase // TypeDefIndex: 272
+10710:public class FightScene : Scene<FightScene> // TypeDefIndex: 292
+13498:public class BattleButton : ResolutionButton // TypeDefIndex: 364
+16018:public class PhaseCharacter : PhaseItem // TypeDefIndex: 431
+16398:private sealed class ProgressBarDojoBattlePass.JOLHFHDFBLG // TypeDefIndex: 447
+16413:public class ProgressBarDojoBattlePass : MonoBehaviour // TypeDefIndex: 448
+19033:private sealed class BattlePassPanel.<>c // TypeDefIndex: 515
+19056:public class BattlePassPanel : MonoBehaviour, LEPEFNKEJBC // TypeDefIndex: 516
+20988:public class RaidFightTextContent : RaidEndFightBaseContent // TypeDefIndex: 559
+23174:private sealed class ViewerFight.BGKPLGELAHC // TypeDefIndex: 606
+23189:public class ViewerFight : SFMonoBehaviour<object> // TypeDefIndex: 607
+24364:public class RaidFightTimeoutContent : RaidEndFightBaseContent // TypeDefIndex: 629
+33015:public class EndPvpFightScreen : MonoBehaviour, HAFLPBGEGCI // TypeDefIndex: 828
+33246:public class IndicatorFight : SFMonoBehaviour<object> // TypeDefIndex: 837
+36211:private sealed class EndFightContent.<>c // TypeDefIndex: 914
+36231:private sealed class EndFightContent.HLKCLCJPLIL : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 915
+36269:public class EndFightContent : MonoBehaviour // TypeDefIndex: 916
+37172:public class ScreenFight.DMDCILOEFAN // TypeDefIndex: 939
+37186:public class ScreenFight.NBAJOLBLMOD : UnityEvent<JLBCMPFKHEI> // TypeDefIndex: 940
+37195:public class ScreenFight : MonoBehaviour // TypeDefIndex: 941
+41808:public class RaidFinalFightChestContent : RaidEndFightBaseContent // TypeDefIndex: 1055
+49478:private sealed class EndPvpFightContent.BONDAAJKAHB : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 1218
+49516:public class EndPvpFightContent : MonoBehaviour // TypeDefIndex: 1219
+50616:public class BattleRaidCell : BaseScrollItem // TypeDefIndex: 1240
+64508:public class EndRaidFinalFightScreen : EndRaidFightScreenBase // TypeDefIndex: 1633
+65372:private sealed class BattleRaidSlider.<>c // TypeDefIndex: 1660
+65391:public class BattleRaidSlider : MonoBehaviour // TypeDefIndex: 1661
+71064:public class BattlePrize : MonoBehaviour // TypeDefIndex: 1809
+79856:private sealed class CharacterSelectModule.FFPLKABOEHN : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 2030
+79896:public class CharacterSelectModule : SelectModule // TypeDefIndex: 2031
+80267:public class UnityKeyCodeComboSource : InputControlSource // TypeDefIndex: 2040
+80285:public class RaidFinalFightRatingContent : RaidEndFightBaseContent // TypeDefIndex: 2041
+80884:public class RaidFinalFightCurrencyContent : RaidEndFightBaseContent // TypeDefIndex: 2059
+82311:public class BattlePassRewardCell : BaseRewardCell // TypeDefIndex: 2098
+92100:public class ComboModel.LNFENBCODDP // TypeDefIndex: 2366
+92113:public class ComboModel.IADNCANFNJH // TypeDefIndex: 2367
+92131:private sealed class ComboModel.<>c // TypeDefIndex: 2368
+92154:public class ComboModel : SFMonoBehaviour<ComboModel.LNFENBCODDP> // TypeDefIndex: 2369
+99409:private sealed class BattlePrizeElement.<>c // TypeDefIndex: 2561
+99428:public class BattlePrizeElement : MonoBehaviour // TypeDefIndex: 2562
+100983:public class RaidDamageResultContent : RaidEndFightBaseContent // TypeDefIndex: 2603
+102907:public class FightHintController : UIModule // TypeDefIndex: 2658
+104222:public class ProgressBarBattlePass : MonoBehaviour // TypeDefIndex: 2690
+109094:public class RaidInfoBattlePassRewards : MonoBehaviour // TypeDefIndex: 2790
+109222:public class InfoBattle : UIModule // TypeDefIndex: 2796
+109354:public class RaidEndFightBaseContent : MonoBehaviour // TypeDefIndex: 2797
+118869:public class ComboItem : MonoBehaviour // TypeDefIndex: 3023
+123435:public abstract class EndRaidFightScreenBase : MonoBehaviour, HAFLPBGEGCI // TypeDefIndex: 3163
+130006:public class RaidBattleChatViewController : ChatSFViewController // TypeDefIndex: 3308
+131786:public class FightHolder : MonoBehaviour // TypeDefIndex: 3358
+422936:public abstract class XmlCharacterData : XmlLinkedNode // TypeDefIndex: 6468
+425292:public class XmlSignificantWhitespace : XmlCharacterData // TypeDefIndex: 6498
+425448:public class XmlWhitespace : XmlCharacterData // TypeDefIndex: 6501
+427776:public abstract class XPathItem // TypeDefIndex: 6563
+440696:public class XmlSchemaWhiteSpaceFacet : XmlSchemaFacet // TypeDefIndex: 6880
+506396:internal class CharacterAnalyzer<TBuffer> // TypeDefIndex: 8504
+624317:public class TMP_Character : TMP_TextElement // TypeDefIndex: 11242
+628871:public class TMP_SpriteCharacter : TMP_TextElement // TypeDefIndex: 11336
+692857:public class Character : TextElement // TypeDefIndex: 12439
+693938:public class SpriteCharacter : TextElement // TypeDefIndex: 12460
+795155:public class ControllerColliderHit // TypeDefIndex: 15234
+795575:public class CharacterController : Collider // TypeDefIndex: 15244

@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Il2CppDumper core used by Il2CppDumper GUI and CLI. This is the fork of Il2CppDum" +
     "per by Perfare")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("3.2.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("3.2.1+526f7c13cbc33fc7f738e3935a8c4d8085912a8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("3.2.1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Il2CppDumper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Il2CppDumper.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("3.2.1.0")]

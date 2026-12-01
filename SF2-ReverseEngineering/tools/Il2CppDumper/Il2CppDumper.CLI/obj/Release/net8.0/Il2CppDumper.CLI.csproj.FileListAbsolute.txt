@@ -23,7 +23,6 @@
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDumper.CLI.AssemblyInfoInputs.cache
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDumper.CLI.AssemblyInfo.cs
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDumper.CLI.csproj.CoreCompileInputs.cache
-/app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDumper.CLI.sourcelink.json
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDu.F7655BCA.Up2Date
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/Il2CppDumper.dll
 /app/applet/SF2-ReverseEngineering/tools/Il2CppDumper/Il2CppDumper.CLI/obj/Release/net8.0/refint/Il2CppDumper.dll

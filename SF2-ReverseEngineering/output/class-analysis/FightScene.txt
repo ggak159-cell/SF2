@@ -1,0 +1,241 @@
+public class FightScene : Scene<FightScene> // TypeDefIndex: 292
+{
+	// Fields
+	private FCJBEKHDLAF NAKHBIFKBGK; // 0x90
+	private PreFight JLJCNEPAFAO; // 0x98
+
+	// Properties
+	public static bool OIKFIINDBCH { get; }
+	public override DBMPKPJGIPI MIBMHBHOOGH { get; }
+	public FCJBEKHDLAF MBHHHJJFINE { get; }
+
+	// Methods
+
+	// RVA: 0x3237214 Offset: 0x3233214 VA: 0x3237214 Slot: 11
+	public override DBMPKPJGIPI get_SceneId() { }
+
+	// RVA: 0x323721C Offset: 0x323321C VA: 0x323721C
+	public void SetRenderLayerMask(byte[] CLNMDFIMKAK) { }
+
+	// RVA: 0x3237250 Offset: 0x3233250 VA: 0x3237250
+	public void RestartFight() { }
+
+	// RVA: 0x3237268 Offset: 0x3233268 VA: 0x3237268
+	private void FixedUpdate() { }
+
+	// RVA: 0x323727C Offset: 0x323327C VA: 0x323727C
+	public void CreateFight(AFFHKININGD FBFPLEFCDOK, PJKHAJKEHEL HGEDEAAHJHN, List<PJKHAJKEHEL> ADKCCEDHHGO) { }
+
+	// RVA: 0x32373C4 Offset: 0x32333C4 VA: 0x32373C4 Slot: 9
+	protected override void GIENGNEGHPJ(object IMMNELPBGIF) { }
+
+	// RVA: 0x323741C Offset: 0x323341C VA: 0x323741C
+	public FCJBEKHDLAF get_Fight() { }
+
+	// RVA: 0x3237424 Offset: 0x3233424 VA: 0x3237424
+	public void RandomizeObscuredVars() { }
+
+	// RVA: 0x3237438 Offset: 0x3233438 VA: 0x3237438
+	public void .ctor() { }
+
+	// RVA: 0x3237480 Offset: 0x3233480 VA: 0x3237480 Slot: 12
+	protected override void CLNAOMIIBLH() { }
+
+	// RVA: 0x32374E4 Offset: 0x32334E4 VA: 0x32374E4
+	public void StartFight() { }
+
+	// RVA: 0x323751C Offset: 0x323351C VA: 0x323751C
+	public static bool get_IsRealFightScene() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class JKGLCCGGPBJ.FNLLMMMNOPE // TypeDefIndex: 293
+{
+	// Fields
+	public LAJPNJAAODE requestHandler; // 0x10
+
+	// Methods
+
+	// RVA: 0x3237780 Offset: 0x3233780 VA: 0x3237780
+	internal void IGHPDNDKIPC(Action h) { }
+
+	// RVA: 0x323782C Offset: 0x323382C VA: 0x323782C
+	internal void CBNLIOPBGKC(Action h) { }
+
+	// RVA: 0x3237778 Offset: 0x3233778 VA: 0x3237778
+	public void .ctor() { }
+}
+
+// Namespace: 
+[Extension]
+public static class JKGLCCGGPBJ // TypeDefIndex: 294
+{
+	// Methods
+
+	[Extension]
+	// RVA: 0x3237658 Offset: 0x3233658 VA: 0x3237658
+	public static IObservable<Unit> EBCEFHJFIFA(LAJPNJAAODE FGMLDCCMDII) { }
+}
+
+// Namespace: 
+public class DPDNFOCBGGD // TypeDefIndex: 295
+{
+	// Fields
+	[CompilerGenerated]
+	private DBIKBHONIKB <EKGDGCHMLME>k__BackingField; // 0x10
+
+	// Properties
+	public DBIKBHONIKB KEBNPAHALGP { get; set; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x32378D4 Offset: 0x32338D4 VA: 0x32378D4
+	private void AIODADFDPHK(DBIKBHONIKB CJNHFNHJHPE) { }
+
+	// RVA: 0x32378DC Offset: 0x32338DC VA: 0x32378DC
+	public void .ctor(DBIKBHONIKB ACCIHBHMFPN) { }
+
+	[CompilerGenerated]
+	// RVA: 0x3237904 Offset: 0x3233904 VA: 0x3237904
+	public DBIKBHONIKB FLCCEGCFEAB() { }
+}
+
+// Namespace: 
+public class OEBAPDOPOBH : BOFEMGGNODC // TypeDefIndex: 296
+{
+	// Fields
+	private string MOMNHMKOKAN; // 0x68
+	private CCLKPGBIBOP KJAPDIOFGHP; // 0x70
+
+	// Methods
+
+	// RVA: 0x323790C Offset: 0x323390C VA: 0x323790C
+	public void .ctor() { }
+
+	// RVA: 0x3237914 Offset: 0x3233914 VA: 0x3237914 Slot: 9
+	public override void HNIHOIAMDPC(XmlNode NPLGCIFGFOK) { }
+
+	// RVA: 0x32379BC Offset: 0x32339BC VA: 0x32379BC Slot: 5
+	public override void MAHFCKJGBPP(PKHMIGFEJCL MNBMHEAHIIA) { }
+}
+
+// Namespace: 
+public static class FMEJHDAMEKN // TypeDefIndex: 297
+{
+	// Fields
+	public const string KPJCPGAPKCJ = "RaidGiantChests.effect_chest_back_light";
+	public const string MIKCEMCHPJO = "Textures/Sequences/effect_chest_bronze_blicks";
+	public const string NELGFBIDGBK = "Textures/Sequences/effect_chest_silver_blicks";
+	public const string PKJOEPBPAPP = "Textures/Sequences/effect_chest_gold_blicks";
+	public const string DLFLCEOGOAI = "Textures/Sequences/effect_chest_raid_blicks";
+	public const string CBHFIEMIKPE = "Textures/Sequences/RaidEffectNewShowBottom";
+	public const string APLCDNBGPLI = "Textures/Sequences/RaidEffectNewDanCycle";
+	public const string BGNGKBKAHIK = "Textures/Sequences/RaidEffectNewShowTop";
+	public const string IEIJMHOPBAM = "Textures/Sequences/";
+	public const float OMPGAAFBEFA = 0.675;
+	public const float BAMFAJCJDBG = 0.55;
+	public const float PIHLNEGGHEH = 1.22;
+	public const float AJOPEJJADDH = 1.35;
+	public const float EICEBAPCOLB = 0.1;
+	public const float HBIPGLCCHJB = 0.27;
+	public const float DJCAILKPFHM = 0.06;
+	public const float PEPLICEMAPM = 0.04;
+}
+
+// Namespace: 
+public static class JNFFGKAGKKO // TypeDefIndex: 298
+{
+	// Fields
+	public const string EOHMFJFFFIN = "clan_create";
+	public const string JODGPLBHHIA = "clan_destroy";
+	public const string OHHLNIOOKBP = "clan_change_leader";
+	public const string LDFOCKNIMFM = "clan_change_role";
+	public const string LDIJBFCKEGD = "clan_free_join";
+	public const string PGMGDPHDBIL = "clan_get_by_id";
+	public const string NELJDINAIOB = "clan_leave";
+	public const string NBINOBCNGLC = "clan_update_profile";
+	public const string GFCNLNNGHMA = "clan_kick";
+	public const string OKPNIHGPLDO = "clan_find";
+	public const string OPFMKMKHFIA = "clan_raid_create";
+	public const string CLPEGHFEBED = "clan_raid_destroy";
+	public const string KMLABPOBLAP = "clan_raid_kick";
+	public const string CAILLNBEMPC = "clan_raid_join";
+	public const string EMEKIEBCBFL = "clan_raid_leave";
+	public const string FPLJIPNNHAD = "clan_raid_start";
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class LBMBHDPPOOH.PDGEBHKHMLI : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 299
+{
+	// Fields
+	private int <>1__state; // 0x10
+	private object <>2__current; // 0x18
+	public LBMBHDPPOOH <>4__this; // 0x20
+
+	// Properties
+	private object System.Collections.Generic.IEnumerator<System.Object>.Current { get; }
+	private object System.Collections.IEnumerator.Current { get; }
+
+	// Methods
+
+	[DebuggerHidden]
+	// RVA: 0x32386B4 Offset: 0x32346B4 VA: 0x32386B4
+	public void .ctor(int <>1__state) { }
+
+	[DebuggerHidden]
+	// RVA: 0x32386DC Offset: 0x32346DC VA: 0x32386DC Slot: 5
+	private void System.IDisposable.Dispose() { }
+
+	// RVA: 0x32386E0 Offset: 0x32346E0 VA: 0x32386E0 Slot: 6
+	private bool MoveNext() { }
+
+	[DebuggerHidden]
+	// RVA: 0x32387AC Offset: 0x32347AC VA: 0x32387AC Slot: 4
+	private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+	[DebuggerHidden]
+	// RVA: 0x32387B4 Offset: 0x32347B4 VA: 0x32387B4 Slot: 8
+	private void System.Collections.IEnumerator.Reset() { }
+
+	[DebuggerHidden]
+	// RVA: 0x32387EC Offset: 0x32347EC VA: 0x32387EC Slot: 7
+	private object System.Collections.IEnumerator.get_Current() { }
+}
+
+// Namespace: 
+public class LBMBHDPPOOH : BOFEMGGNODC // TypeDefIndex: 300
+{
+	// Fields
+	private string PKBMGDECOPP; // 0x68
+	private string PADCNCJAKBF; // 0x70
+	private string BILMLBCCEAC; // 0x78
+	private string JEJFDHNBDDO; // 0x80
+	private string PIJNAPJJGJD; // 0x88
+	private string CJBJHFDNPHN; // 0x90
+	private HintGroup KDLLKMPBHKC; // 0x98
+	private IEnumerator AIHIJKKCDNO; // 0xA0
+	private bool KLGOFMGCGLA; // 0xA8
+	private float GGBDGJAEEBA; // 0xAC
+
+	// Methods
+
+	// RVA: 0x3237D8C Offset: 0x3233D8C VA: 0x3237D8C
+	public void .ctor() { }
+
+	// RVA: 0x3237D94 Offset: 0x3233D94 VA: 0x3237D94
+	private void NBNOEKGHMFG() { }
+
+	// RVA: 0x3237F3C Offset: 0x3233F3C VA: 0x3237F3C Slot: 9
+	public override void HNIHOIAMDPC(XmlNode JHMENEKPIBO) { }
+
+	// RVA: 0x32381B4 Offset: 0x32341B4 VA: 0x32381B4 Slot: 5
+	public override void MAHFCKJGBPP(PKHMIGFEJCL MNBMHEAHIIA) { }
+
+	[IteratorStateMachine(typeof(LBMBHDPPOOH.PDGEBHKHMLI))]
+	// RVA: 0x3238648 Offset: 0x3234648 VA: 0x3238648
+	private IEnumerator ABOANDEGADO() { }
+}
+

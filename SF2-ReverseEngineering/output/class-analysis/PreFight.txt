@@ -1,0 +1,144 @@
+public class PreFight : UIModule // TypeDefIndex: 83
+{
+	// Fields
+	public PreFight.JNJIBDGLBPC OnButtonClick; // 0x28
+	public ScreenFight.NBAJOLBLMOD OnStopScreen; // 0x30
+	[SerializeField]
+	private GameObject viewerFightPrefab; // 0x38
+	[SerializeField]
+	private GameObject screenFightPrefab; // 0x40
+	[SerializeField]
+	private GameObject pauseScreenPrefab; // 0x48
+	[SerializeField]
+	private GameObject endFightScreenPrefab; // 0x50
+	[SerializeField]
+	private GameObject endPvpFightScreenPrefab; // 0x58
+	[SerializeField]
+	private GameObject endRaidRoundFightScreenPrefab; // 0x60
+	[SerializeField]
+	private GameObject endRaidFinalFightScreenPrefab; // 0x68
+	[SerializeField]
+	private GameObject achievementMessagePrefab; // 0x70
+	private AFFHKININGD FBFPLEFCDOK; // 0x78
+	private ViewerFight FLKPJPEAJAJ; // 0x80
+	private ScreenFight LJAILGNLPAB; // 0x88
+	private PauseScreen IHNMJKLMFMA; // 0x90
+	private EndFightScreen GOALBJHEANN; // 0x98
+	private EndPvpFightScreen LJEDFCFDKAE; // 0xA0
+	private EndRaidRoundFightScreen FFCLNFCCMKN; // 0xA8
+	private EndRaidFinalFightScreen GPFGIJLBJLK; // 0xB0
+
+	// Properties
+	public ViewerFight IEAHFCFPMOI { get; }
+	public ScreenFight FMEDADPECOP { get; }
+	public PauseScreen OLMCMANCLFM { get; }
+	public int CFGEFEGPPEI { get; }
+	public int PDELDIEAPHE { get; }
+	public int ODABBDCOOEJ { get; }
+	public int PGMGGJDFCOG { get; }
+	public JLBCMPFKHEI BGHFADDGPAD { get; }
+
+	// Methods
+
+	// RVA: 0x2FFC59C Offset: 0x2FF859C VA: 0x2FFC59C
+	public void OnFightPause(bool CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFC634 Offset: 0x2FF8634 VA: 0x2FFC634
+	public void SetHealthBarVisible(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFC6D4 Offset: 0x2FF86D4 VA: 0x2FFC6D4
+	public void CreateYouWin() { }
+
+	// RVA: 0x2FFC758 Offset: 0x2FF8758 VA: 0x2FFC758
+	public void SetPlayerPvpMode(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFC7F8 Offset: 0x2FF87F8 VA: 0x2FFC7F8
+	public void ViewerDisplayDamage(string GIHPFBNPHMP) { }
+
+	// RVA: 0x2FFC890 Offset: 0x2FF8890 VA: 0x2FFC890
+	public void CreateFight() { }
+
+	// RVA: 0x2FFC914 Offset: 0x2FF8914 VA: 0x2FFC914
+	public void InitPreFight(GOJLGHMMDBO NOKHDHCKCPH, GOJLGHMMDBO MDIINGJCKNH) { }
+
+	// RVA: 0x2FFCCCC Offset: 0x2FF8CCC VA: 0x2FFCCCC
+	public void OpenEndRaidRoundFightScreen(IGPDCHBJAPD HPACPFLKHPK) { }
+
+	// RVA: 0x2FFCE90 Offset: 0x2FF8E90 VA: 0x2FFCE90
+	public void OpenEndRaidFinalFightScreen(IGPDCHBJAPD HPACPFLKHPK) { }
+
+	// RVA: 0x2FFD054 Offset: 0x2FF9054 VA: 0x2FFD054
+	public void Reset() { }
+
+	// RVA: 0x2FFD440 Offset: 0x2FF9440 VA: 0x2FFD440
+	public void ViewerUpdateHotGroundTimer(int LFJGFLNMBMC, HEDFKJBDBFN HEHMPFLAEGE) { }
+
+	// RVA: 0x2FFD4E0 Offset: 0x2FF94E0 VA: 0x2FFD4E0
+	public void CreateRound(int CJNHFNHJHPE, bool HOOGEGENGCG) { }
+
+	// RVA: 0x2FFD5B8 Offset: 0x2FF95B8 VA: 0x2FFD5B8
+	public int get_TimeTotalRoundFrames() { }
+
+	// RVA: 0x2FFD640 Offset: 0x2FF9640 VA: 0x2FFD640
+	public void ViewerStrike(ECENNHNBAME CAMAHOAFAPK, float LINBBAKAFCP, int JNFKICLFJMG, bool JHMMNIMBIKL, bool JFOKCHFLFJG, bool CPKEPNCILEN, bool JECKCMKCNCH, bool ABOGGPJGIAI) { }
+
+	// RVA: 0x2FFD740 Offset: 0x2FF9740 VA: 0x2FFD740
+	public void CreateVS(PJKHAJKEHEL OKBIKHHKOEN, List<PJKHAJKEHEL> DFGLEOANOFI, int FJJJGOHDLBH, bool BAADKMGHNAL, bool BLOEBCBBGBK, bool EOGKCNNHPFL, bool HIOHGCIKLNF) { }
+
+	// RVA: 0x2FFD82C Offset: 0x2FF982C VA: 0x2FFD82C
+	public void CreateRingOut() { }
+
+	// RVA: 0x2FFD8B0 Offset: 0x2FF98B0 VA: 0x2FFD8B0
+	public void CreateYouLose() { }
+
+	// RVA: 0x2FFD934 Offset: 0x2FF9934 VA: 0x2FFD934
+	public void CreateSkipRound() { }
+
+	// RVA: 0x2FFD9F0 Offset: 0x2FF99F0 VA: 0x2FFD9F0
+	public void OnScreenStop(JLBCMPFKHEI ACCIHBHMFPN) { }
+
+	// RVA: 0x2FFDA9C Offset: 0x2FF9A9C VA: 0x2FFDA9C
+	public GOJLGHMMDBO GetStatistic(int CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFDB38 Offset: 0x2FF9B38 VA: 0x2FFDB38
+	public void ClearInscription() { }
+
+	// RVA: 0x2FFDBBC Offset: 0x2FF9BBC VA: 0x2FFDBBC
+	public int get_TimePassedFrames() { }
+
+	// RVA: 0x2FFDC5C Offset: 0x2FF9C5C VA: 0x2FFDC5C
+	public PauseScreen get_PauseScreen() { }
+
+	// RVA: 0x2FFDC64 Offset: 0x2FF9C64 VA: 0x2FFDC64
+	public void CreatePointsTable(float OAGELANKMBH, float IOJNHKIPJOK, int NJBICBHLOMO, BGMKDONJFPI OEAIKLMHGOO, int FLHLGFGJDMH) { }
+
+	// RVA: 0x2FFDD34 Offset: 0x2FF9D34 VA: 0x2FFDD34
+	public void CreateFightRule() { }
+
+	// RVA: 0x2FFDDB8 Offset: 0x2FF9DB8 VA: 0x2FFDDB8
+	public void CreateWinner(bool MEDOMNAEFNH) { }
+
+	// RVA: 0x2FFDE9C Offset: 0x2FF9E9C VA: 0x2FFDE9C
+	public bool IsTimeOut() { }
+
+	// RVA: 0x2FFDF2C Offset: 0x2FF9F2C VA: 0x2FFDF2C
+	public void ViewerPauseVisible(bool CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFDFC4 Offset: 0x2FF9FC4 VA: 0x2FFDFC4
+	public void ClosePauseScreen() { }
+
+	// RVA: 0x2FFE0A8 Offset: 0x2FFA0A8 VA: 0x2FFE0A8
+	public ScreenFight get_ScreenFight() { }
+
+	// RVA: 0x2FFE0B0 Offset: 0x2FFA0B0 VA: 0x2FFE0B0
+	public void OpenEndFightScreen(IGPDCHBJAPD HPACPFLKHPK) { }
+
+	// RVA: 0x2FFE3D0 Offset: 0x2FFA3D0 VA: 0x2FFE3D0
+	public void Init(AFFHKININGD FBFPLEFCDOK) { }
+
+	// RVA: 0x2FFCC34 Offset: 0x2FF8C34 VA: 0x2FFCC34
+	public void VisibleViewer(bool CJNHFNHJHPE) { }
+
+	// RVA: 0x2FFE3F4 Offset: 0x2FFA3F4 VA: 0x2FFE3F4
+	public void SetPause(bool CJNHFNHJHPE) { }
+

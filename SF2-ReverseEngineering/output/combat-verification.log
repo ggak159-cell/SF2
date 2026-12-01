@@ -1,0 +1,55 @@
+openjdk version "21.0.13" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode)
+INFO  Using log config file: jar:file:/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (2198 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (4219 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-agent-dbgmodel-traceloader/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /root/SF2-ReverseEngineering/output
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Python/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-agent-frida/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessAnalyzer)  
+INFO  Opening project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /libil2cpp.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /root/SF2-ReverseEngineering/output/verify-combat.py (HeadlessAnalyzer)  
+=== COMBAT FUNCTION VERIFICATION ===
+('\nTARGET:', 'CreateCritical')
+No exact symbol found
+('\nTARGET:', 'CreateHeadStrike')
+No exact symbol found
+('\nTARGET:', 'CreateFirstStrike')
+No exact symbol found
+('\nTARGET:', 'CreateShock')
+No exact symbol found

@@ -1,0 +1,185 @@
+openjdk version "21.0.13" 2026-10-20 LTS
+OpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode)
+INFO  Using log config file: jar:file:/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (2372 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (4644 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-agent-dbgmodel-traceloader/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /root/SF2-ReverseEngineering/output
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/Python/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Debug/Debugger-agent-frida/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /app/applet/SF2-ReverseEngineering/tools/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessAnalyzer)  
+INFO  Opening project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessProject)  
+INFO  REPORT: Processing project file: /libil2cpp.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /root/SF2-ReverseEngineering/output/disassemble-combat.py (HeadlessAnalyzer)  
+=== PROGRAM ADDRESS INFORMATION ===
+('Image Base:', 00100000)
+
+
+========================================
+('TARGET:', 'CreateHeadStrike')
+('\nSymbol:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateHeadStrike')
+('Address:', 0342cc5c)
+('Offset from image base:', 53660764L)
+('Function:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateHeadStrike')
+('Body:', [[0342cc5c, 0342cc93] ])
+(0342cc5c, stp x30,x19,[sp, #-0x10]!)
+(0342cc60, ldr x8,[x0, #0x30])
+(0342cc64, cbz x8,0x0342cc90)
+(0342cc68, ldr w9,[x8, #0x30])
+(0342cc6c, mov w1,#0x1)
+(0342cc70, mov x19,x0)
+(0342cc74, add w9,w9,#0x1)
+(0342cc78, str w9,[x8, #0x30])
+(0342cc7c, bl 0x0342bcbc)
+(0342cc80, mov x1,x0)
+(0342cc84, mov x0,x19)
+(0342cc88, ldp x30,x19,[sp], #0x10)
+(0342cc8c, b 0x0342bda8)
+(0342cc90, bl 0x01bab8c8)
+('Instructions printed:', 14)
+--- REFERENCES TO METHOD ENTRY ---
+('Reference count:', 0)
+
+
+========================================
+('TARGET:', 'CreateShock')
+('\nSymbol:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateShock')
+('Address:', 0342ce60)
+('Offset from image base:', 53661280L)
+('Function:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateShock')
+('Body:', [[0342ce60, 0342ce97] ])
+(0342ce60, stp x30,x19,[sp, #-0x10]!)
+(0342ce64, ldr x8,[x0, #0x30])
+(0342ce68, cbz x8,0x0342ce94)
+(0342ce6c, ldr w9,[x8, #0x38])
+(0342ce70, mov w1,#0x5)
+(0342ce74, mov x19,x0)
+(0342ce78, add w9,w9,#0x1)
+(0342ce7c, str w9,[x8, #0x38])
+(0342ce80, bl 0x0342bcbc)
+(0342ce84, mov x1,x0)
+(0342ce88, mov x0,x19)
+(0342ce8c, ldp x30,x19,[sp], #0x10)
+(0342ce90, b 0x0342bda8)
+(0342ce94, bl 0x01bab8c8)
+('Instructions printed:', 14)
+--- REFERENCES TO METHOD ENTRY ---
+('Reference count:', 0)
+
+
+========================================
+('TARGET:', 'CreateCritical')
+('\nSymbol:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateCritical')
+('Address:', 0342ce98)
+('Offset from image base:', 53661336L)
+('Function:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateCritical')
+('Body:', [[0342ce98, 0342cecf] ])
+(0342ce98, stp x30,x19,[sp, #-0x10]!)
+(0342ce9c, ldr x8,[x0, #0x30])
+(0342cea0, cbz x8,0x0342cecc)
+(0342cea4, ldr w9,[x8, #0x24])
+(0342cea8, mov w1,#0x2)
+(0342ceac, mov x19,x0)
+(0342ceb0, add w9,w9,#0x1)
+(0342ceb4, str w9,[x8, #0x24])
+(0342ceb8, bl 0x0342bcbc)
+(0342cebc, mov x1,x0)
+(0342cec0, mov x0,x19)
+(0342cec4, ldp x30,x19,[sp], #0x10)
+(0342cec8, b 0x0342bda8)
+(0342cecc, bl 0x01bab8c8)
+('Instructions printed:', 14)
+--- REFERENCES TO METHOD ENTRY ---
+('Reference count:', 0)
+
+
+========================================
+('TARGET:', 'CreateFirstStrike')
+('\nSymbol:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateFirstStrike')
+('Address:', 0342ced0)
+('Offset from image base:', 53661392L)
+('Function:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateFirstStrike')
+('Body:', [[0342ced0, 0342cf07] ])
+(0342ced0, stp x30,x19,[sp, #-0x10]!)
+(0342ced4, ldr x8,[x0, #0x30])
+(0342ced8, cbz x8,0x0342cf04)
+(0342cedc, ldr w9,[x8, #0x28])
+(0342cee0, mov w1,wzr)
+(0342cee4, mov x19,x0)
+(0342cee8, add w9,w9,#0x1)
+(0342ceec, str w9,[x8, #0x28])
+(0342cef0, bl 0x0342bcbc)
+(0342cef4, mov x1,x0)
+(0342cef8, mov x0,x19)
+(0342cefc, ldp x30,x19,[sp], #0x10)
+(0342cf00, b 0x0342bda8)
+(0342cf04, bl 0x01bab8c8)
+('Instructions printed:', 14)
+--- REFERENCES TO METHOD ENTRY ---
+('Reference count:', 0)
+
+
+========================================
+('TARGET:', 'CreateHotGroundTimer')
+('\nSymbol:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateHotGroundTimer')
+('Address:', 0342ce1c)
+('Offset from image base:', 53661212L)
+('Function:', u'Nekki.SF2.GUI.Fight.ComboModel$$CreateHotGroundTimer')
+('Body:', [[0342ce1c, 0342ce5f] ])
+(0342ce1c, stp x30,x21,[sp, #-0x20]!)
+(0342ce20, stp x20,x19,[sp, #0x10])
+(0342ce24, mov w20,w1)
+(0342ce28, mov w1,#0x4)
+(0342ce2c, mov x19,x0)
+(0342ce30, bl 0x0342bcbc)
+(0342ce34, cbz x0,0x0342ce5c)
+(0342ce38, mov w1,w20)
+(0342ce3c, mov x2,xzr)
+(0342ce40, mov x21,x0)
+(0342ce44, bl 0x035b34fc)
+(0342ce48, mov x0,x19)
+(0342ce4c, ldp x20,x19,[sp, #0x10])
+(0342ce50, mov x1,x21)
+(0342ce54, ldp x30,x21,[sp], #0x20)
+(0342ce58, b 0x0342bda8)
+(0342ce5c, bl 0x01bab8c8)
+('Instructions printed:', 17)
+--- REFERENCES TO METHOD ENTRY ---
+(0342d014, '->', 0342ce1c, 'Type:', UNCONDITIONAL_CALL)
+('Reference count:', 1)
+
+=== END ===
+INFO  REPORT: Save succeeded for processed file: /libil2cpp.so (HeadlessAnalyzer)  

@@ -1,0 +1,1708 @@
+1187:	public const AJEILKOPHHM SetEnergy = 37;
+1233:	public const AJEILKOPHHM BlockTouches = 83;
+1234:	public const AJEILKOPHHM UnblockTouches = 84;
+1246:	public const AJEILKOPHHM StoryTutorialShowBlock = 96;
+1256:	public const AJEILKOPHHM BlockDialogTouches = 106;
+1263:	public const AJEILKOPHHM SetDamageMod = 113;
+1909:	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerBattle = 3;
+1910:	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerRound = 4;
+1911:	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA DamagePerSeason = 5;
+1920:	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA HitsPerBattle = 14;
+1921:	public const JMDPBFOCHHP.EBEGCDCOHHJ.COMPPNIAOGK.POIGHHJEKOA HitsPerSeason = 15;
+2753:	public void SetHealthBarVisible(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+2762:	public void ViewerDisplayDamage(string GIHPFBNPHMP) { }
+2963:	public const NKPJLEMPIKD.FDGCEBFPIOP EVENT_HIT_PRECRIT = 5;
+2964:	public const NKPJLEMPIKD.FDGCEBFPIOP EVENT_HIT_POSTCRIT = 6;
+2965:	public const NKPJLEMPIKD.FDGCEBFPIOP EVENT_POST_HIT = 7;
+3866:	public const float _KeyControlsCooldown = 0.2;
+4348:	public const ECENNHNBAME.HLOKMMLPCKJ AnimationAttack = 2;
+5154:	public bool get_IsSelectionCooldown() { }
+6013:	public const KJFPGDFNFCL.MIFHAKDMDJH EVENT_HIT = 6;
+6015:	public const KJFPGDFNFCL.MIFHAKDMDJH EVENT_WALL_HIT = 8;
+6097:	public const string HFAONNPKCAP = "Energy";
+9246:public class HitsLogRulesSettings // TypeDefIndex: 245
+9252:	private bool <WriteDamage>k__BackingField; // 0x11
+9259:	[JsonProperty("Damage")]
+9260:	public bool WriteDamage { get; set; }
+9276:	public bool get_WriteDamage() { }
+9280:	public void set_WriteDamage(bool value) { }
+9991:	private RaidDamageResultContent _RaidDamageResultContentPrefab; // 0x90
+11888:	private BattleButton JJBHJFAOOBN(RaycastHit2D MJIIBFNDCGL, OOMHDDBCBJP BMCECOIGLNL) { }
+14139:	public float HintCooldown; // 0x100
+14601:	public void ShowNotEnoughDamageHint_ForPlayer() { }
+14638:	public const OHFNEFFMKIA HitEvent = 5;
+14643:	public const OHFNEFFMKIA DamageCheckEvent = 10;
+19953:	protected ResolutionImage _selectWhiteSquare; // 0x188
+21365:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleDamageFactor = 11;
+21369:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoHealthBar = 15;
+21520:	private LabelAlias _damage; // 0x180
+21524:	private SFButton _damageHintButton; // 0x190
+21526:	private Transform _damageHintMountRoot; // 0x198
+21613:	public void ShowDamageHint() { }
+23177:	public LabelAlias damageLabel; // 0x10
+23199:	private LabelAlias _damageLabel; // 0x40
+23201:	private float damageLabelStartY; // 0x48
+23203:	private float damageLabelEndY; // 0x4C
+23205:	private float damageLabelMoveDuration; // 0x50
+23273:	public void SetHealthBarVisible(HEDFKJBDBFN HEHMPFLAEGE, bool CJNHFNHJHPE) { }
+23340:	public void DisplayDamage(string GIHPFBNPHMP) { }
+25678:	private LabelButton _btnSkipCooldown; // 0x90
+28369:	public const MPNLBKPJPEI TypeCritical = 2;
+29794:	public const CADMAOBOPOC NotEnoughItems = 10003;
+32647:	public const CPNHNIKFGFB.KFMAKGKGFFM DamageRejectTitle = 10693;
+32648:	public const CPNHNIKFGFB.KFMAKGKGFFM DamageRejectText = 10694;
+34201:	public const LabelButton.MANJLBPDELA BUTTON_WHITE = 1;
+34215:	public const string FILE_BUTTON_WHITE = "CommonButtons.BtnWhite";
+35829:	public const MAHLPIPJBFB IncreaseComboHit = 20;
+35831:	public const MAHLPIPJBFB SetPlayerAllHitsCritical = 22;
+40541:	public const ADAHHFAPLLM.PEFJGNFCGDE Energy = 4;
+40542:	public const ADAHHFAPLLM.PEFJGNFCGDE EnergyFull = 8;
+40558:	private const string AAOHDOCEJGE = "push_energy_to_fight";
+40559:	private const string GHGCDAMHKEK = "push_full_energy";
+43394:	public long GetCooldownFinishTime() { }
+43397:	public void UpdateCooldownFinishTime(long LFJGFLNMBMC) { }
+43458:	public void ShowNotEnoughDamageHint() { }
+44006:	public const HOOAAGABMBL.FDEECIJIAIM SPEND_TYPE_ENERGY = 1;
+44084:	public const string CIFMKOGJMGG = "Energy";
+44103:	public const string MFFFFBIHEPB = "UnlimitedEnergy";
+45304:	public const IENLNOEDCFF.ACAJADECPLB HEALTH = 7;
+45321:	public const IENLNOEDCFF.ACAJADECPLB HIT = 24;
+45993:	private GameObject _inputBlocker; // 0x58
+48409:	public bool get_IsTutorialBlockActive() { }
+49522:	private string headHitsAlias; // 0x28
+49524:	private string criticalHitsAlias; // 0x30
+56614:	public const JADGCGOJLJB.IMLPLLLPALI INTERVAL_ATTACK = 4;
+56615:	public const JADGCGOJLJB.IMLPLLLPALI INTERVAL_BLOCK = 5;
+58518:	private Graphic _Blocker; // 0x20
+58531:	public bool get_BlockOn() { }
+58543:	public void set_BlockOn(bool CJNHFNHJHPE) { }
+60704:	public abstract bool get_IsSelectionCooldown();
+62536:	private LabelAlias _DamageLabel; // 0x28
+65862:	public const string MOJNDFDNLAC = "MiscSprites.energy";
+68350:	public const MPAKDCNMLEG TapjoyOutOfEnergy = 5;
+68353:	public const MPAKDCNMLEG RewardedEnergyVideo = 8;
+75267:	public void set_BlockRaycasts(bool CJNHFNHJHPE) { }
+75363:	public bool get_BlockRaycasts() { }
+75991:	private LabelButton _btnAdvertSkipCooldown; // 0xE0
+75993:	private LabelButton _btnSkipCooldown; // 0xE8
+76019:	public void UpdateCooldownFinishTime(long LFJGFLNMBMC) { }
+76487:	public const OCMLPCKBHPN.HFDKHELIKGE outcometablesforattack = 0;
+76490:	public const OCMLPCKBHPN.HFDKHELIKGE attackTable = 3;
+76497:	public const OCMLPCKBHPN.HFDKHELIKGE block = 10;
+78960:	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_HEALTH = 7;
+80301:	private string _AliasTotalDamage; // 0x58
+85878:	public const GeneralPlayerInfoView.DLEOKEPCMEO AvgRoundDamage = 1;
+92242:	public ComboModel.IADNCANFNJH CreateCritical() { }
+95204:	public const JAKHNKEHNBE STEP_SHOW_BLOCK = 19;
+99825:	private HitsLogRulesSettings <Hits>k__BackingField; // 0x28
+99840:	[JsonProperty("Hits")]
+99841:	public HitsLogRulesSettings Hits { get; set; }
+99877:	public HitsLogRulesSettings get_Hits() { }
+99881:	public void set_Hits(HitsLogRulesSettings value) { }
+100983:public class RaidDamageResultContent : RaidEndFightBaseContent // TypeDefIndex: 2603
+101453:	public void EnableTouchBlock(bool CJNHFNHJHPE) { }
+101496:	public bool IsTouchBlocked() { }
+102204:	public const FEEECOADFNH GeneralMenu_SelectHItem = 503;
+110262:	private const string PPDBCLDDAHF = "Textures/Effects/Fight/hit";
+110263:	private const string LILANKKCHIN = "Textures/Effects/Fight/hit_blade";
+110275:	private ResolutionImage _healthPic; // 0x48
+110297:	private CocosAnimation _animationHitEffect; // 0xA0
+110356:	public long GetCooldownFinishTime_MS() { }
+110433:	public void UpdateCooldownFinishTime(long LFJGFLNMBMC) { }
+111616:	public void RefreshItems() { }
+114588:public class MenuEnergyPanel : UIInitializable // TypeDefIndex: 2917
+114951:	public BMOBFFJEAAE sleepBlocker; // 0x0
+115723:	public const KNDEADMMCPO EndRoundTypeZeroHealth = 5;
+115995:	public const NGKBNOEJLPH.FFGAJLKHNLJ SetWaitRandAttack = 1;
+116016:	public const NGKBNOEJLPH.BKEOPPOPLAE DefenceUseCounterAttack = 2;
+116018:	public const NGKBNOEJLPH.BKEOPPOPLAE DefenceUseBlock = 4;
+118102:	public bool get_IsSelectionCooldown() { }
+118872:	private const string ALPIGGKDDPF = "FightUI.Critical";
+118874:	private const string DKGCIGDHLIB = "FightUI.Head_Hit";
+121489:	public const CAKCKIAJAFO Energy = 2;
+122549:	public const IIMNGGHGKOD.JAGIKBINGJI HIT_EFFECT = 10;
+122551:	public const IIMNGGHGKOD.JAGIKBINGJI SET_COOLDOWN = 12;
+123233:	private RectTransform _inputBlocker; // 0x28
+123271:	public void BlockNotDialogTouches(bool CJNHFNHJHPE) { }
+126258:	public bool get_IsTutorialBlockActive() { }
+128349:	public bool IsTutorialBlockActive(FEEECOADFNH AEIKGKKKFMM) { }
+129022:	public const NGOAAMJBCGI ACTION_SET_HIT = 10;
+129025:	public const NGOAAMJBCGI ACTION_MOD_HEALTH_CHANGE = 13;
+129032:	public const NGOAAMJBCGI ACTION_SET_COOLDOWN = 20;
+129034:	public const NGOAAMJBCGI ACTION_CHANGE_HIT_EFFECT_SCALE = 22;
+129035:	public const NGOAAMJBCGI ACTION_CHANGE_ADD_DAMAGE_VALUE = 23;
+129641:	private ResolutionImageSkew _healthBar; // 0x28
+129643:	private ResolutionImageSkew _hitBar; // 0x30
+129649:	private string _healthBarSpriteName; // 0x50
+129651:	private string _raidHealthBarSpriteName; // 0x58
+129653:	private string _pvpFirst_HealthBarSpriteName; // 0x60
+129655:	private string _pvpFirst_HitBarSpriteName; // 0x68
+129691:	public void set_RaidHealthBarSpriteName(string CJNHFNHJHPE) { }
+129694:	public void set_HealthBarSpriteName(string CJNHFNHJHPE) { }
+129718:	public string get_RaidHealthBarSpriteName() { }
+129730:	public void SetHitBarValue(float CJNHFNHJHPE, int ABKNPBMGHKH = 0) { }
+129742:	public string get_HealthBarSpriteName() { }
+133848:	public const KFKFNDEJLKK.PCJFAKMBHCE QUEST_EVENT_ENERGY = 15;
+133855:	public const KFKFNDEJLKK.PCJFAKMBHCE QUEST_EVENT_ENERGY_BAR_PRESS = 22;
+134326:	private bool <IsNoBlock>k__BackingField; // 0x99
+134333:	public bool IsNoBlock { get; set; }
+134352:	public void ShowCritical() { }
+134355:	public void SetHealthBarVisible(bool CJNHFNHJHPE) { }
+134393:	public void set_IsNoBlock(bool CJNHFNHJHPE) { }
+134439:	public bool get_IsNoBlock() { }
+134442:	public void CallEventBlockHit() { }
+135981:	public string blockBy; // 0x10
+136052:	private MenuEnergyPanel _energy; // 0x30
+136103:	private GameObject _menuBlocker; // 0x100
+136167:	public void UpdateEnergyView() { }
+136333:	public void UpdateBarEnergy() { }
+143817:	public const Interop.Error EWOULDBLOCK = 65542;
+144568:	public void OnIgnorableWhitespace(string s) { }
+144607:	public abstract void OnIgnorableWhitespace(string text);
+144692:	private bool isWhitespace; // 0x48
+144713:	private bool IsWhitespace(int c) { }
+144716:	public void SkipWhitespaces() { }
+144719:	private void HandleWhitespaces() { }
+144722:	public void SkipWhitespaces(bool expected) { }
+144943:	public static void BuildTailoringTables(CultureInfo culture, TailoringInfo t, ref Contraction[] contractions, ref Level2Map[] diacriticals) { }
+145573:	private void MD2Transform(byte[] state, byte[] checksum, byte[] block, int index) { }
+145646:	private void MD4Transform(uint[] state, byte[] block, int index) { }
+145776:	protected int BlockSizeByte; // 0x1C
+145784:	protected bool lastBlock; // 0x49
+145788:	public virtual bool CanTransformMultipleBlocks { get; }
+145789:	public virtual int InputBlockSize { get; }
+145790:	public virtual int OutputBlockSize { get; }
+145791:	private bool KeepLastBlock { get; }
+145808:	public virtual bool get_CanTransformMultipleBlocks() { }
+145811:	public virtual int get_InputBlockSize() { }
+145814:	public virtual int get_OutputBlockSize() { }
+145838:	public virtual int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+145841:	private bool get_KeepLastBlock() { }
+145844:	private int InternalTransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+145859:	public virtual byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+146589:	private const int PROBABILISTICMAP_BLOCK_INDEX_MASK = 7;
+146590:	private const int PROBABILISTICMAP_BLOCK_INDEX_SHIFT = 3;
+146925:	private string TrimWhiteSpaceHelper(string.TrimType trimType) { }
+147114:	public static bool IsNullOrWhiteSpace(string value) { }
+148126:	|-Action<RaycastHit2D>..ctor
+148228:	|-Action<BeforeRenderHelper.OrderBlock>..ctor
+148518:	|-Action<RaycastHit2D>.Invoke
+148620:	|-Action<BeforeRenderHelper.OrderBlock>.Invoke
+152339:	|-Comparison<RaycastHit>..ctor
+152342:	|-Comparison<RaycastHit2D>..ctor
+152426:	|-Comparison<BeforeRenderHelper.OrderBlock>..ctor
+152677:	|-Comparison<RaycastHit>.Invoke
+152680:	|-Comparison<RaycastHit2D>.Invoke
+152764:	|-Comparison<BeforeRenderHelper.OrderBlock>.Invoke
+153049:	|-Predicate<RaycastHit2D>..ctor
+153133:	|-Predicate<BeforeRenderHelper.OrderBlock>..ctor
+153384:	|-Predicate<RaycastHit2D>.Invoke
+153468:	|-Predicate<BeforeRenderHelper.OrderBlock>.Invoke
+154476:	private static ReadOnlySpan<char> TrimWhiteSpaceAndNull(ReadOnlySpan<char> value) { }
+154725:	private static bool IsWhiteSpaceLatin1(char c) { }
+154728:	public static bool IsWhiteSpace(char c) { }
+154845:	public static bool IsWhiteSpace(string s, int index) { }
+155745:	private static void CopyToTempBufferWithoutWhiteSpace(ReadOnlySpan<char> chars, Span<char> tempBuffer, out int consumed, out int charsWritten) { }
+156837:internal sealed class Gen2GcCallback : CriticalFinalizerObject // TypeDefIndex: 3697
+157340:	private static readonly char[] WhiteSpaceChecks; // 0x0
+157403:	internal void SkipWhiteSpaces() { }
+157406:	internal bool SkipWhiteSpaceCurrent() { }
+157595:	internal bool fAllowInnerWhite; // 0x12
+157596:	internal bool fAllowTrailingWhite; // 0x13
+157800:	private static ReadOnlySpan<char> EatAllWhitespace(ReadOnlySpan<char> str) { }
+158963:	private static void Block(ref uint rp0, ref uint rp1) { }
+161445:	private static bool IsWhite(int ch) { }
+161676:	private static void EatWhiteSpace(ReadOnlySpan<char> s, ref int i) { }
+173144:	public const ConsoleColor White = 15;
+173685:	|-ThrowHelper.IfNullAndNullsAreIllegalThenThrow<RaycastHit2D>
+173784:	|-ThrowHelper.IfNullAndNullsAreIllegalThenThrow<BeforeRenderHelper.OrderBlock>
+175176:	|-Array.InternalEnumerator<ColorBlock>..ctor
+175440:	|-Array.InternalEnumerator<RaycastHit>..ctor
+175443:	|-Array.InternalEnumerator<RaycastHit2D>..ctor
+175719:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>..ctor
+175788:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>..ctor
+177023:	|-Array.InternalEnumerator<ColorBlock>.Dispose
+177287:	|-Array.InternalEnumerator<RaycastHit>.Dispose
+177290:	|-Array.InternalEnumerator<RaycastHit2D>.Dispose
+177566:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>.Dispose
+177635:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>.Dispose
+178870:	|-Array.InternalEnumerator<ColorBlock>.MoveNext
+179134:	|-Array.InternalEnumerator<RaycastHit>.MoveNext
+179137:	|-Array.InternalEnumerator<RaycastHit2D>.MoveNext
+179413:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>.MoveNext
+179482:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>.MoveNext
+180717:	|-Array.InternalEnumerator<ColorBlock>.get_Current
+180981:	|-Array.InternalEnumerator<RaycastHit>.get_Current
+180984:	|-Array.InternalEnumerator<RaycastHit2D>.get_Current
+181260:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>.get_Current
+181329:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>.get_Current
+182564:	|-Array.InternalEnumerator<ColorBlock>.System.Collections.IEnumerator.Reset
+182828:	|-Array.InternalEnumerator<RaycastHit>.System.Collections.IEnumerator.Reset
+182831:	|-Array.InternalEnumerator<RaycastHit2D>.System.Collections.IEnumerator.Reset
+183107:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.Reset
+183176:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>.System.Collections.IEnumerator.Reset
+184411:	|-Array.InternalEnumerator<ColorBlock>.System.Collections.IEnumerator.get_Current
+184675:	|-Array.InternalEnumerator<RaycastHit>.System.Collections.IEnumerator.get_Current
+184678:	|-Array.InternalEnumerator<RaycastHit2D>.System.Collections.IEnumerator.get_Current
+184954:	|-Array.InternalEnumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.get_Current
+185023:	|-Array.InternalEnumerator<SendMouseEvents.HitInfo>.System.Collections.IEnumerator.get_Current
+186271:	|-Array.EmptyInternalEnumerator<ColorBlock>.Dispose
+186535:	|-Array.EmptyInternalEnumerator<RaycastHit>.Dispose
+186538:	|-Array.EmptyInternalEnumerator<RaycastHit2D>.Dispose
+186814:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>.Dispose
+186883:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>.Dispose
+188118:	|-Array.EmptyInternalEnumerator<ColorBlock>.MoveNext
+188382:	|-Array.EmptyInternalEnumerator<RaycastHit>.MoveNext
+188385:	|-Array.EmptyInternalEnumerator<RaycastHit2D>.MoveNext
+188661:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>.MoveNext
+188730:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>.MoveNext
+189965:	|-Array.EmptyInternalEnumerator<ColorBlock>.get_Current
+190229:	|-Array.EmptyInternalEnumerator<RaycastHit>.get_Current
+190232:	|-Array.EmptyInternalEnumerator<RaycastHit2D>.get_Current
+190508:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>.get_Current
+190577:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>.get_Current
+191812:	|-Array.EmptyInternalEnumerator<ColorBlock>.System.Collections.IEnumerator.get_Current
+192076:	|-Array.EmptyInternalEnumerator<RaycastHit>.System.Collections.IEnumerator.get_Current
+192079:	|-Array.EmptyInternalEnumerator<RaycastHit2D>.System.Collections.IEnumerator.get_Current
+192355:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.get_Current
+192424:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>.System.Collections.IEnumerator.get_Current
+193659:	|-Array.EmptyInternalEnumerator<ColorBlock>.System.Collections.IEnumerator.Reset
+193923:	|-Array.EmptyInternalEnumerator<RaycastHit>.System.Collections.IEnumerator.Reset
+193926:	|-Array.EmptyInternalEnumerator<RaycastHit2D>.System.Collections.IEnumerator.Reset
+194202:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.Reset
+194271:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>.System.Collections.IEnumerator.Reset
+195506:	|-Array.EmptyInternalEnumerator<ColorBlock>..ctor
+195770:	|-Array.EmptyInternalEnumerator<RaycastHit>..ctor
+195773:	|-Array.EmptyInternalEnumerator<RaycastHit2D>..ctor
+196049:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>..ctor
+196118:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>..ctor
+197353:	|-Array.EmptyInternalEnumerator<ColorBlock>..cctor
+197617:	|-Array.EmptyInternalEnumerator<RaycastHit>..cctor
+197620:	|-Array.EmptyInternalEnumerator<RaycastHit2D>..cctor
+197896:	|-Array.EmptyInternalEnumerator<BeforeRenderHelper.OrderBlock>..cctor
+197965:	|-Array.EmptyInternalEnumerator<SendMouseEvents.HitInfo>..cctor
+198127:	internal void SwapIfGreaterWithItems(int a, int b) { }
+198168:	internal void SwapIfGreaterWithItems(int a, int b) { }
+198853:	|-Array.BinarySearch<RaycastHit2D>
+198937:	|-Array.BinarySearch<BeforeRenderHelper.OrderBlock>
+199228:	|-Array.IndexOf<RaycastHit2D>
+199312:	|-Array.IndexOf<BeforeRenderHelper.OrderBlock>
+199697:	|-Array.Reverse<RaycastHit2D>
+199781:	|-Array.Reverse<BeforeRenderHelper.OrderBlock>
+200101:	|-Array.Sort<RaycastHit>
+200104:	|-Array.Sort<RaycastHit2D>
+200188:	|-Array.Sort<BeforeRenderHelper.OrderBlock>
+201546:	|-Array.InternalArray__IEnumerable_GetEnumerator<ColorBlock>
+201810:	|-Array.InternalArray__IEnumerable_GetEnumerator<RaycastHit>
+201813:	|-Array.InternalArray__IEnumerable_GetEnumerator<RaycastHit2D>
+202089:	|-Array.InternalArray__IEnumerable_GetEnumerator<BeforeRenderHelper.OrderBlock>
+202158:	|-Array.InternalArray__IEnumerable_GetEnumerator<SendMouseEvents.HitInfo>
+203396:	|-Array.InternalArray__ICollection_Add<ColorBlock>
+203660:	|-Array.InternalArray__ICollection_Add<RaycastHit>
+203663:	|-Array.InternalArray__ICollection_Add<RaycastHit2D>
+203939:	|-Array.InternalArray__ICollection_Add<BeforeRenderHelper.OrderBlock>
+204008:	|-Array.InternalArray__ICollection_Add<SendMouseEvents.HitInfo>
+205243:	|-Array.InternalArray__ICollection_Remove<ColorBlock>
+205507:	|-Array.InternalArray__ICollection_Remove<RaycastHit>
+205510:	|-Array.InternalArray__ICollection_Remove<RaycastHit2D>
+205786:	|-Array.InternalArray__ICollection_Remove<BeforeRenderHelper.OrderBlock>
+205855:	|-Array.InternalArray__ICollection_Remove<SendMouseEvents.HitInfo>
+207090:	|-Array.InternalArray__ICollection_Contains<ColorBlock>
+207354:	|-Array.InternalArray__ICollection_Contains<RaycastHit>
+207357:	|-Array.InternalArray__ICollection_Contains<RaycastHit2D>
+207633:	|-Array.InternalArray__ICollection_Contains<BeforeRenderHelper.OrderBlock>
+207702:	|-Array.InternalArray__ICollection_Contains<SendMouseEvents.HitInfo>
+208937:	|-Array.InternalArray__ICollection_CopyTo<ColorBlock>
+209201:	|-Array.InternalArray__ICollection_CopyTo<RaycastHit>
+209204:	|-Array.InternalArray__ICollection_CopyTo<RaycastHit2D>
+209480:	|-Array.InternalArray__ICollection_CopyTo<BeforeRenderHelper.OrderBlock>
+209549:	|-Array.InternalArray__ICollection_CopyTo<SendMouseEvents.HitInfo>
+210784:	|-Array.InternalArray__IReadOnlyList_get_Item<ColorBlock>
+211048:	|-Array.InternalArray__IReadOnlyList_get_Item<RaycastHit>
+211051:	|-Array.InternalArray__IReadOnlyList_get_Item<RaycastHit2D>
+211327:	|-Array.InternalArray__IReadOnlyList_get_Item<BeforeRenderHelper.OrderBlock>
+211396:	|-Array.InternalArray__IReadOnlyList_get_Item<SendMouseEvents.HitInfo>
+212634:	|-Array.InternalArray__Insert<ColorBlock>
+212898:	|-Array.InternalArray__Insert<RaycastHit>
+212901:	|-Array.InternalArray__Insert<RaycastHit2D>
+213177:	|-Array.InternalArray__Insert<BeforeRenderHelper.OrderBlock>
+213246:	|-Array.InternalArray__Insert<SendMouseEvents.HitInfo>
+214484:	|-Array.InternalArray__IndexOf<ColorBlock>
+214748:	|-Array.InternalArray__IndexOf<RaycastHit>
+214751:	|-Array.InternalArray__IndexOf<RaycastHit2D>
+215027:	|-Array.InternalArray__IndexOf<BeforeRenderHelper.OrderBlock>
+215096:	|-Array.InternalArray__IndexOf<SendMouseEvents.HitInfo>
+216331:	|-Array.InternalArray__get_Item<ColorBlock>
+216595:	|-Array.InternalArray__get_Item<RaycastHit>
+216598:	|-Array.InternalArray__get_Item<RaycastHit2D>
+216874:	|-Array.InternalArray__get_Item<BeforeRenderHelper.OrderBlock>
+216943:	|-Array.InternalArray__get_Item<SendMouseEvents.HitInfo>
+218178:	|-Array.InternalArray__set_Item<ColorBlock>
+218442:	|-Array.InternalArray__set_Item<RaycastHit>
+218445:	|-Array.InternalArray__set_Item<RaycastHit2D>
+218721:	|-Array.InternalArray__set_Item<BeforeRenderHelper.OrderBlock>
+218790:	|-Array.InternalArray__set_Item<SendMouseEvents.HitInfo>
+219346:	|-Array.IndexOfImpl<RaycastHit2D>
+219430:	|-Array.IndexOfImpl<BeforeRenderHelper.OrderBlock>
+220087:	internal static bool InternalBlockCopy(Array src, int srcOffsetBytes, Array dst, int dstOffsetBytes, int byteCount) { }
+220109:	public static void BlockCopy(Array src, int srcOffset, Array dst, int dstOffset, int count) { }
+226341:[ReflectionBlocked]
+227426:public sealed class Thread : CriticalFinalizerObject // TypeDefIndex: 4043
+227656:	public static void BeginCriticalRegion() { }
+227660:	public static void EndCriticalRegion() { }
+228333:public sealed class ReaderWriterLock : CriticalFinalizerObject // TypeDefIndex: 4065
+228396:internal sealed class InternalThread : CriticalFinalizerObject // TypeDefIndex: 4067
+228423:	internal int critical_region_level; // 0xB4
+228429:	private IntPtr abort_protected_block_count; // 0xD8
+229364:internal struct ForceAsyncAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4089
+231481:	private bool SpinThenBlockingWait(int millisecondsTimeout, CancellationToken cancellationToken) { }
+234275:	private void ExpandByABlock(int minBlockCharCount) { }
+234284:	private void .ctor(int size, int maxCapacity, StringBuilder previousBlock) { }
+236271:internal sealed class TokenizerShortBlock // TypeDefIndex: 4218
+236274:	internal short[] m_block; // 0x10
+236275:	internal TokenizerShortBlock m_next; // 0x18
+236284:internal sealed class TokenizerStringBlock // TypeDefIndex: 4219
+236287:	internal string[] m_block; // 0x10
+236288:	internal TokenizerStringBlock m_next; // 0x18
+236301:	private TokenizerShortBlock m_headTokens; // 0x18
+236302:	private TokenizerShortBlock m_lastTokens; // 0x20
+236303:	private TokenizerShortBlock m_currentTokens; // 0x28
+236305:	private TokenizerStringBlock m_headStrings; // 0x38
+236306:	private TokenizerStringBlock m_currentStrings; // 0x40
+236451:	private int _blockSize; // 0x30
+236453:	private uint _block; // 0x40
+236540:	private int <numWholeBlocksInBytes>5__4; // 0x50
+236598:	private int <numWholeBlocksInBytes>5__5; // 0x68
+236641:	private int _inputBlockSize; // 0x4C
+236644:	private int _outputBlockSize; // 0x5C
+236647:	private bool _finalBlockTransformed; // 0x62
+236657:	public bool HasFlushedFinalBlock { get; }
+236687:	public bool get_HasFlushedFinalBlock() { }
+236690:	public void FlushFinalBlock() { }
+236799:	public virtual int InputBlockSize { get; }
+236800:	public virtual int OutputBlockSize { get; }
+236801:	public virtual bool CanTransformMultipleBlocks { get; }
+236842:	public virtual int get_InputBlockSize() { }
+236845:	public virtual int get_OutputBlockSize() { }
+236848:	public virtual bool get_CanTransformMultipleBlocks() { }
+236851:	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+236854:	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+236857:	private void ValidateTransformBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+236930:	private static KeySizes[] s_legalBlockSizes; // 0x0
+237196:	private static KeySizes[] s_legalBlockSizes; // 0x0
+237226:	private static ulong QuadWordFromBigEndian(byte[] block) { }
+237342:	private int blockSizeValue; // 0x30
+237351:	protected int BlockSizeValue { get; set; }
+237357:	protected int get_BlockSizeValue() { }
+237360:	protected void set_BlockSizeValue(int value) { }
+237453:	private bool m_useLegacyBlockSize; // 0x61
+237456:	private int BlockSize { get; }
+237467:	private int get_BlockSize() { }
+237475:	private bool m_useLegacyBlockSize; // 0x61
+237478:	private int BlockSize { get; }
+237489:	private int get_BlockSize() { }
+237497:	public abstract int InputBlockSize { get; }
+237498:	public abstract int OutputBlockSize { get; }
+237499:	public abstract bool CanTransformMultipleBlocks { get; }
+237504:	public abstract int get_InputBlockSize();
+237507:	public abstract int get_OutputBlockSize();
+237510:	public abstract bool get_CanTransformMultipleBlocks();
+237513:	public abstract int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset);
+237516:	public abstract byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount);
+237552:	private int m_bytesPerBlock; // 0x48
+237679:	private static KeySizes[] s_legalBlockSizes; // 0x0
+237744:	private static KeySizes[] s_legalBlockSizes; // 0x0
+237799:	private int m_blockSizeBits; // 0x1C
+237800:	private int m_blockSizeBytes; // 0x20
+237801:	private int m_inputBlockSize; // 0x24
+237802:	private int m_outputBlockSize; // 0x28
+237811:	private int[] m_lastBlockBuffer; // 0x68
+237822:	public int InputBlockSize { get; }
+237823:	public int OutputBlockSize { get; }
+237824:	public bool CanTransformMultipleBlocks { get; }
+237829:	internal void .ctor(byte[] rgbKey, CipherMode mode, byte[] rgbIV, int blockSize, int feedbackSize, PaddingMode PaddingValue, RijndaelManagedTransformMode transformMode) { }
+237838:	public int get_InputBlockSize() { }
+237841:	public int get_OutputBlockSize() { }
+237844:	public bool get_CanTransformMultipleBlocks() { }
+237847:	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+237850:	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+237910:	private uint[] _blockDWords; // 0x40
+237936:	private static void MDTransform(uint* blockDWords, uint* state, byte* block) { }
+238118:	private static void SHATransform(uint* expandedBuffer, uint* state, byte* block) { }
+238172:	private static void SHATransform(uint* expandedBuffer, uint* state, byte* block) { }
+238250:	private static void SHATransform(ulong* expandedBuffer, ulong* state, byte* block) { }
+238328:	private static void SHATransform(ulong* expandedBuffer, ulong* state, byte* block) { }
+238454:	protected int BlockSizeValue; // 0x10
+238458:	protected KeySizes[] LegalBlockSizesValue; // 0x28
+238465:	public virtual int BlockSize { get; set; }
+238489:	public virtual int get_BlockSize() { }
+238492:	public virtual void set_BlockSize(int value) { }
+238560:	private static KeySizes[] s_legalBlockSizes; // 0x0
+238636:	internal static string DiscardWhiteSpaces(string inputBuffer) { }
+238639:	internal static string DiscardWhiteSpaces(string inputBuffer, int inputOffset, int inputCount) { }
+238651:	internal static void DWORDFromLittleEndian(uint* x, int digits, byte* block) { }
+238654:	internal static void DWORDToLittleEndian(byte[] block, uint[] x, int digits) { }
+238657:	internal static void DWORDFromBigEndian(uint* x, int digits, byte* block) { }
+238660:	internal static void DWORDToBigEndian(byte[] block, uint[] x, int digits) { }
+238663:	internal static void QuadWordFromBigEndian(ulong* x, int digits, byte* block) { }
+238666:	internal static void QuadWordToBigEndian(byte[] block, ulong[] x, int digits) { }
+238714:	internal static readonly int BLOCK_BIT_SIZE; // 0x8
+238715:	internal static readonly int BLOCK_BYTE_SIZE; // 0xC
+238744:	public void ProcessBlock(byte[] input, byte[] output) { }
+238843:	private void ProcessBlock(byte[] inputBuffer, int inputOffset) { }
+238846:	private void ProcessFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+238980:	private void ProcessBlock(byte[] inputBuffer, uint inputOffset) { }
+238989:	private void ProcessFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+240316:	public void OnIgnorableWhitespace(string s) { }
+248216:public abstract class SafeHandle : CriticalFinalizerObject, IDisposable // TypeDefIndex: 4605
+248765:public abstract class CriticalFinalizerObject // TypeDefIndex: 4624
+248934:public struct ConfiguredValueTaskAwaitable.ConfiguredValueTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4631
+248979:public struct ConfiguredValueTaskAwaitable.ConfiguredValueTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4633
+249234:public interface ICriticalNotifyCompletion : INotifyCompletion // TypeDefIndex: 4644
+249473:public struct ValueTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4661
+249506:public struct ValueTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4662
+249592:public struct TaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4664
+249639:public struct TaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4665
+249858:public struct ConfiguredTaskAwaitable.ConfiguredTaskAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4666
+249904:public struct ConfiguredTaskAwaitable.ConfiguredTaskAwaiter<TResult> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4668
+250216:internal class ReflectionBlockedAttribute : Attribute // TypeDefIndex: 4670
+251639:public struct YieldAwaitable.YieldAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 4680
+252304:	|-RuntimeHelpers.IsReferenceOrContainsReferences<RaycastHit2D>
+252412:	|-RuntimeHelpers.IsReferenceOrContainsReferences<BeforeRenderHelper.OrderBlock>
+252714:	|-Unsafe.Add<RaycastHit2D>
+252801:	|-Unsafe.Add<BeforeRenderHelper.OrderBlock>
+253146:	|-Unsafe.As<byte, RaycastHit2D>
+253230:	|-Unsafe.As<byte, BeforeRenderHelper.OrderBlock>
+253456:	public static void InitBlockUnaligned(ref byte startAddress, byte value, uint byteCount) { }
+253717:	|-Unsafe.IsAddressLessThan<RaycastHit2D>
+253801:	|-Unsafe.IsAddressLessThan<BeforeRenderHelper.OrderBlock>
+255294:	public virtual bool IsSecurityCritical { get; }
+255355:	public virtual bool get_IsSecurityCritical() { }
+255683:public enum ProcessorArchitecture // TypeDefIndex: 4762
+255687:	public const ProcessorArchitecture None = 0;
+255688:	public const ProcessorArchitecture MSIL = 1;
+255689:	public const ProcessorArchitecture X86 = 2;
+255690:	public const ProcessorArchitecture IA64 = 3;
+255691:	public const ProcessorArchitecture Amd64 = 4;
+255692:	public const ProcessorArchitecture Arm = 5;
+257253:	private ProcessorArchitecture processor_architecture; // 0x68
+257901:	public override bool IsSecurityCritical { get; }
+258064:	public override bool get_IsSecurityCritical() { }
+258087:	public override bool IsSecurityCritical { get; }
+258181:	public override bool get_IsSecurityCritical() { }
+260217:	private bool _isBlocked; // 0x56
+262120:	internal IAsyncResult BlockingBeginRead(byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
+262123:	internal static int BlockingEndRead(IAsyncResult asyncResult) { }
+262126:	internal IAsyncResult BlockingBeginWrite(byte[] buffer, int offset, int count, AsyncCallback callback, object state) { }
+262129:	internal static void BlockingEndWrite(IAsyncResult asyncResult) { }
+263573:public abstract class FileSystemEnumerator<TResult> : CriticalFinalizerObject, IEnumerator<TResult>, IDisposable, IEnumerator // TypeDefIndex: 4920
+263901:	internal static bool IsWhiteSpace(string s, int index) { }
+263904:	internal static bool IsWhiteSpace(char c) { }
+264761:	internal static int SkipWhiteSpacesAndNonLetter(string pattern, int currentIndex) { }
+264813:	public const DateTimeStyles AllowLeadingWhite = 1;
+264814:	public const DateTimeStyles AllowTrailingWhite = 2;
+264815:	public const DateTimeStyles AllowInnerWhite = 4;
+264816:	public const DateTimeStyles AllowWhiteSpaces = 7;
+264979:	public const NumberStyles AllowLeadingWhite = 1;
+264980:	public const NumberStyles AllowTrailingWhite = 2;
+268048:	public const EventLevel Critical = 1;
+273162:	|-ReadOnlyCollection<RaycastHit2D>..ctor
+273246:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>..ctor
+273503:	|-ReadOnlyCollection<RaycastHit2D>.get_Count
+273587:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.get_Count
+273844:	|-ReadOnlyCollection<RaycastHit2D>.get_Item
+273928:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.get_Item
+274185:	|-ReadOnlyCollection<RaycastHit2D>.Contains
+274269:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.Contains
+274526:	|-ReadOnlyCollection<RaycastHit2D>.CopyTo
+274610:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.CopyTo
+274867:	|-ReadOnlyCollection<RaycastHit2D>.GetEnumerator
+274951:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.GetEnumerator
+275208:	|-ReadOnlyCollection<RaycastHit2D>.IndexOf
+275292:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.IndexOf
+275549:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.ICollection<T>.get_IsReadOnly
+275633:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.ICollection<T>.get_IsReadOnly
+275890:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.IList<T>.get_Item
+275974:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.IList<T>.get_Item
+276231:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.IList<T>.set_Item
+276315:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.IList<T>.set_Item
+276572:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.ICollection<T>.Add
+276656:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.ICollection<T>.Add
+276913:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.ICollection<T>.Clear
+276997:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.ICollection<T>.Clear
+277254:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.IList<T>.Insert
+277338:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.IList<T>.Insert
+277595:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.ICollection<T>.Remove
+277679:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.ICollection<T>.Remove
+277936:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.Generic.IList<T>.RemoveAt
+278020:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.IList<T>.RemoveAt
+278277:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IEnumerable.GetEnumerator
+278361:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerable.GetEnumerator
+278618:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.ICollection.get_IsSynchronized
+278702:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.get_IsSynchronized
+278959:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.ICollection.get_SyncRoot
+279043:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.get_SyncRoot
+279300:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.ICollection.CopyTo
+279384:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.CopyTo
+279641:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.get_IsFixedSize
+279725:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_IsFixedSize
+279982:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.get_IsReadOnly
+280066:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_IsReadOnly
+280323:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.get_Item
+280407:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_Item
+280664:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.set_Item
+280748:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.set_Item
+281005:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.Add
+281089:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Add
+281346:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.Clear
+281430:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Clear
+281687:	|-ReadOnlyCollection<RaycastHit2D>.IsCompatibleObject
+281771:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.IsCompatibleObject
+282028:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.Contains
+282112:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Contains
+282369:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.IndexOf
+282453:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.IndexOf
+282710:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.Insert
+282794:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Insert
+283051:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.Remove
+283135:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Remove
+283392:	|-ReadOnlyCollection<RaycastHit2D>.System.Collections.IList.RemoveAt
+283476:	|-ReadOnlyCollection<BeforeRenderHelper.OrderBlock>.System.Collections.IList.RemoveAt
+305418:	|-List.Enumerator<RaycastHit2D>..ctor
+305502:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>..ctor
+305753:	|-List.Enumerator<RaycastHit2D>.Dispose
+305837:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.Dispose
+306088:	|-List.Enumerator<RaycastHit2D>.MoveNext
+306172:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.MoveNext
+306423:	|-List.Enumerator<RaycastHit2D>.MoveNextRare
+306507:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.MoveNextRare
+306758:	|-List.Enumerator<RaycastHit2D>.get_Current
+306842:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.get_Current
+307093:	|-List.Enumerator<RaycastHit2D>.System.Collections.IEnumerator.get_Current
+307177:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.get_Current
+307428:	|-List.Enumerator<RaycastHit2D>.System.Collections.IEnumerator.Reset
+307512:	|-List.Enumerator<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerator.Reset
+307792:	|-List<RaycastHit2D>..ctor
+307876:	|-List<BeforeRenderHelper.OrderBlock>..ctor
+308127:	|-List<RaycastHit2D>..ctor
+308211:	|-List<BeforeRenderHelper.OrderBlock>..ctor
+308462:	|-List<RaycastHit2D>..ctor
+308546:	|-List<BeforeRenderHelper.OrderBlock>..ctor
+308797:	|-List<RaycastHit2D>.get_Capacity
+308881:	|-List<BeforeRenderHelper.OrderBlock>.get_Capacity
+309132:	|-List<RaycastHit2D>.set_Capacity
+309216:	|-List<BeforeRenderHelper.OrderBlock>.set_Capacity
+309467:	|-List<RaycastHit2D>.get_Count
+309551:	|-List<BeforeRenderHelper.OrderBlock>.get_Count
+309802:	|-List<RaycastHit2D>.System.Collections.IList.get_IsFixedSize
+309886:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_IsFixedSize
+310137:	|-List<RaycastHit2D>.System.Collections.Generic.ICollection<T>.get_IsReadOnly
+310221:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.ICollection<T>.get_IsReadOnly
+310472:	|-List<RaycastHit2D>.System.Collections.IList.get_IsReadOnly
+310556:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_IsReadOnly
+310807:	|-List<RaycastHit2D>.System.Collections.ICollection.get_IsSynchronized
+310891:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.get_IsSynchronized
+311142:	|-List<RaycastHit2D>.System.Collections.ICollection.get_SyncRoot
+311226:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.get_SyncRoot
+311477:	|-List<RaycastHit2D>.get_Item
+311561:	|-List<BeforeRenderHelper.OrderBlock>.get_Item
+311812:	|-List<RaycastHit2D>.set_Item
+311896:	|-List<BeforeRenderHelper.OrderBlock>.set_Item
+312147:	|-List<RaycastHit2D>.IsCompatibleObject
+312231:	|-List<BeforeRenderHelper.OrderBlock>.IsCompatibleObject
+312482:	|-List<RaycastHit2D>.System.Collections.IList.get_Item
+312566:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.get_Item
+312817:	|-List<RaycastHit2D>.System.Collections.IList.set_Item
+312901:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.set_Item
+313152:	|-List<RaycastHit2D>.Add
+313236:	|-List<BeforeRenderHelper.OrderBlock>.Add
+313487:	|-List<RaycastHit2D>.AddWithResize
+313571:	|-List<BeforeRenderHelper.OrderBlock>.AddWithResize
+313822:	|-List<RaycastHit2D>.System.Collections.IList.Add
+313906:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Add
+314157:	|-List<RaycastHit2D>.AddRange
+314241:	|-List<BeforeRenderHelper.OrderBlock>.AddRange
+314492:	|-List<RaycastHit2D>.AsReadOnly
+314576:	|-List<BeforeRenderHelper.OrderBlock>.AsReadOnly
+314827:	|-List<RaycastHit2D>.BinarySearch
+314911:	|-List<BeforeRenderHelper.OrderBlock>.BinarySearch
+315162:	|-List<RaycastHit2D>.BinarySearch
+315246:	|-List<BeforeRenderHelper.OrderBlock>.BinarySearch
+315497:	|-List<RaycastHit2D>.BinarySearch
+315581:	|-List<BeforeRenderHelper.OrderBlock>.BinarySearch
+315832:	|-List<RaycastHit2D>.Clear
+315916:	|-List<BeforeRenderHelper.OrderBlock>.Clear
+316167:	|-List<RaycastHit2D>.Contains
+316251:	|-List<BeforeRenderHelper.OrderBlock>.Contains
+316502:	|-List<RaycastHit2D>.System.Collections.IList.Contains
+316586:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Contains
+316848:	|-List<RaycastHit2D>.CopyTo
+316932:	|-List<BeforeRenderHelper.OrderBlock>.CopyTo
+317183:	|-List<RaycastHit2D>.System.Collections.ICollection.CopyTo
+317267:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.ICollection.CopyTo
+317518:	|-List<RaycastHit2D>.CopyTo
+317602:	|-List<BeforeRenderHelper.OrderBlock>.CopyTo
+317853:	|-List<RaycastHit2D>.EnsureCapacity
+317937:	|-List<BeforeRenderHelper.OrderBlock>.EnsureCapacity
+318188:	|-List<RaycastHit2D>.Exists
+318272:	|-List<BeforeRenderHelper.OrderBlock>.Exists
+318523:	|-List<RaycastHit2D>.Find
+318607:	|-List<BeforeRenderHelper.OrderBlock>.Find
+318858:	|-List<RaycastHit2D>.FindAll
+318942:	|-List<BeforeRenderHelper.OrderBlock>.FindAll
+319193:	|-List<RaycastHit2D>.FindIndex
+319277:	|-List<BeforeRenderHelper.OrderBlock>.FindIndex
+319528:	|-List<RaycastHit2D>.FindIndex
+319612:	|-List<BeforeRenderHelper.OrderBlock>.FindIndex
+319863:	|-List<RaycastHit2D>.FindLastIndex
+319947:	|-List<BeforeRenderHelper.OrderBlock>.FindLastIndex
+320198:	|-List<RaycastHit2D>.FindLastIndex
+320282:	|-List<BeforeRenderHelper.OrderBlock>.FindLastIndex
+320533:	|-List<RaycastHit2D>.ForEach
+320617:	|-List<BeforeRenderHelper.OrderBlock>.ForEach
+320868:	|-List<RaycastHit2D>.GetEnumerator
+320952:	|-List<BeforeRenderHelper.OrderBlock>.GetEnumerator
+321203:	|-List<RaycastHit2D>.System.Collections.Generic.IEnumerable<T>.GetEnumerator
+321287:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.Generic.IEnumerable<T>.GetEnumerator
+321538:	|-List<RaycastHit2D>.System.Collections.IEnumerable.GetEnumerator
+321622:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IEnumerable.GetEnumerator
+321873:	|-List<RaycastHit2D>.GetRange
+321957:	|-List<BeforeRenderHelper.OrderBlock>.GetRange
+322208:	|-List<RaycastHit2D>.IndexOf
+322292:	|-List<BeforeRenderHelper.OrderBlock>.IndexOf
+322543:	|-List<RaycastHit2D>.System.Collections.IList.IndexOf
+322627:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.IndexOf
+322878:	|-List<RaycastHit2D>.Insert
+322962:	|-List<BeforeRenderHelper.OrderBlock>.Insert
+323213:	|-List<RaycastHit2D>.System.Collections.IList.Insert
+323297:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Insert
+323548:	|-List<RaycastHit2D>.InsertRange
+323632:	|-List<BeforeRenderHelper.OrderBlock>.InsertRange
+323883:	|-List<RaycastHit2D>.Remove
+323967:	|-List<BeforeRenderHelper.OrderBlock>.Remove
+324218:	|-List<RaycastHit2D>.System.Collections.IList.Remove
+324302:	|-List<BeforeRenderHelper.OrderBlock>.System.Collections.IList.Remove
+324553:	|-List<RaycastHit2D>.RemoveAll
+324637:	|-List<BeforeRenderHelper.OrderBlock>.RemoveAll
+324888:	|-List<RaycastHit2D>.RemoveAt
+324972:	|-List<BeforeRenderHelper.OrderBlock>.RemoveAt
+325223:	|-List<RaycastHit2D>.RemoveRange
+325307:	|-List<BeforeRenderHelper.OrderBlock>.RemoveRange
+325558:	|-List<RaycastHit2D>.Reverse
+325642:	|-List<BeforeRenderHelper.OrderBlock>.Reverse
+325893:	|-List<RaycastHit2D>.Reverse
+325977:	|-List<BeforeRenderHelper.OrderBlock>.Reverse
+326228:	|-List<RaycastHit2D>.Sort
+326312:	|-List<BeforeRenderHelper.OrderBlock>.Sort
+326563:	|-List<RaycastHit2D>.Sort
+326647:	|-List<BeforeRenderHelper.OrderBlock>.Sort
+326898:	|-List<RaycastHit2D>.Sort
+326982:	|-List<BeforeRenderHelper.OrderBlock>.Sort
+327233:	|-List<RaycastHit2D>.Sort
+327317:	|-List<BeforeRenderHelper.OrderBlock>.Sort
+327568:	|-List<RaycastHit2D>.ToArray
+327652:	|-List<BeforeRenderHelper.OrderBlock>.ToArray
+327903:	|-List<RaycastHit2D>.TrimExcess
+327987:	|-List<BeforeRenderHelper.OrderBlock>.TrimExcess
+328238:	|-List<RaycastHit2D>.TrueForAll
+328322:	|-List<BeforeRenderHelper.OrderBlock>.TrueForAll
+328573:	|-List<RaycastHit2D>.AddEnumerable
+328657:	|-List<BeforeRenderHelper.OrderBlock>.AddEnumerable
+328908:	|-List<RaycastHit2D>..cctor
+328992:	|-List<BeforeRenderHelper.OrderBlock>..cctor
+331877:	|-ArraySortHelper<RaycastHit>.Sort
+331880:	|-ArraySortHelper<RaycastHit2D>.Sort
+331964:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.Sort
+332215:	|-ArraySortHelper<RaycastHit>.BinarySearch
+332218:	|-ArraySortHelper<RaycastHit2D>.BinarySearch
+332302:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.BinarySearch
+332553:	|-ArraySortHelper<RaycastHit>.Sort
+332556:	|-ArraySortHelper<RaycastHit2D>.Sort
+332640:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.Sort
+332891:	|-ArraySortHelper<RaycastHit>.InternalBinarySearch
+332894:	|-ArraySortHelper<RaycastHit2D>.InternalBinarySearch
+332978:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.InternalBinarySearch
+333229:	|-ArraySortHelper<RaycastHit>.SwapIfGreater
+333232:	|-ArraySortHelper<RaycastHit2D>.SwapIfGreater
+333316:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.SwapIfGreater
+333567:	|-ArraySortHelper<RaycastHit>.Swap
+333570:	|-ArraySortHelper<RaycastHit2D>.Swap
+333654:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.Swap
+333905:	|-ArraySortHelper<RaycastHit>.IntrospectiveSort
+333908:	|-ArraySortHelper<RaycastHit2D>.IntrospectiveSort
+333992:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.IntrospectiveSort
+334243:	|-ArraySortHelper<RaycastHit>.IntroSort
+334246:	|-ArraySortHelper<RaycastHit2D>.IntroSort
+334330:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.IntroSort
+334581:	|-ArraySortHelper<RaycastHit>.PickPivotAndPartition
+334584:	|-ArraySortHelper<RaycastHit2D>.PickPivotAndPartition
+334668:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.PickPivotAndPartition
+334919:	|-ArraySortHelper<RaycastHit>.Heapsort
+334922:	|-ArraySortHelper<RaycastHit2D>.Heapsort
+335006:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.Heapsort
+335257:	|-ArraySortHelper<RaycastHit>.DownHeap
+335260:	|-ArraySortHelper<RaycastHit2D>.DownHeap
+335344:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.DownHeap
+335595:	|-ArraySortHelper<RaycastHit>.InsertionSort
+335598:	|-ArraySortHelper<RaycastHit2D>.InsertionSort
+335682:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.InsertionSort
+335933:	|-ArraySortHelper<RaycastHit>.get_Default
+335936:	|-ArraySortHelper<RaycastHit2D>.get_Default
+336020:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>.get_Default
+336271:	|-ArraySortHelper<RaycastHit>..ctor
+336274:	|-ArraySortHelper<RaycastHit2D>..ctor
+336358:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>..ctor
+336609:	|-ArraySortHelper<RaycastHit>..cctor
+336612:	|-ArraySortHelper<RaycastHit2D>..cctor
+336696:	|-ArraySortHelper<BeforeRenderHelper.OrderBlock>..cctor
+336804:	private static void SwapIfGreaterWithItems(TKey[] keys, TValue[] values, IComparer<TKey> comparer, int a, int b) { }
+336808:	|-ArraySortHelper<int, int>.SwapIfGreaterWithItems
+336811:	|-ArraySortHelper<object, int>.SwapIfGreaterWithItems
+336814:	|-ArraySortHelper<ulong, object>.SwapIfGreaterWithItems
+336817:	|-ArraySortHelper<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.SwapIfGreaterWithItems
+337471:	|-Comparer<RaycastHit>.get_Default
+337474:	|-Comparer<RaycastHit2D>.get_Default
+337567:	|-Comparer<BeforeRenderHelper.OrderBlock>.get_Default
+338112:	|-Comparer<RaycastHit>.CreateComparer
+338115:	|-Comparer<RaycastHit2D>.CreateComparer
+338208:	|-Comparer<BeforeRenderHelper.OrderBlock>.CreateComparer
+338761:	|-Comparer<RaycastHit>.System.Collections.IComparer.Compare
+338764:	|-Comparer<RaycastHit2D>.System.Collections.IComparer.Compare
+338857:	|-Comparer<BeforeRenderHelper.OrderBlock>.System.Collections.IComparer.Compare
+339402:	|-Comparer<RaycastHit>..ctor
+339405:	|-Comparer<RaycastHit2D>..ctor
+339498:	|-Comparer<BeforeRenderHelper.OrderBlock>..ctor
+341496:	|-ObjectComparer<RaycastHit>.Compare
+341499:	|-ObjectComparer<RaycastHit2D>.Compare
+341592:	|-ObjectComparer<BeforeRenderHelper.OrderBlock>.Compare
+342137:	|-ObjectComparer<RaycastHit>.Equals
+342140:	|-ObjectComparer<RaycastHit2D>.Equals
+342233:	|-ObjectComparer<BeforeRenderHelper.OrderBlock>.Equals
+342778:	|-ObjectComparer<RaycastHit>.GetHashCode
+342781:	|-ObjectComparer<RaycastHit2D>.GetHashCode
+342874:	|-ObjectComparer<BeforeRenderHelper.OrderBlock>.GetHashCode
+343419:	|-ObjectComparer<RaycastHit>..ctor
+343422:	|-ObjectComparer<RaycastHit2D>..ctor
+343515:	|-ObjectComparer<BeforeRenderHelper.OrderBlock>..ctor
+344029:	|-EqualityComparer<ColorBlock>.get_Default
+344158:	|-EqualityComparer<RaycastHit2D>.get_Default
+344281:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.get_Default
+344826:	|-EqualityComparer<ColorBlock>.CreateComparer
+344955:	|-EqualityComparer<RaycastHit2D>.CreateComparer
+345078:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.CreateComparer
+345639:	|-EqualityComparer<ColorBlock>.IndexOf
+345768:	|-EqualityComparer<RaycastHit2D>.IndexOf
+345891:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.IndexOf
+346436:	|-EqualityComparer<ColorBlock>.LastIndexOf
+346565:	|-EqualityComparer<RaycastHit2D>.LastIndexOf
+346688:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.LastIndexOf
+347233:	|-EqualityComparer<ColorBlock>.System.Collections.IEqualityComparer.GetHashCode
+347362:	|-EqualityComparer<RaycastHit2D>.System.Collections.IEqualityComparer.GetHashCode
+347485:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.System.Collections.IEqualityComparer.GetHashCode
+348030:	|-EqualityComparer<ColorBlock>.System.Collections.IEqualityComparer.Equals
+348159:	|-EqualityComparer<RaycastHit2D>.System.Collections.IEqualityComparer.Equals
+348282:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>.System.Collections.IEqualityComparer.Equals
+348827:	|-EqualityComparer<ColorBlock>..ctor
+348956:	|-EqualityComparer<RaycastHit2D>..ctor
+349079:	|-EqualityComparer<BeforeRenderHelper.OrderBlock>..ctor
+349562:	|-GenericEqualityComparer<ColorBlock>.Equals
+350044:	|-GenericEqualityComparer<ColorBlock>.GetHashCode
+350526:	|-GenericEqualityComparer<ColorBlock>.IndexOf
+351008:	|-GenericEqualityComparer<ColorBlock>.LastIndexOf
+351490:	|-GenericEqualityComparer<ColorBlock>.Equals
+351972:	|-GenericEqualityComparer<ColorBlock>.GetHashCode
+352454:	|-GenericEqualityComparer<ColorBlock>..ctor
+353180:	|-ObjectEqualityComparer<ColorBlock>.Equals
+353309:	|-ObjectEqualityComparer<RaycastHit2D>.Equals
+353432:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.Equals
+353977:	|-ObjectEqualityComparer<ColorBlock>.GetHashCode
+354106:	|-ObjectEqualityComparer<RaycastHit2D>.GetHashCode
+354229:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.GetHashCode
+354774:	|-ObjectEqualityComparer<ColorBlock>.IndexOf
+354903:	|-ObjectEqualityComparer<RaycastHit2D>.IndexOf
+355026:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.IndexOf
+355571:	|-ObjectEqualityComparer<ColorBlock>.LastIndexOf
+355700:	|-ObjectEqualityComparer<RaycastHit2D>.LastIndexOf
+355823:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.LastIndexOf
+356368:	|-ObjectEqualityComparer<ColorBlock>.Equals
+356497:	|-ObjectEqualityComparer<RaycastHit2D>.Equals
+356620:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.Equals
+357165:	|-ObjectEqualityComparer<ColorBlock>.GetHashCode
+357294:	|-ObjectEqualityComparer<RaycastHit2D>.GetHashCode
+357417:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>.GetHashCode
+357962:	|-ObjectEqualityComparer<ColorBlock>..ctor
+358091:	|-ObjectEqualityComparer<RaycastHit2D>..ctor
+358214:	|-ObjectEqualityComparer<BeforeRenderHelper.OrderBlock>..ctor
+361563:	private HashSet<int> m_TreeItemIdsWithItemWrappers; // 0x48
+366398:	public void RefreshItems() { }
+375808:	public const ScrollView.TouchScrollingResult Block = 2;
+391034:	public WhiteSpace whiteSpace { get; }
+391308:	public WhiteSpace get_whiteSpace() { }
+394284:	public WhiteSpace whiteSpace; // 0x80
+396362:public enum WhiteSpace // TypeDefIndex: 5927
+396366:	public const WhiteSpace Normal = 0;
+396367:	public const WhiteSpace NoWrap = 1;
+406859:	public static void SetVectorArray<T>(MaterialPropertyBlock props, int name, NativeSlice<T> vector4s) { }
+406954:	private static void SetVectorArray(MaterialPropertyBlock props, int name, IntPtr vector4s, int count) { }
+406969:	public static void SetPropertyBlock(MaterialPropertyBlock props) { }
+407921:	public MaterialPropertyBlock matPropBlock; // 0x10
+407969:	private bool m_BlockDirtyRegistration; // 0x78
+408818:	private MaterialPropertyBlock m_Properties; // 0x20
+408923:	public void Bind(TextureId id, float sdfScale, int slot, MaterialPropertyBlock mat) { }
+409380:	public MaterialPropertyBlock stateMatProps; // 0x0
+409385:	public bool mustApplyCommonBlock; // 0x31
+409386:	public bool mustApplyStateBlock; // 0x32
+409444:	private MaterialPropertyBlock m_StandardMatProps; // 0x58
+409600:	public void EvaluateChain(RenderChainCommand head, Material initialMat, Material defaultMat, Texture gradientSettings, Texture shaderInfo, float pixelsPerPoint, NativeSlice<Transform3x4> transforms, NativeSlice<Vector4> clipRects, MaterialPropertyBlock stateMatProps, bool allowMaterialChange, ref Exception immediateException) { }
+409661:private class BestFitAllocator.BlockPool : LinkedPool<BestFitAllocator.Block> // TypeDefIndex: 6222
+409666:	private static BestFitAllocator.Block CreateBlock() { }
+409669:	private static void ResetBlock(BestFitAllocator.Block block) { }
+409676:private class BestFitAllocator.Block : LinkedPoolItem<BestFitAllocator.Block> // TypeDefIndex: 6223
+409681:	public BestFitAllocator.Block prev; // 0x20
+409682:	public BestFitAllocator.Block next; // 0x28
+409683:	public BestFitAllocator.Block prevAvailable; // 0x30
+409684:	public BestFitAllocator.Block nextAvailable; // 0x38
+409706:	private BestFitAllocator.Block m_FirstBlock; // 0x18
+409707:	private BestFitAllocator.Block m_FirstAvailableBlock; // 0x20
+409708:	private BestFitAllocator.BlockPool m_BlockPool; // 0x28
+409734:	private BestFitAllocator.Block CoalesceBlockWithPrevious(BestFitAllocator.Block block) { }
+409737:	private BestFitAllocator.Block BestFitFindAvailableBlock(uint size) { }
+409740:	private void SplitBlock(BestFitAllocator.Block block, uint size) { }
+410604:	public static WhiteSpace whiteSpace { get; }
+410854:	public static WhiteSpace get_whiteSpace() { }
+410983:	public const StyleEnumType WhiteSpace = 20;
+411083:	public const StylePropertyId WhiteSpace = 65548;
+414607:	private bool ignoreWhitespace; // 0x13A
+415248:	protected void WriteHtmlElementTextBlock(char* pSrc, char* pSrcEnd) { }
+415251:	protected void WriteHtmlAttributeTextBlock(char* pSrc, char* pSrcEnd) { }
+415268:	private int endBlockPos; // 0xF0
+415389:	protected void WriteHtmlElementTextBlock(char* pSrc, char* pSrcEnd) { }
+415392:	protected void WriteHtmlAttributeTextBlock(char* pSrc, char* pSrcEnd) { }
+415409:	private int endBlockPos; // 0xC0
+415910:	public override void WriteWhitespace(string ws) { }
+415989:	public const ElementProperties BLOCK_WS = 64;
+416134:	public override void WriteWhitespace(string ws) { }
+416137:	public override void WriteString(string textBlock) { }
+416212:	public override void WriteWhitespace(string ws) { }
+416215:	public override void WriteString(string textBlock) { }
+416351:public enum WhitespaceHandling // TypeDefIndex: 6379
+416355:	public const WhitespaceHandling All = 0;
+416356:	public const WhitespaceHandling Significant = 1;
+416357:	public const WhitespaceHandling None = 2;
+416725:	public override void WriteWhitespace(string ws) { }
+416821:	public override void WriteWhitespace(string ws) { }
+416896:	private bool TextBlockCreatesWriter(string textBlock) { }
+417008:	public override void WriteWhitespace(string ws) { }
+417041:	protected void WriteAttributeTextBlock(char* pSrc, char* pSrcEnd) { }
+417044:	protected void WriteElementTextBlock(char* pSrc, char* pSrcEnd) { }
+417110:	protected void ValidateContentChars(string chars, string propertyName, bool allowOnlyWhitespace) { }
+417172:	public override void WriteWhitespace(string ws) { }
+417209:	public const XmlEventCache.XmlEventType Whitespace = 8;
+417326:	public override void WriteWhitespace(string ws) { }
+417537:	public override void WriteWhitespace(string ws) { }
+417852:	private bool ignoreWhitespace; // 0x48
+417877:	public bool IgnoreWhitespace { get; set; }
+417958:	public bool get_IgnoreWhitespace() { }
+417961:	public void set_IgnoreWhitespace(bool value) { }
+418152:	public WhitespaceHandling WhitespaceHandling { set; }
+418307:	public void set_WhitespaceHandling(WhitespaceHandling value) { }
+418853:	private WhitespaceHandling whitespaceHandling; // 0x104
+418934:	internal WhitespaceHandling WhitespaceHandling { set; }
+419174:	internal void set_WhitespaceHandling(WhitespaceHandling value) { }
+419492:	private bool ParseRootLevelWhitespace() { }
+419552:	private int EatWhitespaces(StringBuilder sb) { }
+419627:	private XmlNodeType GetWhitespaceType() { }
+419693:	private void ThrowExpectingWhitespace(int pos) { }
+419780:	internal static void BlockCopyChars(char[] src, int srcOffset, char[] dst, int dstOffset, int count) { }
+419783:	internal static void BlockCopy(byte[] src, int srcOffset, byte[] dst, int dstOffset, int count) { }
+419886:	public const XmlTextWriter.Token Whitespace = 12;
+420004:	public override void WriteWhitespace(string ws) { }
+420200:	public override void WriteWhitespace(string ws) { }
+420230:	protected void WriteAttributeTextBlock(char* pSrc, char* pSrcEnd) { }
+420233:	protected void WriteElementTextBlock(char* pSrc, char* pSrcEnd) { }
+420302:	protected void ValidateContentChars(string chars, string propertyName, bool allowOnlyWhitespace) { }
+420361:	public override void WriteWhitespace(string ws) { }
+420820:	public const XmlWellFormedWriter.Token Whitespace = 14;
+420934:	public const XmlWellFormedWriter.AttributeValueCache.ItemType Whitespace = 3;
+421000:	internal void WriteWhitespace(string ws) { }
+421132:	public override void WriteWhitespace(string ws) { }
+421323:	public abstract void WriteWhitespace(string ws);
+423166:	private bool preserveWhitespace; // 0x92
+423180:	internal string strNonSignificantWhitespaceName; // 0xF8
+423181:	internal string strSignificantWhitespaceName; // 0x100
+423212:	public bool PreserveWhitespace { set; }
+423388:	public virtual XmlSignificantWhitespace CreateSignificantWhitespace(string text) { }
+423403:	public virtual XmlWhitespace CreateWhitespace(string text) { }
+423439:	public void set_PreserveWhitespace(bool value) { }
+424121:	private bool preserveWhitespace; // 0x20
+424129:	internal void Load(XmlDocument doc, XmlReader reader, bool preserveWhitespace) { }
+424138:	private XmlNode LoadNode(bool skipOverWhitespace) { }
+425292:public class XmlSignificantWhitespace : XmlCharacterData // TypeDefIndex: 6498
+425448:public class XmlWhitespace : XmlCharacterData // TypeDefIndex: 6501
+425894:	private bool whitespaceSeen; // 0x6C
+426021:	private DtdParser.Token GetToken(bool needWhiteSpace) { }
+426332:	public bool IsWhiteSpace(char ch) { }
+426383:	internal bool IsOnlyWhitespace(string str) { }
+426386:	internal int IsOnlyWhitespaceWithPos(string str) { }
+426443:	internal static readonly char[] WhitespaceChars; // 0x30
+427438:	public const XmlNodeType Whitespace = 13;
+427439:	public const XmlNodeType SignificantWhitespace = 14;
+427776:public abstract class XPathItem // TypeDefIndex: 6563
+427840:public abstract class XPathNavigator : XPathItem, ICloneable, IXPathNavigable, IXmlNamespaceResolver // TypeDefIndex: 6565
+428156:	public const XPathNodeType SignificantWhitespace = 5;
+428157:	public const XPathNodeType Whitespace = 6;
+431250:	internal static bool CollapseWhiteSpaceIntoEmptyString { get; }
+431261:	internal static bool get_CollapseWhiteSpaceIntoEmptyString() { }
+431298:	public abstract bool Whitespace { get; }
+431312:	public abstract bool get_Whitespace();
+431315:	public abstract bool PreserveWhitespace(XPathNavigator node);
+431559:	public override bool PreserveWhitespace { get; }
+431567:	public override bool get_PreserveWhitespace() { }
+431697:	public virtual bool PreserveWhitespace { get; }
+431744:	public virtual bool get_PreserveWhitespace() { }
+431759:	public void ValidateWhitespace() { }
+432556:	public bool PreserveWhitespace { get; }
+432572:	public bool get_PreserveWhitespace() { }
+432884:	public const RestrictionFlags WhiteSpace = 32;
+432894:internal enum XmlSchemaWhiteSpace // TypeDefIndex: 6708
+432898:	public const XmlSchemaWhiteSpace Preserve = 0;
+432899:	public const XmlSchemaWhiteSpace Replace = 1;
+432900:	public const XmlSchemaWhiteSpace Collapse = 2;
+432912:	internal XmlSchemaWhiteSpace WhiteSpace; // 0x30
+433072:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433188:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433335:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433361:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433380:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433389:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433402:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433411:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433424:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433436:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433469:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433490:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433520:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433541:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433571:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433592:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433623:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433644:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433674:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433695:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433762:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433786:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+433963:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+433984:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434014:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434035:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434066:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434090:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434122:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434148:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434165:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434174:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434207:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434215:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+434374:	internal override XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+434400:	internal override XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet() { }
+435063:	public override bool PreserveWhitespace { get; }
+435104:	public override bool get_PreserveWhitespace() { }
+435194:	internal void CompileWhitespaceFacet(XmlSchemaFacet facet) { }
+435293:	internal void CheckWhitespaceFacets(ref string s, XmlSchemaDatatype datatype) { }
+435924:	private XmlSchemaDerivationMethod blockDefault; // 0x70
+436499:	private XmlSchemaDerivationMethod blockDefault; // 0x5C
+436754:	private XmlSchemaDerivationMethod block; // 0x90
+436765:	internal XmlSchemaDerivationMethod Block { get; set; }
+436828:	internal XmlSchemaDerivationMethod get_Block() { }
+436831:	internal void set_Block(XmlSchemaDerivationMethod value) { }
+437259:	public const SchemaNames.Token SchemaBlockDefault = 52;
+437262:	public const SchemaNames.Token SchemaBlock = 55;
+437324:	public const SchemaNames.Token XsdWhitespace = 117;
+437408:	public XmlQualifiedName QnBlockDefault; // 0x250
+437411:	public XmlQualifiedName QnBlock; // 0x268
+437473:	public XmlQualifiedName QnXsdWhiteSpace; // 0x458
+438386:	public override bool PreserveWhitespace { get; }
+438439:	public override bool get_PreserveWhitespace() { }
+438506:public sealed class XmlAtomicValue : XPathItem, ICloneable // TypeDefIndex: 6836
+438604:	private XmlSchemaDerivationMethod blockDefault; // 0x3C
+438639:	[Xml("blockDefault")]
+438640:	public XmlSchemaDerivationMethod BlockDefault { get; set; }
+438724:	public XmlSchemaDerivationMethod get_BlockDefault() { }
+438727:	public void set_BlockDefault(XmlSchemaDerivationMethod value) { }
+439727:	private XmlSchemaDerivationMethod block; // 0x94
+439733:	private XmlSchemaDerivationMethod blockResolved; // 0xC0
+439752:	[Xml("block")]
+439753:	public XmlSchemaDerivationMethod Block { get; set; }
+439775:	public XmlSchemaDerivationMethod BlockResolved { get; }
+439811:	public XmlSchemaDerivationMethod get_Block() { }
+439814:	public void set_Block(XmlSchemaDerivationMethod value) { }
+439850:	public XmlSchemaDerivationMethod get_BlockResolved() { }
+439865:	internal void SetBlockResolved(XmlSchemaDerivationMethod value) { }
+439974:	internal abstract XmlSchemaWhiteSpace BuiltInWhitespaceFacet { get; }
+440025:	internal abstract XmlSchemaWhiteSpace get_BuiltInWhitespaceFacet();
+440139:	private XmlSchemaDerivationMethod block; // 0x7C
+440151:	private XmlSchemaDerivationMethod blockResolved; // 0xD0
+440161:	[Xml("block")]
+440162:	public XmlSchemaDerivationMethod Block { get; set; }
+440203:	public XmlSchemaDerivationMethod BlockResolved { get; }
+440223:	public XmlSchemaDerivationMethod get_Block() { }
+440226:	public void set_Block(XmlSchemaDerivationMethod value) { }
+440304:	public XmlSchemaDerivationMethod get_BlockResolved() { }
+440316:	internal void SetBlockResolved(XmlSchemaDerivationMethod value) { }
+440537:	public const FacetType Whitespace = 5;
+440696:public class XmlSchemaWhiteSpaceFacet : XmlSchemaFacet // TypeDefIndex: 6880
+441962:	[XmlElement("whiteSpace", typeof(XmlSchemaWhiteSpaceFacet))]
+442113:	[XmlElement("whiteSpace", typeof(XmlSchemaWhiteSpaceFacet))]
+442449:	public const ValidatorState Whitespace = 8;
+442593:	public void ValidateWhitespace(XmlValueGetter elementValue) { }
+442596:	private void ValidateWhitespace(string elementStringValue, XmlValueGetter elementValueGetter) { }
+443104:	protected static readonly Type XPathItemType; // 0x90
+444136:	public const XsdBuilder.State WhiteSpace = 44;
+444412:	private static void BuildSchema_BlockDefault(XsdBuilder builder, string value) { }
+444472:	private static void BuildElement_Block(XsdBuilder builder, string value) { }
+444541:	private static void BuildComplexType_Block(XsdBuilder builder, string value) { }
+444736:	private int ParseBlockFinalEnum(string value, string attributeName) { }
+444838:	private bool ParseTimeAndZoneAndWhitespace(int start) { }
+444841:	private bool ParseTimeAndWhitespace(int start) { }
+444847:	private bool ParseZoneAndWhitespace(int start) { }
+445135:	public override bool PreserveWhitespace { get; }
+445198:	public override bool get_PreserveWhitespace() { }
+445804:	public override bool Whitespace { get; }
+445824:	public override bool get_Whitespace() { }
+445827:	public override bool PreserveWhitespace(XPathNavigator node) { }
+448920:	public const UnityTls.unitytls_error_code UNITYTLS_USER_WOULD_BLOCK = 1048577;
+454401:	public const RegexOptions IgnorePatternWhitespace = 32;
+455628:	public const X509ChainStatusFlags HasNotSupportedCriticalExtension = 134217728;
+455842:	public void .ctor(AsnEncodedData encodedBasicConstraints, bool critical) { }
+455845:	public void .ctor(bool certificateAuthority, bool hasPathLengthConstraint, int pathLengthConstraint, bool critical) { }
+456834:	public void .ctor(AsnEncodedData encodedEnhancedKeyUsages, bool critical) { }
+456837:	public void .ctor(OidCollection enhancedKeyUsages, bool critical) { }
+456856:	private bool _critical; // 0x20
+456859:	public bool Critical { get; set; }
+456867:	public void .ctor(string oid, byte[] rawData, bool critical) { }
+456870:	public bool get_Critical() { }
+456873:	public void set_Critical(bool value) { }
+456998:	public void .ctor(AsnEncodedData encodedKeyUsage, bool critical) { }
+457001:	public void .ctor(X509KeyUsageFlags keyUsages, bool critical) { }
+457080:	public void .ctor(AsnEncodedData encodedSubjectKeyIdentifier, bool critical) { }
+457083:	public void .ctor(byte[] subjectKeyIdentifier, bool critical) { }
+457086:	public void .ctor(string subjectKeyIdentifier, bool critical) { }
+457089:	public void .ctor(PublicKey key, bool critical) { }
+457092:	public void .ctor(PublicKey key, X509SubjectKeyIdentifierHashAlgorithm algorithm, bool critical) { }
+466656:	public const ContextAwareResult.StateFlags PostBlockStarted = 8;
+466657:	public const ContextAwareResult.StateFlags PostBlockFinished = 16;
+466829:	private void CriticalFailure(string thisOrContextObject, string memberName, string message) { }
+470684:	internal void UnblockReader() { }
+471266:	private void SkipWhitespace() { }
+472153:	public void Close(byte[] responseEntity, bool willBlock) { }
+477111:	internal bool is_blocking; // 0x50
+477145:	public bool Blocking { get; set; }
+477286:	public bool get_Blocking() { }
+477289:	public void set_Blocking(bool value) { }
+477292:	private static void Blocking_internal(SafeSocketHandle safeHandle, bool block, out int error) { }
+477295:	internal static void Blocking_icall(IntPtr socket, bool block, out int error) { }
+477340:	private static SafeSocketHandle Accept_internal(SafeSocketHandle safeHandle, out int error, bool blocking) { }
+477343:	private static IntPtr Accept_icall(IntPtr sock, out int error, bool blocking) { }
+477385:	private static void Connect_internal(SafeSocketHandle safeHandle, SocketAddress sa, out int error, bool blocking) { }
+477388:	private static void Connect_icall(IntPtr sock, SocketAddress sa, out int error, bool blocking) { }
+477428:	private static int Receive_internal(SafeSocketHandle safeHandle, Socket.WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+477431:	private static int Receive_array_icall(IntPtr sock, Socket.WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+477434:	private static int Receive_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+477437:	private static int Receive_icall(IntPtr sock, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+477446:	private static int ReceiveFrom_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
+477449:	private static int ReceiveFrom_icall(IntPtr sock, byte* buffer, int count, SocketFlags flags, ref SocketAddress sockaddr, out int error, bool blocking) { }
+477471:	private static int Send_internal(SafeSocketHandle safeHandle, Socket.WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+477474:	private static int Send_array_icall(IntPtr sock, Socket.WSABUF* bufarray, int count, SocketFlags flags, out int error, bool blocking) { }
+477477:	private static int Send_internal(SafeSocketHandle safeHandle, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+477480:	private static int Send_icall(IntPtr sock, byte* buffer, int count, SocketFlags flags, out int error, bool blocking) { }
+477564:	internal static void cancel_blocking_socket_operation(Thread thread) { }
+477661:	public const IOControlCode NonBlockingIO = 2147772030;
+477805:	public const SocketError WouldBlock = 10035;
+477915:	public const SocketOptionName BlockSource = 17;
+477916:	public const SocketOptionName UnblockSource = 18;
+478025:	private List<Thread> blocking_threads; // 0x20
+478039:	public void RegisterForBlockingSyscall() { }
+478042:	public void UnRegisterForBlockingSyscall() { }
+485151:	private void ScanWhite() { }
+485154:	private bool IsWhiteSpace(char ch) { }
+488091:	internal void SkipWhitespaces(XmlReader reader) { }
+488986:	public override void WriteWhitespace(string ws) { }
+494048:internal enum BlockType // TypeDefIndex: 8149
+494052:	public const BlockType Uncompressed = 0;
+494053:	public const BlockType Static = 1;
+494054:	public const BlockType Dynamic = 2;
+494489:	private BlockType blockType; // 0x3C
+494490:	private byte[] blockLengthBuffer; // 0x40
+494491:	private int blockLength; // 0x48
+494539:	private bool DecodeUncompressedBlock(out bool end_of_block) { }
+494542:	private bool DecodeBlock(out bool end_of_block_code_seen) { }
+494545:	private bool DecodeDynamicBlockHeader() { }
+496902:public class BlockMappingStart : Token // TypeDefIndex: 8257
+497535:	public const AHDDOKPENKE Block = 1;
+498382:public class BlockSequenceStart : Token // TypeDefIndex: 8286
+500153:	private const int MaxUncompressedBlockSize = 65536;
+500158:	public void GetBlock(DeflateInput input, OutputBuffer output, bool isFinal) { }
+501037:	public const string InvalidBlockLength = "Invalid block length";
+501045:	public const string UnknownBlockType = "Unknown block type";
+501884:	public const FAMIGPKLPFE Block = 1;
+502089:public class BlockEntry : Token // TypeDefIndex: 8371
+505635:	public const AKPHGLHGNAN BlockNode = 6;
+505636:	public const AKPHGLHGNAN BlockNodeOrIndentlessSequence = 7;
+505638:	public const AKPHGLHGNAN BlockSequenceFirstEntry = 9;
+505639:	public const AKPHGLHGNAN BlockSequenceEntry = 10;
+505641:	public const AKPHGLHGNAN BlockMappingFirstKey = 12;
+505642:	public const AKPHGLHGNAN BlockMappingKey = 13;
+505643:	public const AKPHGLHGNAN BlockMappingValue = 14;
+508829:public class CriticalErrorDialog : MonoBehaviour // TypeDefIndex: 8563
+508842:	private static CriticalErrorDialog CBDMFFMCJBK; // 0x0
+508845:	public static CriticalErrorDialog NIAGALCLNIK { get; }
+508853:	private CriticalErrorDialog GIENGNEGHPJ() { }
+508859:	public static CriticalErrorDialog get_Instance() { }
+509718:	internal void GetBlock(DeflateInput input, OutputBuffer output, int maxBytesToCopy) { }
+509724:	internal void GetBlockHeader(OutputBuffer output) { }
+509727:	internal void GetBlockFooter(OutputBuffer output) { }
+509742:	private void WriteEndOfBlock(OutputBuffer output) { }
+511345:	internal const int EndOfBlockCode = 256;
+511600:	private const int MinBlockSize = 256;
+513542:	public const PIPLLBNOMHH BlockSize = 4;
+514213:	public const CDPIJFLOILG BlockSequenceFirstItem = 12;
+514214:	public const CDPIJFLOILG BlockSequenceItem = 13;
+514215:	public const CDPIJFLOILG BlockMappingFirstKey = 14;
+514216:	public const CDPIJFLOILG BlockMappingKey = 15;
+514217:	public const CDPIJFLOILG BlockMappingSimpleValue = 16;
+514218:	public const CDPIJFLOILG BlockMappingValue = 17;
+514979:public class BlockEnd : Token // TypeDefIndex: 8772
+515828:private sealed class DisposableExtensions.<MonitorTriggerHealth>d__2 : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 8799
+515896:	[IteratorStateMachine(typeof(DisposableExtensions.<MonitorTriggerHealth>d__2))]
+515898:	private static IEnumerator MonitorTriggerHealth(ObservableDestroyTrigger trigger, GameObject targetGameObject) { }
+534459:internal class ReactivePropertyReusablePromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IResolvePromise<T> // TypeDefIndex: 9093
+566709:internal class Expression.BlockExpressionProxy // TypeDefIndex: 9645
+566713:internal class Expression.CatchBlockProxy // TypeDefIndex: 9646
+567036:	public static BlockExpression Block(Expression arg0, Expression arg1) { }
+567039:	public static BlockExpression Block(Expression arg0, Expression arg1, Expression arg2) { }
+567042:	public static BlockExpression Block(Expression arg0, Expression arg1, Expression arg2, Expression arg3) { }
+567045:	public static BlockExpression Block(Expression arg0, Expression arg1, Expression arg2, Expression arg3, Expression arg4) { }
+567048:	public static BlockExpression Block(IEnumerable<Expression> expressions) { }
+567051:	public static BlockExpression Block(Type type, Expression[] expressions) { }
+567054:	public static BlockExpression Block(Type type, IEnumerable<Expression> expressions) { }
+567057:	public static BlockExpression Block(IEnumerable<ParameterExpression> variables, Expression[] expressions) { }
+567060:	public static BlockExpression Block(Type type, IEnumerable<ParameterExpression> variables, Expression[] expressions) { }
+567063:	public static BlockExpression Block(IEnumerable<ParameterExpression> variables, IEnumerable<Expression> expressions) { }
+567066:	public static BlockExpression Block(Type type, IEnumerable<ParameterExpression> variables, IEnumerable<Expression> expressions) { }
+567069:	private static BlockExpression BlockCore(Type type, ReadOnlyCollection<ParameterExpression> variables, ReadOnlyCollection<Expression> expressions) { }
+567075:	private static BlockExpression GetOptimizedBlockExpression(IReadOnlyList<Expression> expressions) { }
+567078:	public static CatchBlock MakeCatchBlock(Type type, ParameterExpression variable, Expression body, Expression filter) { }
+567425:	public static TryExpression MakeTry(Type type, Expression body, Expression finally, Expression fault, IEnumerable<CatchBlock> handlers) { }
+567428:	private static void ValidateTryAndCatchHaveSameType(Type type, Expression tryBody, ReadOnlyCollection<CatchBlock> handlers) { }
+567534:[DebuggerTypeProxy(typeof(Expression.BlockExpressionProxy))]
+567535:public class BlockExpression : Expression // TypeDefIndex: 9672
+567581:	internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567584:	internal static ReadOnlyCollection<Expression> ReturnReadOnlyExpressions(BlockExpression provider, ref object collection) { }
+567588:internal sealed class Block2 : BlockExpression // TypeDefIndex: 9673
+567612:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567616:internal sealed class Block3 : BlockExpression // TypeDefIndex: 9674
+567641:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567645:internal sealed class Block4 : BlockExpression // TypeDefIndex: 9675
+567671:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567675:internal sealed class Block5 : BlockExpression // TypeDefIndex: 9676
+567702:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567706:internal class BlockN : BlockExpression // TypeDefIndex: 9677
+567729:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567733:internal class ScopeExpression : BlockExpression // TypeDefIndex: 9678
+567783:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567814:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567837:	internal override BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
+567842:private sealed class BlockExpressionList.<GetEnumerator>d__18 : IEnumerator<Expression>, IDisposable, IEnumerator // TypeDefIndex: 9682
+567847:	public BlockExpressionList <>4__this; // 0x20
+567882:internal class BlockExpressionList : IList<Expression>, ICollection<Expression>, IEnumerable<Expression>, IEnumerable // TypeDefIndex: 9683
+567885:	private readonly BlockExpression _block; // 0x10
+567897:	internal void .ctor(BlockExpression provider, Expression arg0) { }
+567941:	[IteratorStateMachine(typeof(BlockExpressionList.<GetEnumerator>d__18))]
+567950:[DebuggerTypeProxy(typeof(Expression.CatchBlockProxy))]
+567951:public sealed class CatchBlock // TypeDefIndex: 9684
+567994:	public CatchBlock Update(ParameterExpression variable, Expression filter, Expression body) { }
+568757:	internal static string CatchBlockToString(CatchBlock node) { }
+568823:	protected internal override Expression VisitBlock(BlockExpression node) { }
+568838:	protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
+568908:	public const ExpressionType Block = 47;
+568999:	protected internal virtual Expression VisitBlock(BlockExpression node) { }
+569058:	protected virtual CatchBlock VisitCatchBlock(CatchBlock node) { }
+571554:	private readonly ReadOnlyCollection<CatchBlock> <Handlers>k__BackingField; // 0x20
+571564:	public ReadOnlyCollection<CatchBlock> Handlers { get; }
+571571:	internal void .ctor(Type type, Expression body, Expression finally, Expression fault, ReadOnlyCollection<CatchBlock> handlers) { }
+571586:	public ReadOnlyCollection<CatchBlock> get_Handlers() { }
+571600:	public TryExpression Update(Expression body, IEnumerable<CatchBlock> handlers, Expression finally, Expression fault) { }
+575333:	private bool _acrossBlockJump; // 0x30
+575348:	internal void Reference(LabelScopeInfo block) { }
+575351:	internal void Define(LabelScopeInfo block) { }
+575392:	public const LabelScopeKind Block = 1;
+575977:	internal bool IsFinallyBlockExist { get; }
+575979:	internal bool IsCatchBlockExist { get; }
+575984:	internal bool get_IsFinallyBlockExist() { }
+575990:	internal bool get_IsCatchBlockExist() { }
+576097:	protected internal override Expression VisitBlock(BlockExpression node) { }
+576100:	protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
+576160:	private LabelScopeInfo _labelBlock; // 0x30
+576223:	private void CompileBlockExpression(Expression expr, bool asVoid) { }
+576226:	private LocalDefinition[] CompileBlockStart(BlockExpression node) { }
+576229:	private void CompileBlockEnd(LocalDefinition[] locals) { }
+576336:	private void PushLabelBlock(LabelScopeKind type) { }
+576339:	private void PopLabelBlock(LabelScopeKind kind) { }
+576351:	private bool TryPushLabelBlock(Expression node) { }
+576354:	private void DefineBlockLabels(Expression node) { }
+580188:	protected internal override Expression VisitBlock(BlockExpression node) { }
+580191:	protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
+582972:	public static Expression[] VisitBlockExpressions(ExpressionVisitor visitor, BlockExpression block) { }
+591273:	public const ApplicationMemoryUsage Critical = 4;
+592855:private struct BeforeRenderHelper.OrderBlock // TypeDefIndex: 10376
+592866:	private static List<BeforeRenderHelper.OrderBlock> s_OrderBlocks; // 0x0
+593497:public sealed class MaterialPropertyBlock // TypeDefIndex: 10395
+593514:	[NativeMethod(Name = "MaterialPropertyBlockScripting::Create", IsFreeFunction = True)]
+593518:	[NativeMethod(Name = "MaterialPropertyBlockScripting::Destroy", IsFreeFunction = True, IsThreadSafe = True)]
+594962:	public static Texture2D whiteTexture { get; }
+594974:	public static Texture2D get_whiteTexture() { }
+595056:	public void SetPixels(int x, int y, int blockWidth, int blockHeight, Color[] colors, int miplevel) { }
+596407:	public static Color white { get; }
+596481:	public static Color get_white() { }
+605607:	internal void <BlockUntilRecvMsg>b__0(MessageEventArgs args) { }
+605669:	public bool BlockUntilRecvMsg(Guid messageId, int timeout) { }
+610101:	private static void BlockCopyChars(char[] src, int srcOffset, char[] dst, int dstOffset, int count) { }
+610236:	private void EatWhitespace() { }
+611933:	private bool ParseTimeAndZoneAndWhitespace(int start) { }
+621441:	public IXmlNode CreateWhitespace(string text) { }
+621444:	public IXmlNode CreateSignificantWhitespace(string text) { }
+621662:	public abstract IXmlNode CreateWhitespace(string text);
+621665:	public abstract IXmlNode CreateSignificantWhitespace(string text);
+621928:	public IXmlNode CreateWhitespace(string text) { }
+621931:	public IXmlNode CreateSignificantWhitespace(string text) { }
+622249:	private const string WhitespaceName = "#whitespace";
+622250:	private const string SignificantWhitespaceName = "#significant-whitespace";
+623262:	private static ProfilerMarker k_HandleWhiteSpacesMarker; // 0x48
+623640:	private static ProfilerMarker k_HandleWhiteSpacesMarker; // 0x48
+625198:	private GameObject m_Blocker; // 0x158
+625340:	protected virtual GameObject CreateBlocker(Canvas rootCanvas) { }
+625343:	protected virtual void DestroyBlocker(GameObject blocker) { }
+628144:	public const MarkupTag WHITE = 105680263;
+629700:	protected static Color32 s_colorWhite; // 0x68
+631157:	public static void Resize<T>(ref T[] array, int size, bool isBlockAllocated) { }
+633173:	private void FnBlockBuddy(IMessage msg) { }
+633391:	public static readonly string BUDDY_BLOCK; // 0x18
+633952:	public abstract bool IsBlocked { set; }
+633966:	public abstract void set_IsBlocked(bool value);
+634170:	protected bool isBlocked; // 0x1C
+634176:	public bool IsBlocked { set; }
+634182:	public void .ctor(int id, string name, bool isBlocked, bool isTemp) { }
+634194:	public void set_IsBlocked(bool value) { }
+636400:	public const RequestType BlockBuddy = 202;
+636489:public class BlockBuddyRequest : BaseRequest // TypeDefIndex: 11504
+636493:	public static readonly string KEY_BUDDY_BLOCK_STATE; // 0x8
+636965:	internal int block_start; // 0x84
+637016:	internal void init_block() { }
+637061:	internal void compress_block(short[] ltree, short[] dtree) { }
+637073:	internal void copy_block(int buf, int len, bool header) { }
+637076:	internal void flush_block_only(bool eof) { }
+637082:	internal void _tr_stored_block(int buf, int stored_len, bool eof) { }
+637085:	internal void _tr_flush_block(int buf, int stored_len, bool eof) { }
+637116:internal sealed class InfBlocks // TypeDefIndex: 11522
+637193:	internal int proc(InfBlocks s, ZStream z, int r) { }
+637199:	internal int inflate_fast(int bl, int bd, int[] tl, int tl_index, int[] td, int td_index, InfBlocks s, ZStream z) { }
+637242:	internal InfBlocks blocks; // 0x38
+637377:	private void InitBlock() { }
+657420:public struct ColorBlock : IEquatable<ColorBlock> // TypeDefIndex: 11898
+657444:	public static ColorBlock defaultColorBlock; // 0x0
+657506:	public bool Equals(ColorBlock other) { }
+657509:	public static bool op_Equality(ColorBlock point1, ColorBlock point2) { }
+657512:	public static bool op_Inequality(ColorBlock point1, ColorBlock point2) { }
+657944:	private GameObject m_Blocker; // 0x150
+658075:	protected virtual GameObject CreateBlocker(Canvas rootCanvas) { }
+658078:	protected virtual void DestroyBlocker(GameObject blocker) { }
+658287:	protected static Texture2D s_WhiteTexture; // 0x8
+658524:public enum GraphicRaycaster.BlockingObjects // TypeDefIndex: 11918
+658528:	public const GraphicRaycaster.BlockingObjects None = 0;
+658529:	public const GraphicRaycaster.BlockingObjects TwoD = 1;
+658530:	public const GraphicRaycaster.BlockingObjects ThreeD = 2;
+658531:	public const GraphicRaycaster.BlockingObjects All = 3;
+658565:	[FormerlySerializedAs("blockingObjects")]
+658567:	private GraphicRaycaster.BlockingObjects m_BlockingObjects; // 0x2C
+658569:	protected LayerMask m_BlockingMask; // 0x30
+658578:	public GraphicRaycaster.BlockingObjects blockingObjects { get; set; }
+658579:	public LayerMask blockingMask { get; set; }
+658598:	public GraphicRaycaster.BlockingObjects get_blockingObjects() { }
+658601:	public void set_blockingObjects(GraphicRaycaster.BlockingObjects value) { }
+658604:	public LayerMask get_blockingMask() { }
+658607:	public void set_blockingMask(LayerMask value) { }
+658786:	private float m_AlphaHitTestMinimumThreshold; // 0x100
+658811:	[Obsolete("eventAlphaThreshold has been deprecated. Use eventMinimumAlphaThreshold instead (UnityUpgradable) -> alphaHitTestMinimumThreshold")]
+658813:	public float alphaHitTestMinimumThreshold { get; set; }
+658899:	public float get_alphaHitTestMinimumThreshold() { }
+658902:	public void set_alphaHitTestMinimumThreshold(float value) { }
+659053:	private void <set_sprite>g__ResetAlphaHitThresholdIfNeeded|11_0() { }
+659057:	private bool <set_sprite>g__SpriteSupportsAlphaHitTest|11_1() { }
+662283:	private ColorBlock m_Colors; // 0x54
+662314:	public ColorBlock colors { get; set; }
+662353:	public ColorBlock get_colors() { }
+662356:	public void set_colors(ColorBlock value) { }
+662543:	|-SetPropertyUtility.SetStruct<ColorBlock>
+663288:	public virtual bool Invoke(Ray r, out RaycastHit hit, float f, int i) { }
+663291:	public virtual IAsyncResult BeginInvoke(Ray r, out RaycastHit hit, float f, int i, AsyncCallback callback, object object) { }
+663294:	public virtual bool EndInvoke(out RaycastHit hit, IAsyncResult result) { }
+663306:	public virtual RaycastHit[] Invoke(Ray r, float f, int i) { }
+663312:	public virtual RaycastHit[] EndInvoke(IAsyncResult result) { }
+663324:	public virtual int Invoke(Ray r, RaycastHit[] results, float f, int i) { }
+663327:	public virtual IAsyncResult BeginInvoke(Ray r, RaycastHit[] results, float f, int i, AsyncCallback callback, object object) { }
+663342:	public virtual RaycastHit2D Invoke(Vector2 p1, Vector2 p2, float f, int i) { }
+663348:	public virtual RaycastHit2D EndInvoke(IAsyncResult result) { }
+663360:	public virtual RaycastHit2D[] Invoke(Ray r, float f, int i) { }
+663366:	public virtual RaycastHit2D[] EndInvoke(IAsyncResult result) { }
+663378:	public virtual int Invoke(Ray r, RaycastHit2D[] results, float f, int i) { }
+663381:	public virtual IAsyncResult BeginInvoke(Ray r, RaycastHit2D[] results, float f, int i, AsyncCallback callback, object object) { }
+666632:	private RaycastHit2D[] m_Hits; // 0x48
+666644:private class PhysicsRaycaster.RaycastHitComparer : IComparer<RaycastHit> // TypeDefIndex: 12085
+666647:	public static PhysicsRaycaster.RaycastHitComparer instance; // 0x0
+666652:	public int Compare(RaycastHit x, RaycastHit y) { }
+666674:	private RaycastHit[] m_Hits; // 0x40
+667461:private class EnumeratorAsyncExtensions.EnumeratorAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12120
+667532:public interface IAwaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12123
+667551:public interface IAwaiter<T> : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12124
+667817:private class UniTask.AsyncUnitAwaiter : IAwaiter<AsyncUnit>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12148
+667851:private class UniTask.IsCanceledAwaiter : IAwaiter<bool>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12149
+667885:public struct UniTask.Awaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12150
+668131:public struct UniTask.WhenAllPromise.Awaiter<T> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12160
+668260:public struct UniTask.WhenAllPromise.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12163
+668333:public struct UniTask.WhenAllPromise.Awaiter<T1, T2> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12166
+668519:public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12170
+668754:public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12175
+669038:public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12181
+669371:public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5, T6> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12188
+669753:public struct UniTask.WhenAllPromise.Awaiter<T1, T2, T3, T4, T5, T6, T7> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12196
+670184:public struct UniTask.UnitWhenAnyPromise.Awaiter<T0> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12205
+670409:public struct UniTask.WhenAnyPromise.Awaiter<T> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12209
+670550:public struct UniTask.WhenAnyPromise.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12212
+670630:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12215
+670811:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12219
+671033:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12224
+671296:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12230
+671600:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12237
+671945:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5, T6> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12245
+672331:public struct UniTask.WhenAnyPromise.Awaiter<T0, T1, T2, T3, T4, T5, T6, T7> : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12254
+673909:private class UniTask.IsCanceledAwaiter<T> : IAwaiter<ValueTuple<bool, T>>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12290
+676225:public struct UniTask.Awaiter<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12291
+682519:public struct YieldAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12293
+682580:public struct SwitchToMainThreadAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12296
+682610:public struct SwitchToThreadPoolAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12298
+682649:public struct SwitchToTaskPoolAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12300
+682688:public struct SwitchToSynchronizationContextAwaitable.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12302
+682805:public class UniTaskCompletionSource : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPromise, IResolvePromise, IRejectPromise, ICancelPromise // TypeDefIndex: 12311
+682844:	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+682866:public class UniTaskCompletionSource<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPromise<T>, IResolvePromise<T>, IRejectPromise, ICancelPromise // TypeDefIndex: 12312
+683113:	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+683117:	|-UniTaskCompletionSource<ValueTuple<bool, ValueTuple<bool, AsyncUnit>>>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683120:	|-UniTaskCompletionSource<ValueTuple<bool, AsyncUnit>>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683123:	|-UniTaskCompletionSource<AsyncUnit>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683126:	|-UniTaskCompletionSource<bool>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683129:	|-UniTaskCompletionSource<int>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683132:	|-UniTaskCompletionSource<object>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683135:	|-UniTaskCompletionSource<float>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683138:	|-UniTaskCompletionSource<Unit>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+683141:	|-UniTaskCompletionSource<__Il2CppFullySharedGenericType>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+684541:public struct UniTaskVoid.Awaiter : ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12342
+684580:public struct UnityAsyncExtensions.AsyncOperationAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12344
+684613:private class UnityAsyncExtensions.AsyncOperationConfiguredAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12345
+684654:public struct UnityAsyncExtensions.ResourceRequestAwaiter : IAwaiter<Object>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12346
+684691:private class UnityAsyncExtensions.ResourceRequestConfiguredAwaiter : IAwaiter<Object>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12347
+684736:private class UnityAsyncExtensions.WWWConfiguredAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12348
+684777:public struct UnityAsyncExtensions.UnityWebRequestAsyncOperationAwaiter : IAwaiter<UnityWebRequest>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12349
+684814:private class UnityAsyncExtensions.UnityWebRequestAsyncOperationConfiguredAwaiter : IAwaiter<UnityWebRequest>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12350
+684859:private class UnityAsyncExtensions.JobHandleAwaiter : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IPlayerLoopItem // TypeDefIndex: 12351
+685142:public class AsyncUnityEventHandler : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IDisposable, IAsyncClickEventHandler // TypeDefIndex: 12356
+685191:	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+685204:public class AsyncUnityEventHandler<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion, IDisposable, IAsyncValueChangedEventHandler<T>, IAsyncEndEditEventHandler<T> // TypeDefIndex: 12357
+685477:	private void System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(Action action) { }
+685481:	|-AsyncUnityEventHandler<bool>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+685484:	|-AsyncUnityEventHandler<int>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+685487:	|-AsyncUnityEventHandler<object>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+685490:	|-AsyncUnityEventHandler<float>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+685493:	|-AsyncUnityEventHandler<Vector2>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+685496:	|-AsyncUnityEventHandler<__Il2CppFullySharedGenericType>.System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+688099:internal sealed class LazyPromise : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12416
+688137:internal sealed class LazyPromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12417
+691442:public abstract class ReusablePromise : IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12422
+691497:public abstract class ReusablePromise<T> : IAwaiter<T>, IAwaiter, ICriticalNotifyCompletion, INotifyCompletion // TypeDefIndex: 12423
+693047:	private static ProfilerMarker k_UpdateDiacriticalMarkAdjustmentRecordsMarker; // 0x28
+694619:	public const TextWrappingMode PreserveWhitespace = 2;
+694620:	public const TextWrappingMode PreserveWhitespaceNoWrap = 3;
+695200:	internal static void Resize<T>(ref T[] array, int size, bool isBlockAllocated) { }
+695331:	public const MarkupTag WHITE = 105680263;
+697042:	[Tooltip("Method to use for url request. Use Head method if possible and fall back to get if server does not reply or block head requests.")]
+698268:	private readonly RaycastHit[] CHKBHKNNFCN; // 0x128
+699571:	public int coolDown; // 0x60
+700845:	public const BMCMPFOAIFG FileDamaged = 10;
+706065:	public abstract void BlockUpdate(byte[] input, int inOff, int length);
+706102:	public virtual void BlockUpdate(byte[] message, int offset, int len) { }
+706157:	public virtual void BlockUpdate(byte[] message, int offset, int len) { }
+706202:	public virtual void BlockUpdate(byte[] input, int inOff, int len) { }
+706270:	private int blockSize; // 0x14
+706276:	private ulong inputBlocks; // 0x38
+706296:	public virtual void BlockUpdate(byte[] input, int inOff, int length) { }
+706305:	protected virtual void ProcessBlock(byte[] input, int inOff) { }
+706349:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+706364:	internal abstract void ProcessBlock();
+706385:	private readonly IBlockCipher cipher; // 0x50
+706412:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+706427:	private void processBlock(byte[] input, int inOff) { }
+706462:	private readonly byte[] block; // 0x48
+706486:	public void BlockUpdate(byte[] input, int inOff, int len) { }
+706582:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+706600:	internal void ProcessBlock() { }
+706660:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+706666:	internal void ProcessBlock(byte[] m) { }
+706719:	internal override void ProcessBlock() { }
+706785:	internal override void ProcessBlock() { }
+706803:	public void BlockUpdate(byte[] inBytes, int inOff, int len) { }
+706889:	internal override void ProcessBlock() { }
+706946:	internal override void ProcessBlock() { }
+707027:	internal override void ProcessBlock() { }
+707089:	internal override void ProcessBlock() { }
+707134:	internal override void ProcessBlock() { }
+707174:	internal override void ProcessBlock() { }
+707238:	internal override void ProcessBlock() { }
+707397:	internal override void ProcessBlock() { }
+707432:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+707447:	private void ProcessBlock() { }
+707489:	private long[] _block; // 0x48
+707525:	private void processBlock() { }
+707534:	public void BlockUpdate(byte[] input, int inOff, int length) { }
+707544:public interface IBlockCipher // TypeDefIndex: 12684
+707552:	public abstract int ProcessBlock(byte[] inBuf, int inOff, byte[] outBuf, int outOff);
+707556:public class Gost28147Engine : IBlockCipher // TypeDefIndex: 12685
+707587:	public virtual int ProcessBlock(byte[] input, int inOff, byte[] output, int outOff) { }
+707872:	public virtual void BlockUpdate(byte[] buf, int off, int len) { }
+708229:	private static void PointLookup(int block, int index, Ed25519.PointPrecomp p) { }
+709473:	private bool _finalBlock; // 0x40
+709481:	private byte[] _PendingWriteBlock; // 0x80
+709506:	private void WriteTransformOneBlock(byte[] buffer, int offset) { }
+709509:	private void WriteTransformBlocks(byte[] buffer, int offset, int count) { }
+709512:	private void WriteTransformFinalBlock() { }
+709515:	private int ReadTransformOneBlock(byte[] buffer, int offset, int last) { }
+709518:	private void ReadTransformBlocks(byte[] buffer, int offset, int count) { }
+710092:	private void OnWriteBlock(long bytesXferred, long totalBytesToXfer) { }
+710535:	internal bool OnSaveBlock(ZipEntry entry, long bytesXferred, long totalBytesToXfer) { }
+710571:	internal bool OnExtractBlock(ZipEntry entry, long bytesWritten, long totalBytesToWrite) { }
+711155:	public byte[] block; // 0xC8
+711163:	public void .ctor(int blockSize100k) { }
+711170:	private int blockSize100k; // 0x10
+711174:	private int outBlockFillThreshold; // 0x20
+711182:	private bool blockRandomised; // 0x4D
+711203:	public void .ctor(BitWriter writer, int blockSize) { }
+711223:	private bool AddRunToOutputBlock(bool final) { }
+711229:	private void randomiseBlock() { }
+711235:	private void blockSort() { }
+711298:	public const BZip2InputStream.CState START_BLOCK = 1;
+711330:	public void .ctor(int blockSize100k) { }
+711345:	private int blockSize100k; // 0x40
+711346:	private bool blockRandomised; // 0x44
+711354:	private uint storedBlockCRC; // 0x70
+711356:	private uint computedBlockCRC; // 0x78
+711430:	private void InitBlock() { }
+711433:	private void EndBlock() { }
+711469:	private void SetupBlock() { }
+711494:	public static readonly int BlockSizeMultiple; // 0x0
+711495:	public static readonly int MinBlockSize; // 0x4
+711496:	public static readonly int MaxBlockSize; // 0x8
+711553:	private int blockSize100k; // 0x50
+711569:	public void .ctor(Stream output, int blockSize, bool leaveOpen) { }
+711642:	public void .ctor(int ix, int blockSize) { }
+711684:	private int blockSize100k; // 0xB0
+711701:	public void .ctor(Stream output, int blockSize, bool leaveOpen) { }
+711783:internal enum BlockState // TypeDefIndex: 12841
+711787:	public const BlockState NeedMore = 0;
+711788:	public const BlockState BlockDone = 1;
+711789:	public const BlockState FinishStarted = 2;
+711790:	public const BlockState FinishDone = 3;
+711812:	public virtual BlockState Invoke(FlushType flush) { }
+711851:	private static readonly int STORED_BLOCK; // 0x24
+711862:	private static readonly int END_BLOCK; // 0x50
+711882:	internal int block_start; // 0x84
+711932:	internal void _InitializeBlocks() { }
+711968:	internal void send_compressed_block(short[] ltree, short[] dtree) { }
+711980:	internal void copy_block(int buf, int len, bool header) { }
+711983:	internal void flush_block_only(bool eof) { }
+711986:	internal BlockState DeflateNone(FlushType flush) { }
+711989:	internal void _tr_stored_block(int buf, int stored_len, bool eof) { }
+711992:	internal void _tr_flush_block(int buf, int stored_len, bool eof) { }
+711998:	internal BlockState DeflateFast(FlushType flush) { }
+712001:	internal BlockState DeflateSlow(FlushType flush) { }
+712177:private enum InflateBlocks.InflateBlockMode // TypeDefIndex: 12848
+712181:	public const InflateBlocks.InflateBlockMode TYPE = 0;
+712182:	public const InflateBlocks.InflateBlockMode LENS = 1;
+712183:	public const InflateBlocks.InflateBlockMode STORED = 2;
+712184:	public const InflateBlocks.InflateBlockMode TABLE = 3;
+712185:	public const InflateBlocks.InflateBlockMode BTREE = 4;
+712186:	public const InflateBlocks.InflateBlockMode DTREE = 5;
+712187:	public const InflateBlocks.InflateBlockMode CODES = 6;
+712188:	public const InflateBlocks.InflateBlockMode DRY = 7;
+712189:	public const InflateBlocks.InflateBlockMode DONE = 8;
+712190:	public const InflateBlocks.InflateBlockMode BAD = 9;
+712194:internal sealed class InflateBlocks // TypeDefIndex: 12849
+712198:	private InflateBlocks.InflateBlockMode mode; // 0x10
+712280:	internal int Process(InflateBlocks blocks, int r) { }
+712283:	internal int InflateFast(int bl, int bd, int[] tl, int tl_index, int[] td, int td_index, InflateBlocks s, ZlibCodec z) { }
+712298:	public const InflateManager.InflateManagerMode BLOCKS = 7;
+712319:	internal InflateBlocks blocks; // 0x38
+713013:	public void SlurpBlock(byte[] block, int offset, int count) { }
+722076:	private void EatWhitespace() { }
+731381:	private static readonly string[] k_whiteListedAssemblies; // 0x10
+736974:	internal static bool HitTest(Rect rect, Vector2 point, int offset) { }
+736977:	internal static bool HitTest(Rect rect, Vector2 point, bool isDirectManipulationDevice) { }
+736980:	internal static bool HitTest(Rect rect, Event evt) { }
+737627:	public const TextEditor.CharacterType WhiteSpace = 3;
+738032:	public const TextSelectingUtilities.CharacterType WhiteSpace = 3;
+739227:	protected bool extnCritical; // 0x18
+739232:	public bool Critical { get; }
+739253:	public bool get_Critical() { }
+740485:	public bool CanTransformMultipleBlocks { get; }
+740486:	public int InputBlockSize { get; }
+740487:	public int OutputBlockSize { get; }
+740519:	public bool get_CanTransformMultipleBlocks() { }
+740522:	public int get_InputBlockSize() { }
+740525:	public int get_OutputBlockSize() { }
+740534:	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+740537:	private int InternalTransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }
+740540:	public byte[] TransformFinalBlock(byte[] inputBuffer, int inputOffset, int inputCount) { }
+740629:	private void MD2Transform(byte[] state, byte[] checksum, byte[] block, int index) { }
+740702:	private void MD4Transform(uint[] state, byte[] block, int index) { }
+740846:	private static KeySizes[] s_legalBlockSizes; // 0x0
+740948:	private byte[] fileblock; // 0x10
+740950:	private int blockNo; // 0x20
+740951:	private int blockLength; // 0x24
+740979:	internal void ReadFirstBlock() { }
+740982:	internal int ProcessFirstBlock() { }
+746981:	private void EatWhitespace() { }
+748795:	public const UniWebViewLogger.Level Critical = 80;
+748834:	public void Critical(string message) { }
+754587:	private const string WHITE_SPACE = " \t\n\r";
+754627:	private void EatWhitespace() { }
+772565:	public const KnownColor AntiqueWhite = 29;
+772607:	public const KnownColor FloralWhite = 71;
+772611:	public const KnownColor GhostWhite = 75;
+772658:	public const KnownColor NavajoWhite = 122;
+772700:	public const KnownColor White = 164;
+772701:	public const KnownColor WhiteSmoke = 165;
+779717:	private Action<T> OnBlockerAdded; // 0x0
+779719:	private Action<T> OnBlockerRemoved; // 0x0
+779762:	public void add_OnBlockerAdded(Action<T> value) { }
+779766:	|-LockUnlockRegistry<__Il2CppFullySharedGenericType>.add_OnBlockerAdded
+779771:	public void remove_OnBlockerAdded(Action<T> value) { }
+779775:	|-LockUnlockRegistry<__Il2CppFullySharedGenericType>.remove_OnBlockerAdded
+779780:	public void add_OnBlockerRemoved(Action<T> value) { }
+779784:	|-LockUnlockRegistry<__Il2CppFullySharedGenericType>.add_OnBlockerRemoved
+779789:	public void remove_OnBlockerRemoved(Action<T> value) { }
+779793:	|-LockUnlockRegistry<__Il2CppFullySharedGenericType>.remove_OnBlockerRemoved
+779805:	public void Lock(T blocker) { }
+779813:	public void Unlock(T blocker) { }
+783373:	private static bool IsWhite(char ch) { }
+783898:	internal static bool IsWhitespace(string s) { }
+784368:	public const LoadOptions PreserveWhitespace = 1;
+789861:	private int blockSize100k; // 0x30
+789862:	private bool blockRandomised; // 0x34
+789883:	private int storedBlockCRC; // 0xC4
+789885:	private int computedBlockCRC; // 0xCC
+789963:	private void InitBlock() { }
+789966:	private void EndBlock() { }
+789996:	private void SetupBlock() { }
+790023:	private static void BlockOverrun() { }
+790026:	private static void BadBlockHeader() { }
+790052:	private int blockSize100k; // 0x3C
+790053:	private bool blockRandomised; // 0x40
+790064:	private byte[] block; // 0x88
+790075:	private int nBlocksRandomised; // 0xD0
+790078:	private uint blockCRC; // 0xDC
+790080:	private int allowableBlockSize; // 0xE4
+790098:	public void .ctor(Stream stream, int blockSize) { }
+790161:	private void InitBlock() { }
+790164:	private void EndBlock() { }
+790206:	private void RandomiseBlock() { }
+795155:public class ControllerColliderHit // TypeDefIndex: 15234
+795281:	public static bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795286:	public static bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo, float maxDistance, int layerMask) { }
+795290:	public static bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo, float maxDistance) { }
+795294:	public static bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo) { }
+795312:	public static bool Raycast(Ray ray, out RaycastHit hitInfo, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795316:	public static bool Raycast(Ray ray, out RaycastHit hitInfo, float maxDistance, int layerMask) { }
+795320:	public static bool Raycast(Ray ray, out RaycastHit hitInfo, float maxDistance) { }
+795324:	public static bool Raycast(Ray ray, out RaycastHit hitInfo) { }
+795329:	private static RaycastHit[] Internal_RaycastAll(PhysicsScene physicsScene, Ray ray, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }
+795332:	public static RaycastHit[] RaycastAll(Vector3 origin, Vector3 direction, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795336:	public static RaycastHit[] RaycastAll(Vector3 origin, Vector3 direction, float maxDistance, int layerMask) { }
+795340:	public static RaycastHit[] RaycastAll(Vector3 origin, Vector3 direction, float maxDistance) { }
+795344:	public static RaycastHit[] RaycastAll(Vector3 origin, Vector3 direction) { }
+795347:	public static RaycastHit[] RaycastAll(Ray ray, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795352:	public static RaycastHit[] RaycastAll(Ray ray, float maxDistance, int layerMask) { }
+795356:	public static RaycastHit[] RaycastAll(Ray ray, float maxDistance) { }
+795360:	public static RaycastHit[] RaycastAll(Ray ray) { }
+795363:	public static int RaycastNonAlloc(Ray ray, RaycastHit[] results, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795368:	public static int RaycastNonAlloc(Ray ray, RaycastHit[] results, float maxDistance, int layerMask) { }
+795372:	public static int RaycastNonAlloc(Ray ray, RaycastHit[] results, float maxDistance) { }
+795376:	public static int RaycastNonAlloc(Ray ray, RaycastHit[] results) { }
+795379:	public static int RaycastNonAlloc(Vector3 origin, Vector3 direction, RaycastHit[] results, float maxDistance, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795383:	public static int RaycastNonAlloc(Vector3 origin, Vector3 direction, RaycastHit[] results, float maxDistance, int layerMask) { }
+795387:	public static int RaycastNonAlloc(Vector3 origin, Vector3 direction, RaycastHit[] results, float maxDistance) { }
+795391:	public static int RaycastNonAlloc(Vector3 origin, Vector3 direction, RaycastHit[] results) { }
+795433:	private static RaycastHit[] Internal_RaycastAll_Injected(ref PhysicsScene physicsScene, ref Ray ray, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }
+795455:[NativeHeader("Modules/Physics/RaycastHit.h")]
+795457:public struct RaycastHit // TypeDefIndex: 15241
+795666:	public bool Raycast(Vector3 origin, Vector3 direction, out RaycastHit hitInfo, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }
+795671:	private static bool Internal_Raycast(PhysicsScene physicsScene, Ray ray, float maxDistance, ref RaycastHit hit, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795674:	public int Raycast(Vector3 origin, Vector3 direction, RaycastHit[] raycastHits, float maxDistance = ∞, int layerMask = -5, QueryTriggerInteraction queryTriggerInteraction = 0) { }
+795679:	private static int Internal_RaycastNonAlloc(PhysicsScene physicsScene, Ray ray, RaycastHit[] raycastHits, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }
+795685:	private static bool Internal_Raycast_Injected(ref PhysicsScene physicsScene, ref Ray ray, float maxDistance, ref RaycastHit hit, int layerMask, QueryTriggerInteraction queryTriggerInteraction) { }
+795688:	private static int Internal_RaycastNonAlloc_Injected(ref PhysicsScene physicsScene, ref Ray ray, RaycastHit[] raycastHits, float maxDistance, int mask, QueryTriggerInteraction queryTriggerInteraction) { }
+799311:	[NativeProperty("BlocksRaycasts", False, 0)]
+799312:	public bool blocksRaycasts { get; set; }
+799328:	public bool get_blocksRaycasts() { }
+799331:	public void set_blocksRaycasts(bool value) { }
+800551:private struct SendMouseEvents.HitInfo // TypeDefIndex: 15422
+800563:	public static bool op_Implicit(SendMouseEvents.HitInfo exists) { }
+800566:	public static bool Compare(SendMouseEvents.HitInfo lhs, SendMouseEvents.HitInfo rhs) { }
+800574:	private static readonly SendMouseEvents.HitInfo[] m_LastHit; // 0x8
+800575:	private static readonly SendMouseEvents.HitInfo[] m_MouseDownHit; // 0x10
+800576:	private static readonly SendMouseEvents.HitInfo[] m_CurrentHit; // 0x18
+800597:	private static void SendEvents(int i, SendMouseEvents.HitInfo hit) { }
+801273:	public RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask = -5) { }
+801276:	public RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter) { }
+801281:	private static RaycastHit2D Raycast_Internal(PhysicsScene2D physicsScene, Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter) { }
+801284:	public int Raycast(Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter, RaycastHit2D[] results) { }
+801289:	private static int RaycastArray_Internal(PhysicsScene2D physicsScene, Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter, RaycastHit2D[] results) { }
+801292:	public int Raycast(Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter, List<RaycastHit2D> results) { }
+801297:	private static int RaycastList_Internal(PhysicsScene2D physicsScene, Vector2 origin, Vector2 direction, float distance, ContactFilter2D contactFilter, List<RaycastHit2D> results) { }
+801300:	public RaycastHit2D CircleCast(Vector2 origin, float radius, Vector2 direction, float distance, ContactFilter2D contactFilter) { }
+801305:	private static RaycastHit2D CircleCast_Internal(PhysicsScene2D physicsScene, Vector2 origin, float radius, Vector2 direction, float distance, ContactFilter2D contactFilter) { }
+801308:	public int GetRayIntersection(Ray ray, float distance, RaycastHit2D[] results, int layerMask = -5) { }
+801313:	private static int GetRayIntersectionArray_Internal(PhysicsScene2D physicsScene, Vector3 origin, Vector3 direction, float distance, int layerMask, RaycastHit2D[] results) { }
+801316:	private static void Raycast_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector2 origin, ref Vector2 direction, float distance, ref ContactFilter2D contactFilter, out RaycastHit2D ret) { }
+801319:	private static int RaycastArray_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector2 origin, ref Vector2 direction, float distance, ref ContactFilter2D contactFilter, RaycastHit2D[] results) { }
+801322:	private static int RaycastList_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector2 origin, ref Vector2 direction, float distance, ref ContactFilter2D contactFilter, List<RaycastHit2D> results) { }
+801325:	private static void CircleCast_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector2 origin, float radius, ref Vector2 direction, float distance, ref ContactFilter2D contactFilter, out RaycastHit2D ret) { }
+801328:	private static int GetRayIntersectionArray_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector3 origin, ref Vector3 direction, float distance, int layerMask, RaycastHit2D[] results) { }
+801344:	public static bool queriesHitTriggers { get; }
+801352:	public static bool get_queriesHitTriggers() { }
+801356:	public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction) { }
+801360:	public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance) { }
+801365:	public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask) { }
+801369:	public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask, float minDepth) { }
+801372:	public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask, float minDepth, float maxDepth) { }
+801376:	public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, RaycastHit2D[] results) { }
+801379:	public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, RaycastHit2D[] results, float distance) { }
+801382:	public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, List<RaycastHit2D> results, float distance = ∞) { }
+801386:	public static RaycastHit2D CircleCast(Vector2 origin, float radius, Vector2 direction, float distance, int layerMask) { }
+801390:	public static RaycastHit2D[] GetRayIntersectionAll(Ray ray) { }
+801394:	public static RaycastHit2D[] GetRayIntersectionAll(Ray ray, float distance) { }
+801398:	public static RaycastHit2D[] GetRayIntersectionAll(Ray ray, float distance, int layerMask) { }
+801403:	private static RaycastHit2D[] GetRayIntersectionAll_Internal(PhysicsScene2D physicsScene, Vector3 origin, Vector3 direction, float distance, int layerMask) { }
+801407:	public static int GetRayIntersectionNonAlloc(Ray ray, RaycastHit2D[] results) { }
+801411:	public static int GetRayIntersectionNonAlloc(Ray ray, RaycastHit2D[] results, float distance) { }
+801415:	public static int GetRayIntersectionNonAlloc(Ray ray, RaycastHit2D[] results, float distance, int layerMask) { }
+801421:	private static RaycastHit2D[] GetRayIntersectionAll_Internal_Injected(ref PhysicsScene2D physicsScene, ref Vector3 origin, ref Vector3 direction, float distance, int layerMask) { }
+801526:[NativeClass("RaycastHit2D", "struct RaycastHit2D;")]
+801529:public struct RaycastHit2D // TypeDefIndex: 15454
+806292:	private void EatWhitespace() { }

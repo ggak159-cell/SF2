@@ -1,0 +1,127 @@
+public class EndFightScreen : MonoBehaviour, HAFLPBGEGCI // TypeDefIndex: 9
+{
+	// Fields
+	[SerializeField]
+	private GameObject _endFightContentPrefab; // 0x20
+	[SerializeField]
+	private GameObject _resistanceContentPrefab; // 0x28
+	[SerializeField]
+	private GameObject _forgeMaterialsContentPrefab; // 0x30
+	[SerializeField]
+	private ResolutionImage _background; // 0x38
+	[SerializeField]
+	private Transform _content; // 0x40
+	[SerializeField]
+	private ResolutionImage _resultHeader; // 0x48
+	[SerializeField]
+	private Button _animationFinishButton; // 0x50
+	[SerializeField]
+	private GameObject _contentLayout; // 0x58
+	private IGPDCHBJAPD CIKGADOJJMG; // 0x60
+	private EndFightContent DBOLEPNBFAD; // 0x68
+	private ResistanceContent EHKAIEBMIFA; // 0x70
+	private ForgeMaterialsContent HABFEMIFKEL; // 0x78
+	private bool IJINDHBBABM; // 0x80
+	private bool FPLAPLIHEGF; // 0x81
+	private bool LDLILPHECLE; // 0x82
+	private List<IGPDCHBJAPD.DHAPBDACLMI> INIAKIIBBHK; // 0x88
+	private List<IGPDCHBJAPD.AKGCHFPLJEC> DIELINNGEBJ; // 0x90
+	private MFFKCPDBFPG OFLMHJHPFJM; // 0x98
+	private const string FCFAIOFPLCO = "FightUI.Label_Win";
+	private const string NCALBKMKDED = "FightUI.Label_Lose";
+	private const string JOJONMOKJOP = "FightUI.Label_Timesup";
+
+	// Methods
+
+	// RVA: 0x2FEF218 Offset: 0x2FEB218 VA: 0x2FEF218
+	private void Awake() { }
+
+	// RVA: 0x2FEF240 Offset: 0x2FEB240 VA: 0x2FEF240
+	private bool PKPDECFBAKK(FCJBEKHDLAF MHOFCOHFCGL) { }
+
+	// RVA: 0x2FEF324 Offset: 0x2FEB324 VA: 0x2FEF324
+	private void NBLLFEACOJK() { }
+
+	// RVA: 0x2FEF780 Offset: 0x2FEB780 VA: 0x2FEF780
+	public void Init(IGPDCHBJAPD PNPKEKHEMCD) { }
+
+	// RVA: 0x2FEFD2C Offset: 0x2FEBD2C VA: 0x2FEFD2C
+	private void EIDLDGJLALI() { }
+
+	// RVA: 0x2FEFDE4 Offset: 0x2FEBDE4 VA: 0x2FEFDE4
+	private bool EKFIBOAGPNF(FCJBEKHDLAF MHOFCOHFCGL) { }
+
+	// RVA: 0x2FEF984 Offset: 0x2FEB984 VA: 0x2FEF984
+	private void PLAIIFOBHLP(bool CMPKOOEKFKF) { }
+
+	// RVA: 0x2FEFED4 Offset: 0x2FEBED4 VA: 0x2FEFED4
+	private void OnDestroy() { }
+
+	// RVA: 0x2FEFEFC Offset: 0x2FEBEFC VA: 0x2FEFEFC
+	public void OnAnimationFinishButton() { }
+
+	// RVA: 0x2FEF594 Offset: 0x2FEB594 VA: 0x2FEF594
+	private void INHOOPJHFPC() { }
+
+	// RVA: 0x2FEFF80 Offset: 0x2FEBF80 VA: 0x2FEFF80
+	private static void KCDFDJJIFGG() { }
+
+	// RVA: 0x2FEFC00 Offset: 0x2FEBC00 VA: 0x2FEFC00
+	private void CCLILNDOHAB() { }
+
+	// RVA: 0x2FEFFA4 Offset: 0x2FEBFA4 VA: 0x2FEFFA4
+	private void EKKNAKHCGML() { }
+
+	// RVA: 0x2FF04D8 Offset: 0x2FEC4D8 VA: 0x2FF04D8
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x2FF04E0 Offset: 0x2FEC4E0 VA: 0x2FF04E0
+	private void CJNMMGFHMBH() { }
+
+	// RVA: 0x2FF04E8 Offset: 0x2FEC4E8 VA: 0x2FF04E8 Slot: 4
+	public void OnBackKeyClicked(object OCMMDIHLKMH) { }
+
+	// RVA: 0x2FF034C Offset: 0x2FEC34C VA: 0x2FF034C
+	private void DKOJPFEMKDC() { }
+
+	// RVA: 0x2FEFA28 Offset: 0x2FEBA28 VA: 0x2FEFA28
+	private bool CBNCGMBFHLN() { }
+}
+
+// Namespace: 
+[Extension]
+public static class DKDMBPOCAJL // TypeDefIndex: 10
+{
+	// Methods
+
+	[Extension]
+	// RVA: 0x2FF0620 Offset: 0x2FEC620 VA: 0x2FF0620
+	public static string JHDLBBNGEGA(KCFAKHLDKJM EFJNKONCKNF) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class BFBONKPKBNL.<>c // TypeDefIndex: 11
+{
+	// Fields
+	public static readonly BFBONKPKBNL.<>c <>9; // 0x0
+	public static Action<BNKBGIIJNLF> <>9__15_0; // 0x8
+
+	// Methods
+
+	// RVA: 0x2FF1018 Offset: 0x2FED018 VA: 0x2FF1018
+	internal void KMDNBGPHGGB(BNKBGIIJNLF x) { }
+
+	// RVA: 0x2FF1048 Offset: 0x2FED048 VA: 0x2FF1048
+	private static void .cctor() { }
+
+	// RVA: 0x2FF10B0 Offset: 0x2FED0B0 VA: 0x2FF10B0
+	public void .ctor() { }
+}
+
+// Namespace: 
+public class BFBONKPKBNL // TypeDefIndex: 12
+{
+	// Fields
