@@ -1,0 +1,183 @@
+1111-	public void .ctor() { }
+1112-
+1113-	// RVA: 0x2FF4D88 Offset: 0x2FF0D88 VA: 0x2FF4D88
+1114-	private void IIDHABFCKGG() { }
+1115-
+1116-	[CompilerGenerated]
+1117-	// RVA: 0x2FF518C Offset: 0x2FF118C VA: 0x2FF518C
+1118-	private void FNOJFNCGHHJ() { }
+1119-
+1120-	// RVA: 0x2FF5234 Offset: 0x2FF1234 VA: 0x2FF5234
+1121-	public static DBMPKPJGIPI get_PrevScene() { }
+1122-
+1123-	// RVA: 0x2FF4F2C Offset: 0x2FF0F2C VA: 0x2FF4F2C
+1124-	private void GJBIHHLINEG() { }
+1125-
+1126-	// RVA: 0x2FF528C Offset: 0x2FF128C VA: 0x2FF528C
+1127-	private static void .cctor() { }
+1128-
+1129-	// RVA: 0x2FF5330 Offset: 0x2FF1330 VA: 0x2FF5330
+1130-	public static void set_NextScene(DBMPKPJGIPI CJNHFNHJHPE) { }
+1131-
+1132-	// RVA: 0x2FF538C Offset: 0x2FF138C VA: 0x2FF538C
+1133-	public void SceneInited(DBMPKPJGIPI AEHBGIIILDB) { }
+1134-
+1135-	// RVA: 0x2FF3F1C Offset: 0x2FEFF1C VA: 0x2FF3F1C
+1136-	private void DKNNDNIGMIM() { }
+1137-
+1138-	// RVA: 0x2FF53A4 Offset: 0x2FF13A4 VA: 0x2FF53A4
+1139-	private void ODFHMBHFNJB() { }
+1140-
+1141-	// RVA: 0x2FF5434 Offset: 0x2FF1434 VA: 0x2FF5434
+1142-	public static void set_PrevScene(DBMPKPJGIPI CJNHFNHJHPE) { }
+1143-}
+1144-
+1145-// Namespace: 
+1146:public enum AJEILKOPHHM // TypeDefIndex: 26
+1147-{
+1148-	// Fields
+1149-	public int value__; // 0x0
+1150-	public const AJEILKOPHHM Dialog = 0;
+1151-	public const AJEILKOPHHM Fight = 1;
+1152-	public const AJEILKOPHHM ActScreen = 2;
+1153-	public const AJEILKOPHHM ShowBattle = 3;
+1154-	public const AJEILKOPHHM HideBattle = 4;
+1155-	public const AJEILKOPHHM Checkpoint = 5;
+1156-	public const AJEILKOPHHM SetVariable = 6;
+1157-	public const AJEILKOPHHM OpenZone = 7;
+1158-	public const AJEILKOPHHM Wait = 8;
+1159-	public const AJEILKOPHHM DownloadPack = 9;
+1160-	public const AJEILKOPHHM CheckPackCache = 10;
+1161-	public const AJEILKOPHHM RemovePack = 11;
+1162-	public const AJEILKOPHHM ShowUpgrades = 12;
+1163-	public const AJEILKOPHHM ShowForge = 13;
+1164-	public const AJEILKOPHHM OpenShop = 14;
+1165-	public const AJEILKOPHHM OpenProfile = 15;
+1166-	public const AJEILKOPHHM ShowNews = 16;
+1167-	public const AJEILKOPHHM ToggleItems = 17;
+1168-	public const AJEILKOPHHM Activate = 18;
+1169-	public const AJEILKOPHHM Discount = 19;
+1170-	public const AJEILKOPHHM ChangeScene = 20;
+1171-	public const AJEILKOPHHM GiveItem = 21;
+1172-	public const AJEILKOPHHM GiveItemPerk = 22;
+1173-	public const AJEILKOPHHM ForceExecution = 23;
+1174-	public const AJEILKOPHHM GiveCurrency = 24;
+1175-	public const AJEILKOPHHM TakeCurrency = 25;
+1176-	public const AJEILKOPHHM SetMapFocus = 26;
+1177-	public const AJEILKOPHHM SetDataVersion = 27;
+1178-	public const AJEILKOPHHM ClearQuestQueue = 28;
+1179-	public const AJEILKOPHHM FacebookAPICall = 29;
+1180-	public const AJEILKOPHHM SetFBIndicator = 30;
+1181-	public const AJEILKOPHHM Deliver = 31;
+1182-	public const AJEILKOPHHM AttachQuestFile = 32;
+1183-	public const AJEILKOPHHM SetParameter = 33;
+1184-	public const AJEILKOPHHM Foreach = 34;
+1185-	public const AJEILKOPHHM Recount = 35;
+1186-	public const AJEILKOPHHM ShowAd = 36;
+1187-	public const AJEILKOPHHM SetEnergy = 37;
+1188-	public const AJEILKOPHHM OpenUrl = 38;
+1189-	public const AJEILKOPHHM OpenRateUrl = 39;
+1190-	public const AJEILKOPHHM ResetPerks = 40;
+1191-	public const AJEILKOPHHM UpgradesCleanup = 41;
+1192-	public const AJEILKOPHHM SetSessionSettings = 42;
+1193-	public const AJEILKOPHHM ResetDuelTimer = 43;
+1194-	public const AJEILKOPHHM SendStrangerStats = 44;
+1195-	public const AJEILKOPHHM SendDiscountStats = 45;
+1196-	public const AJEILKOPHHM SetCurrentZone = 46;
+1197-	public const AJEILKOPHHM SetLanguage = 47;
+1198-	public const AJEILKOPHHM BuyItem = 48;
+1199-	public const AJEILKOPHHM ShowStarterPackTimer = 49;
+1200-	public const AJEILKOPHHM HideStarterPackTimer = 50;
+1201-	public const AJEILKOPHHM ChangeTab = 51;
+--
+1228-	public const AJEILKOPHHM MenuBtnFlashing = 78;
+1229-	public const AJEILKOPHHM ShowArrow = 79;
+1230-	public const AJEILKOPHHM HideArrow = 80;
+1231-	public const AJEILKOPHHM ShowHint = 81;
+1232-	public const AJEILKOPHHM HideHint = 82;
+1233-	public const AJEILKOPHHM BlockTouches = 83;
+1234-	public const AJEILKOPHHM UnblockTouches = 84;
+1235-	public const AJEILKOPHHM ClickButton = 85;
+1236-	public const AJEILKOPHHM ChangeButtonState = 86;
+1237-	public const AJEILKOPHHM ActivateControl = 87;
+1238-	public const AJEILKOPHHM DeactivateControl = 88;
+1239-	public const AJEILKOPHHM SetStoryTutorialStep = 89;
+1240-	public const AJEILKOPHHM ShowSetTutorial = 90;
+1241-	public const AJEILKOPHHM StoryTutorialMove = 91;
+1242-	public const AJEILKOPHHM StoryTutorialPunchbag = 92;
+1243-	public const AJEILKOPHHM StoryTutorialBuyItem = 93;
+1244-	public const AJEILKOPHHM StoryTutorialLearnPerk = 94;
+1245-	public const AJEILKOPHHM StoryTutorialDoubleSweep = 95;
+1246-	public const AJEILKOPHHM StoryTutorialShowBlock = 96;
+1247-	public const AJEILKOPHHM ForgeTutorialRevealPropertiesPanel = 97;
+1248-	public const AJEILKOPHHM ForgeTutorialOpenForge = 98;
+1249-	public const AJEILKOPHHM ForgeTutorialGiveRequiredMaterials = 99;
+1250-	public const AJEILKOPHHM ForgeTutorialEnchantItem = 100;
+1251-	public const AJEILKOPHHM If = 101;
+1252-	public const AJEILKOPHHM Switch = 102;
+1253-	public const AJEILKOPHHM Run = 103;
+1254-	public const AJEILKOPHHM DeleteSaveAction = 104;
+1255-	public const AJEILKOPHHM UnlockCharacter = 105;
+1256-	public const AJEILKOPHHM BlockDialogTouches = 106;
+1257-	public const AJEILKOPHHM SetPerkAspect = 107;
+1258-	public const AJEILKOPHHM ChangeDojoLocation = 108;
+1259-	public const AJEILKOPHHM FightEnd = 109;
+1260-	public const AJEILKOPHHM FightRestartRound = 110;
+1261-	public const AJEILKOPHHM ShowDebugLine = 111;
+1262-	public const AJEILKOPHHM CheckPremiumPack = 112;
+1263:	public const AJEILKOPHHM SetDamageMod = 113;
+1264-	public const AJEILKOPHHM ResetQualitySettings = 114;
+1265-	public const AJEILKOPHHM FixPaidZeroAspects = 115;
+1266-	public const AJEILKOPHHM OpenRaidZone = 116;
+1267-	public const AJEILKOPHHM ShowLottery = 117;
+1268-	public const AJEILKOPHHM DialogLottery = 118;
+1269-	public const AJEILKOPHHM BuyPack = 119;
+1270-	public const AJEILKOPHHM ShowRaidsGag = 120;
+1271-	public const AJEILKOPHHM OpenLeagueDialog = 121;
+1272-	public const AJEILKOPHHM SwitchToRaids = 122;
+1273-	public const AJEILKOPHHM SwitchToRaidsMap = 123;
+1274-	public const AJEILKOPHHM OpenChat = 124;
+1275-	public const AJEILKOPHHM ConnectToRaids = 125;
+1276-	public const AJEILKOPHHM GiveGift = 126;
+1277-	public const AJEILKOPHHM SetClanTutStepComplete = 127;
+1278-	public const AJEILKOPHHM SetRaidInfoTutorialStep = 128;
+1279-	public const AJEILKOPHHM RaidIndicateRaidBtn = 129;
+1280-	public const AJEILKOPHHM RaidShowLeaguesBtn = 130;
+1281-	public const AJEILKOPHHM RaidFightEquipCharge = 131;
+1282-	public const AJEILKOPHHM RaidFightFlashBuyBtn = 132;
+1283-	public const AJEILKOPHHM RaidFightScrollToNextCharge = 133;
+1284-	public const AJEILKOPHHM RaidFightOpenDialogGiveGems = 134;
+1285-	public const AJEILKOPHHM RaidFightShowFightBtn = 135;
+1286-	public const AJEILKOPHHM BatchLottery = 136;
+1287-	public const AJEILKOPHHM ActivateLottery = 137;
+1288-	public const AJEILKOPHHM RegenerateHashes = 138;
+1289-	public const AJEILKOPHHM TestSales = 139;
+1290-	public const AJEILKOPHHM ClickHint = 140;
+1291-	public const AJEILKOPHHM SceneMenuScroll = 141;
+1292-	public const AJEILKOPHHM SetFightWin = 142;
+1293-	public const AJEILKOPHHM CheckOffersStart = 143;
+1294-	public const AJEILKOPHHM BuyOffer = 144;
+1295-	public const AJEILKOPHHM ChangeOfferState = 145;
+1296-	public const AJEILKOPHHM CheckItemsFromPurchasedOffers = 146;
+1297-	public const AJEILKOPHHM RestoreOfferItemsPerks = 147;
+1298-	public const AJEILKOPHHM Helpshift = 148;
+1299-	public const AJEILKOPHHM RunCallback = 149;
+1300-	public const AJEILKOPHHM UpdatePacksData = 150;
+1301-	public const AJEILKOPHHM ValidatePacks = 151;
+1302-	public const AJEILKOPHHM JoinRaidBattle = 152;
+1303-	public const AJEILKOPHHM ShowBattleForPeriod = 153;
+1304-	public const AJEILKOPHHM UpdateEclipseBattles = 154;
+1305-	public const AJEILKOPHHM ShowRaidLoot = 155;
+1306-	public const AJEILKOPHHM RecheckItemsFromPurchasedOffer = 156;
+1307-}
+1308-
+1309-// Namespace: Nekki.SF2.GUI.Dialogs
+1310-public class ScrollDialogLine : ScrollDialogElement // TypeDefIndex: 27
+1311-{
+1312-	// Fields
+1313-	[SerializeField]
+1314-	private LabelAlias _text; // 0x20
+1315-
+1316-	// Methods
+1317-
+1318-	// RVA: 0x2FF60D8 Offset: 0x2FF20D8 VA: 0x2FF60D8

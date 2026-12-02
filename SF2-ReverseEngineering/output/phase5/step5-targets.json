@@ -1,0 +1,422 @@
+[
+  {
+    "RVA": "0x1ccccd8",
+    "Name": "PDPCILGLEOI$$NHGGBEACKBD",
+    "Signature": "int32_t PDPCILGLEOI__NHGGBEACKBD (PDPCILGLEOI_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cdc6b4",
+    "Name": "MDKJJDGLPKO.EHBKMLFLEHI$$NHGGBEACKBD",
+    "Signature": "int32_t MDKJJDGLPKO_EHBKMLFLEHI__NHGGBEACKBD (MDKJJDGLPKO_EHBKMLFLEHI_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cdc6fc",
+    "Name": "MDKJJDGLPKO.EHBKMLFLEHI$$GNLPNKGBAFL",
+    "Signature": "void MDKJJDGLPKO_EHBKMLFLEHI__GNLPNKGBAFL (MDKJJDGLPKO_EHBKMLFLEHI_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cdf6a4",
+    "Name": "ONOPCLFBBME$$NHGGBEACKBD",
+    "Signature": "int32_t ONOPCLFBBME__NHGGBEACKBD (ONOPCLFBBME_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cdf85c",
+    "Name": "MKCABHFDPJI$$GNLPNKGBAFL",
+    "Signature": "void MKCABHFDPJI__GNLPNKGBAFL (MKCABHFDPJI_o* __this, System_Type_o* CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cdf874",
+    "Name": "MKCABHFDPJI$$NHGGBEACKBD",
+    "Signature": "System_Type_o* MKCABHFDPJI__NHGGBEACKBD (MKCABHFDPJI_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1ce5d34",
+    "Name": "BFPOEGOHHPM$$NHGGBEACKBD",
+    "Signature": "int32_t BFPOEGOHHPM__NHGGBEACKBD (BFPOEGOHHPM_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1cf5e88",
+    "Name": "AGBBJGPBBHA$$NHGGBEACKBD",
+    "Signature": "int32_t AGBBJGPBBHA__NHGGBEACKBD (AGBBJGPBBHA_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d00484",
+    "Name": "IFHKNIGOILJ$$NHGGBEACKBD",
+    "Signature": "int32_t IFHKNIGOILJ__NHGGBEACKBD (IFHKNIGOILJ_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d0b780",
+    "Name": "PJFBMECJECN$$NHGGBEACKBD",
+    "Signature": "System_Type_o* PJFBMECJECN__NHGGBEACKBD (PJFBMECJECN_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d0c350",
+    "Name": "MNMDPJKJKDN$$NHGGBEACKBD",
+    "Signature": "int32_t MNMDPJKJKDN__NHGGBEACKBD (MNMDPJKJKDN_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d0e2b4",
+    "Name": "BCNBJKGAFKD.MJIPCNBCLMK$$NHGGBEACKBD",
+    "Signature": "System_Type_o* BCNBJKGAFKD_MJIPCNBCLMK__NHGGBEACKBD (BCNBJKGAFKD_MJIPCNBCLMK_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d20c7c",
+    "Name": "LLIAGAGBBJH$$NHGGBEACKBD",
+    "Signature": "int32_t LLIAGAGBBJH__NHGGBEACKBD (LLIAGAGBBJH_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d3837c",
+    "Name": "PAHLDDOKDEH$$NHGGBEACKBD",
+    "Signature": "int32_t PAHLDDOKDEH__NHGGBEACKBD (PAHLDDOKDEH_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d60e14",
+    "Name": "ABJPLKHJOCE$$NHGGBEACKBD",
+    "Signature": "int32_t ABJPLKHJOCE__NHGGBEACKBD (ABJPLKHJOCE_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d66958",
+    "Name": "EMFLCCDPPIC$$NHGGBEACKBD",
+    "Signature": "int32_t EMFLCCDPPIC__NHGGBEACKBD (EMFLCCDPPIC_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x1d6bb48",
+    "Name": "MPAEHCMOCMD$$NHGGBEACKBD",
+    "Signature": "int32_t MPAEHCMOCMD__NHGGBEACKBD (MPAEHCMOCMD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x2fffc74",
+    "Name": "NKPJLEMPIKD$$NHGGBEACKBD",
+    "Signature": "int32_t NKPJLEMPIKD__NHGGBEACKBD (NKPJLEMPIKD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30000c4",
+    "Name": "NKPJLEMPIKD$$GNLPNKGBAFL",
+    "Signature": "void NKPJLEMPIKD__GNLPNKGBAFL (NKPJLEMPIKD_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3003f1c",
+    "Name": "CAAJMGKIPIE$$NHGGBEACKBD",
+    "Signature": "int32_t CAAJMGKIPIE__NHGGBEACKBD (CAAJMGKIPIE_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x301aaa4",
+    "Name": "KJFPGDFNFCL$$NHGGBEACKBD",
+    "Signature": "int32_t KJFPGDFNFCL__NHGGBEACKBD (KJFPGDFNFCL_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30245c8",
+    "Name": "KJFPGDFNFCL$$GNLPNKGBAFL",
+    "Signature": "void KJFPGDFNFCL__GNLPNKGBAFL (KJFPGDFNFCL_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x304da98",
+    "Name": "AJINOJNMEEK$$NHGGBEACKBD",
+    "Signature": "int32_t AJINOJNMEEK__NHGGBEACKBD (AJINOJNMEEK_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x304e018",
+    "Name": "AJINOJNMEEK$$GNLPNKGBAFL",
+    "Signature": "void AJINOJNMEEK__GNLPNKGBAFL (AJINOJNMEEK_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x304f948",
+    "Name": "EIBAKHBHMAO$$NHGGBEACKBD",
+    "Signature": "int32_t EIBAKHBHMAO__NHGGBEACKBD (EIBAKHBHMAO_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x304fac0",
+    "Name": "EIBAKHBHMAO$$GNLPNKGBAFL",
+    "Signature": "void EIBAKHBHMAO__GNLPNKGBAFL (EIBAKHBHMAO_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3071e88",
+    "Name": "GGDHPLABCGI$$NHGGBEACKBD",
+    "Signature": "int32_t GGDHPLABCGI__NHGGBEACKBD (GGDHPLABCGI_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30720f0",
+    "Name": "GGDHPLABCGI$$GNLPNKGBAFL",
+    "Signature": "void GGDHPLABCGI__GNLPNKGBAFL (GGDHPLABCGI_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x308b528",
+    "Name": "IEFEBEDLHNN$$GNLPNKGBAFL",
+    "Signature": "void IEFEBEDLHNN__GNLPNKGBAFL (IEFEBEDLHNN_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x308c0c8",
+    "Name": "IEFEBEDLHNN$$NHGGBEACKBD",
+    "Signature": "int32_t IEFEBEDLHNN__NHGGBEACKBD (IEFEBEDLHNN_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30a25f4",
+    "Name": "HDKIINEJFCF$$NHGGBEACKBD",
+    "Signature": "System_String_o* HDKIINEJFCF__NHGGBEACKBD (HDKIINEJFCF_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30ee308",
+    "Name": "HOOAAGABMBL$$GNLPNKGBAFL",
+    "Signature": "void HOOAAGABMBL__GNLPNKGBAFL (HOOAAGABMBL_o* __this, System_String_o* CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30f169c",
+    "Name": "HOOAAGABMBL$$NHGGBEACKBD",
+    "Signature": "System_String_o* HOOAAGABMBL__NHGGBEACKBD (HOOAAGABMBL_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30f227c",
+    "Name": "IENLNOEDCFF$$GNLPNKGBAFL",
+    "Signature": "void IENLNOEDCFF__GNLPNKGBAFL (IENLNOEDCFF_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x30f2380",
+    "Name": "IENLNOEDCFF$$NHGGBEACKBD",
+    "Signature": "int32_t IENLNOEDCFF__NHGGBEACKBD (IENLNOEDCFF_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3110be8",
+    "Name": "DDMHMABAHHD$$NHGGBEACKBD",
+    "Signature": "int32_t DDMHMABAHHD__NHGGBEACKBD (DDMHMABAHHD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3110dd4",
+    "Name": "DDMHMABAHHD$$GNLPNKGBAFL",
+    "Signature": "void DDMHMABAHHD__GNLPNKGBAFL (DDMHMABAHHD_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3132c28",
+    "Name": "AFLJMCMKCIG$$NHGGBEACKBD",
+    "Signature": "int32_t AFLJMCMKCIG__NHGGBEACKBD (AFLJMCMKCIG_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3132d24",
+    "Name": "AFLJMCMKCIG$$GNLPNKGBAFL",
+    "Signature": "void AFLJMCMKCIG__GNLPNKGBAFL (AFLJMCMKCIG_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3162654",
+    "Name": "HJNEOLCKEMD$$NHGGBEACKBD",
+    "Signature": "int32_t HJNEOLCKEMD__NHGGBEACKBD (HJNEOLCKEMD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3162680",
+    "Name": "HJNEOLCKEMD$$GNLPNKGBAFL",
+    "Signature": "void HJNEOLCKEMD__GNLPNKGBAFL (HJNEOLCKEMD_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3173208",
+    "Name": "OMNMIEMIMKC$$NHGGBEACKBD",
+    "Signature": "int32_t OMNMIEMIMKC__NHGGBEACKBD (OMNMIEMIMKC_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x317d0f8",
+    "Name": "JADGCGOJLJB$$GNLPNKGBAFL",
+    "Signature": "void JADGCGOJLJB__GNLPNKGBAFL (JADGCGOJLJB_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x317d1fc",
+    "Name": "JADGCGOJLJB$$NHGGBEACKBD",
+    "Signature": "int32_t JADGCGOJLJB__NHGGBEACKBD (JADGCGOJLJB_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x31a6fd0",
+    "Name": "HCKNPMDFGLJ$$GNLPNKGBAFL",
+    "Signature": "void HCKNPMDFGLJ__GNLPNKGBAFL (HCKNPMDFGLJ_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x31a701c",
+    "Name": "HCKNPMDFGLJ$$NHGGBEACKBD",
+    "Signature": "int32_t HCKNPMDFGLJ__NHGGBEACKBD (HCKNPMDFGLJ_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3248c8c",
+    "Name": "JLGNBOILFLN$$NHGGBEACKBD",
+    "Signature": "int32_t JLGNBOILFLN__NHGGBEACKBD (JLGNBOILFLN_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3285e6c",
+    "Name": "OOMHDDBCBJP$$NHGGBEACKBD",
+    "Signature": "int32_t OOMHDDBCBJP__NHGGBEACKBD (OOMHDDBCBJP_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x328659c",
+    "Name": "OOMHDDBCBJP$$GNLPNKGBAFL",
+    "Signature": "void OOMHDDBCBJP__GNLPNKGBAFL (OOMHDDBCBJP_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3296418",
+    "Name": "ILGLOCBJFEG$$GNLPNKGBAFL",
+    "Signature": "void ILGLOCBJFEG__GNLPNKGBAFL (ILGLOCBJFEG_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3296438",
+    "Name": "ILGLOCBJFEG$$NHGGBEACKBD",
+    "Signature": "int32_t ILGLOCBJFEG__NHGGBEACKBD (ILGLOCBJFEG_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x333efac",
+    "Name": "AFFHKININGD$$GNLPNKGBAFL",
+    "Signature": "void AFFHKININGD__GNLPNKGBAFL (AFFHKININGD_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x3340ce0",
+    "Name": "AFFHKININGD$$NHGGBEACKBD",
+    "Signature": "int32_t AFFHKININGD__NHGGBEACKBD (AFFHKININGD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x343e840",
+    "Name": "OPNMPAJKDMI$$NHGGBEACKBD",
+    "Signature": "int32_t OPNMPAJKDMI__NHGGBEACKBD (OPNMPAJKDMI_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x34b3d60",
+    "Name": "KAFMFFDFDBL$$NHGGBEACKBD",
+    "Signature": "int32_t KAFMFFDFDBL__NHGGBEACKBD (KAFMFFDFDBL_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x34d2dd4",
+    "Name": "IIMNGGHGKOD$$GNLPNKGBAFL",
+    "Signature": "void IIMNGGHGKOD__GNLPNKGBAFL (IIMNGGHGKOD_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x34d2fec",
+    "Name": "IIMNGGHGKOD$$NHGGBEACKBD",
+    "Signature": "int32_t IIMNGGHGKOD__NHGGBEACKBD (IIMNGGHGKOD_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x352983c",
+    "Name": "Nekki.SF2.GUI.Fight.PointsTable$$GNLPNKGBAFL",
+    "Signature": "void Nekki_SF2_GUI_Fight_PointsTable__GNLPNKGBAFL (Nekki_SF2_GUI_Fight_PointsTable_o* __this, int32_t CJNHFNHJHPE, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x359404c",
+    "Name": "LMPGMKLOHAH$$NHGGBEACKBD",
+    "Signature": "int32_t LMPGMKLOHAH__NHGGBEACKBD (LMPGMKLOHAH_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  },
+  {
+    "RVA": "0x35ac66c",
+    "Name": "AJNNHGGLGIF$$NHGGBEACKBD",
+    "Signature": "int32_t AJNNHGGLGIF__NHGGBEACKBD (AJNNHGGLGIF_o* __this, const MethodInfo* method);",
+    "Category": "named_handler",
+    "Priority": 0
+  }
+]

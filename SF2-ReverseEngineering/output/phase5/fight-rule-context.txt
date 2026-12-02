@@ -1,0 +1,126 @@
+21323-	private readonly Func<bool> IHHOLOMNHHB; // 0x20
+21324-
+21325-	// Methods
+21326-
+21327-	// RVA: 0x35AD578 Offset: 0x35A9578 VA: 0x35AD578 Slot: 8
+21328-	protected override void PJEOKMGNMNF(float MJPEMHDHCCJ) { }
+21329-
+21330-	// RVA: 0x35AD5BC Offset: 0x35A95BC VA: 0x35AD5BC
+21331-	public void .ctor(Action CPECAEHDDDB, Func<bool> OIIPBHPGODN) { }
+21332-}
+21333-
+21334-// Namespace: 
+21335-public class MDOLLIDNIFL : IIMNGGHGKOD // TypeDefIndex: 568
+21336-{
+21337-	// Methods
+21338-
+21339-	// RVA: 0x35AD600 Offset: 0x35A9600 VA: 0x35AD600 Slot: 6
+21340-	public override void DPGIIHOJJDE(OLKKAIFGGAK BCKBBGCOMJD) { }
+21341-
+21342-	// RVA: 0x35AD620 Offset: 0x35A9620 VA: 0x35AD620
+21343-	public void .ctor(XmlNode AHDGNOJPPIB) { }
+21344-
+21345-	// RVA: 0x35AD658 Offset: 0x35A9658 VA: 0x35AD658 Slot: 5
+21346-	protected override void HNIHOIAMDPC(XmlNode AHDGNOJPPIB) { }
+21347-}
+21348-
+21349-// Namespace: 
+21350-public enum AJNNHGGLGIF.NJHOEHEJNPH // TypeDefIndex: 569
+21351-{
+21352-	// Fields
+21353-	public int value__; // 0x0
+21354-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleItem = 0;
+21355-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleEquipItem = 1;
+21356-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRandomAquiredItem = 2;
+21357-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoButton = 3;
+21358-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoAnimation = 4;
+21359-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRingout = 5;
+21360-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleDarkness = 6;
+21361-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleHotGround = 7;
+21362-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleLoseFall = 8;
+21363:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRegeneration = 9;
+21364-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleAttributes = 10;
+21365:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleDamageFactor = 11;
+21366-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRemoveInterval = 12;
+21367-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleCrazy = 13;
+21368:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleLifeSteal = 14;
+21369:	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoHealthBar = 15;
+21370-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleCombo = 16;
+21371-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleTimeoutWin = 17;
+21372-	public const AJNNHGGLGIF.NJHOEHEJNPH RulePoints = 18;
+21373-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRechargeMagicEachRound = 19;
+21374-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoBulletsReplenishment = 20;
+21375-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRandom = 21;
+21376-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleComplex = 22;
+21377-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleDescription = 23;
+21378:	public const AJNNHGGLGIF.NJHOEHEJNPH RulePerk = 24;
+21379-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleNoPerks = 25;
+21380-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleWinStyle = 26;
+21381-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleWinCombo = 27;
+21382-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleWinShock = 28;
+21383-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleChangeFight = 29;
+21384-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleTactic = 30;
+21385-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleInvertJoystick = 31;
+21386-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRandomArea = 32;
+21387-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRatingEvaluation = 33;
+21388-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleInvulnerability = 34;
+21389-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleCurrencyCost = 35;
+21390-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleResistance = 36;
+21391-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleRaidCurrencyCost = 37;
+21392-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleAvatar = 38;
+21393-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleName = 39;
+21394-	public const AJNNHGGLGIF.NJHOEHEJNPH RulePvp = 40;
+21395-	public const AJNNHGGLGIF.NJHOEHEJNPH RulesWithConditions = 41;
+21396-	public const AJNNHGGLGIF.NJHOEHEJNPH RuleLightInTheDarkness = 42;
+21397-}
+21398-
+21399-// Namespace: 
+21400-public enum AJNNHGGLGIF.IMIJKMBAFKA // TypeDefIndex: 570
+21401-{
+21402-	// Fields
+21403-	public int value__; // 0x0
+21404-	public const AJNNHGGLGIF.IMIJKMBAFKA MODE_ECLIPSE = 0;
+21405-	public const AJNNHGGLGIF.IMIJKMBAFKA MODE_NORMAL = 1;
+21406-	public const AJNNHGGLGIF.IMIJKMBAFKA MODE_ALL = 2;
+21407-}
+21408-
+21409-// Namespace: 
+21410-public class AJNNHGGLGIF : OMLLDCIMLBB<object> // TypeDefIndex: 571
+21411-{
+21412-	// Fields
+21413-	public AJNNHGGLGIF LKKBHIEHNAM; // 0x18
+21414-	protected DPDDOKKMMOM HIJMBHIMFBB; // 0x20
+21415-	private ObscuredInt JDNKKGPNHPB; // 0x28
+21416-	public AJNNHGGLGIF.IMIJKMBAFKA PJEIFMBEAKH; // 0x38
+21417-	[CompilerGenerated]
+21418-	private bool <BDDBFNHFMBC>k__BackingField; // 0x3C
+21419-	protected bool AIPKOAMHBBP; // 0x3D
+21420-	public bool KHKEGAKGNCN; // 0x3E
+21421-	protected List<int> GMPFJFBFHCH; // 0x40
+21422-	protected List<int> BPPCPHCDICD; // 0x48
+21423-	public int ONDDFBGIOPJ; // 0x50
+21424-	public int AGBDJNHBLNM; // 0x54
+21425-
+21426-	// Properties
+21427-	public DPDDOKKMMOM BKLMKIMCPNJ { get; }
+21428-	public AJNNHGGLGIF.NJHOEHEJNPH BGHFADDGPAD { get; set; }
+21429-	public bool CCGHBDEINGO { get; set; }
+21430-
+21431-	// Methods
+21432-
+21433-	// RVA: 0x35AD660 Offset: 0x35A9660 VA: 0x35AD660
+21434-	public bool GDPAJEGDOEK() { }
+21435-
+21436-	// RVA: 0x35AD668 Offset: 0x35A9668 VA: 0x35AD668
+21437-	protected void GAJGEHFDCJE(XmlNode AHDGNOJPPIB) { }
+21438-
+21439-	// RVA: 0x35AD814 Offset: 0x35A9814 VA: 0x35AD814
+21440-	public bool BNNIDPDMOIL() { }
+21441-
+21442-	// RVA: 0x35AD8D4 Offset: 0x35A98D4 VA: 0x35AD8D4
+21443-	public void .ctor(AJNNHGGLGIF GOAHBPBJCKC) { }
+21444-
+21445-	// RVA: 0x35ADA78 Offset: 0x35A9A78 VA: 0x35ADA78
+21446-	protected bool OFJLGPDKKNA(int EBDDELGICGB) { }
+21447-
+21448-	// RVA: 0x35ADA9C Offset: 0x35A9A9C VA: 0x35ADA9C Slot: 9
