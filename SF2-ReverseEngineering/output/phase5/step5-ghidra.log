@@ -1,0 +1,532 @@
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (2067 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Headless startup complete (4110 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-agent-dbgmodel-traceloader/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /root/SF2-ReverseEngineering/output/phase5
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-agent-frida/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Python/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessAnalyzer)  
+INFO  Opening project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessProject)  
+INFO  REPORT: Processing project file: /libil2cpp.so (HeadlessAnalyzer)  
+INFO  SCRIPT: /root/SF2-ReverseEngineering/output/phase5/step5-targeted-disasm.py (HeadlessAnalyzer)  
+=== STEP 5 COMBAT DISASSEMBLY ===
+('Image Base:', 00100000)
+('Target count:', 60)
+
+================================
+('TARGET:', u'PDPCILGLEOI$$NHGGBEACKBD')
+('RVA:', '0x1ccccd8')
+('GHIDRA ADDRESS:', 01dcccd8)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MDKJJDGLPKO.EHBKMLFLEHI$$NHGGBEACKBD')
+('RVA:', '0x1cdc6b4')
+('GHIDRA ADDRESS:', 01ddc6b4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MDKJJDGLPKO.EHBKMLFLEHI$$GNLPNKGBAFL')
+('RVA:', '0x1cdc6fc')
+('GHIDRA ADDRESS:', 01ddc6fc)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'ONOPCLFBBME$$NHGGBEACKBD')
+('RVA:', '0x1cdf6a4')
+('GHIDRA ADDRESS:', 01ddf6a4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MKCABHFDPJI$$GNLPNKGBAFL')
+('RVA:', '0x1cdf85c')
+('GHIDRA ADDRESS:', 01ddf85c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MKCABHFDPJI$$NHGGBEACKBD')
+('RVA:', '0x1cdf874')
+('GHIDRA ADDRESS:', 01ddf874)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'BFPOEGOHHPM$$NHGGBEACKBD')
+('RVA:', '0x1ce5d34')
+('GHIDRA ADDRESS:', 01de5d34)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AGBBJGPBBHA$$NHGGBEACKBD')
+('RVA:', '0x1cf5e88')
+('GHIDRA ADDRESS:', 01df5e88)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IFHKNIGOILJ$$NHGGBEACKBD')
+('RVA:', '0x1d00484')
+('GHIDRA ADDRESS:', 01e00484)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'PJFBMECJECN$$NHGGBEACKBD')
+('RVA:', '0x1d0b780')
+('GHIDRA ADDRESS:', 01e0b780)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MNMDPJKJKDN$$NHGGBEACKBD')
+('RVA:', '0x1d0c350')
+('GHIDRA ADDRESS:', 01e0c350)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'BCNBJKGAFKD.MJIPCNBCLMK$$NHGGBEACKBD')
+('RVA:', '0x1d0e2b4')
+('GHIDRA ADDRESS:', 01e0e2b4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'LLIAGAGBBJH$$NHGGBEACKBD')
+('RVA:', '0x1d20c7c')
+('GHIDRA ADDRESS:', 01e20c7c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'PAHLDDOKDEH$$NHGGBEACKBD')
+('RVA:', '0x1d3837c')
+('GHIDRA ADDRESS:', 01e3837c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'ABJPLKHJOCE$$NHGGBEACKBD')
+('RVA:', '0x1d60e14')
+('GHIDRA ADDRESS:', 01e60e14)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'EMFLCCDPPIC$$NHGGBEACKBD')
+('RVA:', '0x1d66958')
+('GHIDRA ADDRESS:', 01e66958)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'MPAEHCMOCMD$$NHGGBEACKBD')
+('RVA:', '0x1d6bb48')
+('GHIDRA ADDRESS:', 01e6bb48)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'NKPJLEMPIKD$$NHGGBEACKBD')
+('RVA:', '0x2fffc74')
+('GHIDRA ADDRESS:', 030ffc74)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'NKPJLEMPIKD$$GNLPNKGBAFL')
+('RVA:', '0x30000c4')
+('GHIDRA ADDRESS:', 031000c4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'CAAJMGKIPIE$$NHGGBEACKBD')
+('RVA:', '0x3003f1c')
+('GHIDRA ADDRESS:', 03103f1c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'KJFPGDFNFCL$$NHGGBEACKBD')
+('RVA:', '0x301aaa4')
+('GHIDRA ADDRESS:', 0311aaa4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'KJFPGDFNFCL$$GNLPNKGBAFL')
+('RVA:', '0x30245c8')
+('GHIDRA ADDRESS:', 031245c8)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AJINOJNMEEK$$NHGGBEACKBD')
+('RVA:', '0x304da98')
+('GHIDRA ADDRESS:', 0314da98)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AJINOJNMEEK$$GNLPNKGBAFL')
+('RVA:', '0x304e018')
+('GHIDRA ADDRESS:', 0314e018)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'EIBAKHBHMAO$$NHGGBEACKBD')
+('RVA:', '0x304f948')
+('GHIDRA ADDRESS:', 0314f948)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'EIBAKHBHMAO$$GNLPNKGBAFL')
+('RVA:', '0x304fac0')
+('GHIDRA ADDRESS:', 0314fac0)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'GGDHPLABCGI$$NHGGBEACKBD')
+('RVA:', '0x3071e88')
+('GHIDRA ADDRESS:', 03171e88)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'GGDHPLABCGI$$GNLPNKGBAFL')
+('RVA:', '0x30720f0')
+('GHIDRA ADDRESS:', 031720f0)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IEFEBEDLHNN$$GNLPNKGBAFL')
+('RVA:', '0x308b528')
+('GHIDRA ADDRESS:', 0318b528)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IEFEBEDLHNN$$NHGGBEACKBD')
+('RVA:', '0x308c0c8')
+('GHIDRA ADDRESS:', 0318c0c8)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HDKIINEJFCF$$NHGGBEACKBD')
+('RVA:', '0x30a25f4')
+('GHIDRA ADDRESS:', 031a25f4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HOOAAGABMBL$$GNLPNKGBAFL')
+('RVA:', '0x30ee308')
+('GHIDRA ADDRESS:', 031ee308)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HOOAAGABMBL$$NHGGBEACKBD')
+('RVA:', '0x30f169c')
+('GHIDRA ADDRESS:', 031f169c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IENLNOEDCFF$$GNLPNKGBAFL')
+('RVA:', '0x30f227c')
+('GHIDRA ADDRESS:', 031f227c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IENLNOEDCFF$$NHGGBEACKBD')
+('RVA:', '0x30f2380')
+('GHIDRA ADDRESS:', 031f2380)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'DDMHMABAHHD$$NHGGBEACKBD')
+('RVA:', '0x3110be8')
+('GHIDRA ADDRESS:', 03210be8)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'DDMHMABAHHD$$GNLPNKGBAFL')
+('RVA:', '0x3110dd4')
+('GHIDRA ADDRESS:', 03210dd4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AFLJMCMKCIG$$NHGGBEACKBD')
+('RVA:', '0x3132c28')
+('GHIDRA ADDRESS:', 03232c28)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AFLJMCMKCIG$$GNLPNKGBAFL')
+('RVA:', '0x3132d24')
+('GHIDRA ADDRESS:', 03232d24)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HJNEOLCKEMD$$NHGGBEACKBD')
+('RVA:', '0x3162654')
+('GHIDRA ADDRESS:', 03262654)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HJNEOLCKEMD$$GNLPNKGBAFL')
+('RVA:', '0x3162680')
+('GHIDRA ADDRESS:', 03262680)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'OMNMIEMIMKC$$NHGGBEACKBD')
+('RVA:', '0x3173208')
+('GHIDRA ADDRESS:', 03273208)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'JADGCGOJLJB$$GNLPNKGBAFL')
+('RVA:', '0x317d0f8')
+('GHIDRA ADDRESS:', 0327d0f8)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'JADGCGOJLJB$$NHGGBEACKBD')
+('RVA:', '0x317d1fc')
+('GHIDRA ADDRESS:', 0327d1fc)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HCKNPMDFGLJ$$GNLPNKGBAFL')
+('RVA:', '0x31a6fd0')
+('GHIDRA ADDRESS:', 032a6fd0)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'HCKNPMDFGLJ$$NHGGBEACKBD')
+('RVA:', '0x31a701c')
+('GHIDRA ADDRESS:', 032a701c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'JLGNBOILFLN$$NHGGBEACKBD')
+('RVA:', '0x3248c8c')
+('GHIDRA ADDRESS:', 03348c8c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'OOMHDDBCBJP$$NHGGBEACKBD')
+('RVA:', '0x3285e6c')
+('GHIDRA ADDRESS:', 03385e6c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'OOMHDDBCBJP$$GNLPNKGBAFL')
+('RVA:', '0x328659c')
+('GHIDRA ADDRESS:', 0338659c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'ILGLOCBJFEG$$GNLPNKGBAFL')
+('RVA:', '0x3296418')
+('GHIDRA ADDRESS:', 03396418)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'ILGLOCBJFEG$$NHGGBEACKBD')
+('RVA:', '0x3296438')
+('GHIDRA ADDRESS:', 03396438)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AFFHKININGD$$GNLPNKGBAFL')
+('RVA:', '0x333efac')
+('GHIDRA ADDRESS:', 0343efac)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AFFHKININGD$$NHGGBEACKBD')
+('RVA:', '0x3340ce0')
+('GHIDRA ADDRESS:', 03440ce0)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'OPNMPAJKDMI$$NHGGBEACKBD')
+('RVA:', '0x343e840')
+('GHIDRA ADDRESS:', 0353e840)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'KAFMFFDFDBL$$NHGGBEACKBD')
+('RVA:', '0x34b3d60')
+('GHIDRA ADDRESS:', 035b3d60)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IIMNGGHGKOD$$GNLPNKGBAFL')
+('RVA:', '0x34d2dd4')
+('GHIDRA ADDRESS:', 035d2dd4)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'IIMNGGHGKOD$$NHGGBEACKBD')
+('RVA:', '0x34d2fec')
+('GHIDRA ADDRESS:', 035d2fec)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'Nekki.SF2.GUI.Fight.PointsTable$$GNLPNKGBAFL')
+('RVA:', '0x352983c')
+('GHIDRA ADDRESS:', 0362983c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'LMPGMKLOHAH$$NHGGBEACKBD')
+('RVA:', '0x359404c')
+('GHIDRA ADDRESS:', 0369404c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+================================
+('TARGET:', u'AJNNHGGLGIF$$NHGGBEACKBD')
+('RVA:', '0x35ac66c')
+('GHIDRA ADDRESS:', 036ac66c)
+('CATEGORY:', u'named_handler')
+('Disassembly result:', True)
+FUNCTION NOT DEFINED
+
+=== STEP 5 COMPLETE ===
+INFO  REPORT: Save succeeded for processed file: /libil2cpp.so (HeadlessAnalyzer)  

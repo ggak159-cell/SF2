@@ -1,1 +1,77 @@
-bash: line 14: /root/SF2-ReverseEngineering/tools/ghidra/support/analyzeHeadless: No such file or directory
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_11.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Ignoring class 'generic.jar.GClassLoader' from '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Ignoring class 'ghidra.GhidraClassLoader' from '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. Already found at '/tmp/ghidra_11.1.2_PUBLIC/Ghidra/Framework/Utility/lib/Utility.jar'. (ClassSearcher)  
+INFO  Class search complete (2052 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (SSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (ApplicationTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/root-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (4110 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 57 extension points (17 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-agent-dbgmodel-traceloader/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /root/SF2-ReverseEngineering/output/il2cpp-dump
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger-agent-frida/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/Python/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /tmp/ghidra_11.1.2_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessAnalyzer)  
+INFO  Creating project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /root/SF2-ReverseEngineering/output/ghidra-fast-project/SF2Fast (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///app/applet/SF2-ReverseEngineering/working/il2cpp-input/lib/arm64-v8a/libil2cpp.so (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (AutoImporter)  
+INFO  Using Language/Compiler: AARCH64:LE:64:v8A:default (AutoImporter)  
+INFO  Additional info:
+Loading file:///app/applet/SF2-ReverseEngineering/working/il2cpp-input/lib/arm64-v8a/libil2cpp.so?MD5=66499c7814e26aeca14844fb7fda06c2...
+Setting block .data.rel.ro to read-only
+Setting block .fini_array to read-only
+Setting block .init_array to read-only
+Setting block .dynamic to read-only
+Failed to markup ELF Note at 00100308: data conflict
+------------------------------------------------
+
+Linking the External Programs of 'libil2cpp.so' to imported libraries...
+  [liblog.so] -> not found in project
+  [libm.so] -> not found in project
+  [libdl.so] -> not found in project
+  [libc.so] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libil2cpp.so] - 287 unresolved symbols, no external libraries configured - skipping
+ (AutoImporter)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  SCRIPT: /root/SF2-ReverseEngineering/output/il2cpp-dump/ghidra_with_struct_headless.py (HeadlessAnalyzer)  
+Traceback (most recent call last):
+  File "/root/SF2-ReverseEngineering/output/il2cpp-dump/ghidra_with_struct_headless.py", line 91, in <module>
+    data = json.loads(open(json_path, 'rb').read().decode('utf-8'))
+IOError: [Errno 2] No such file or directory: u'/root/SF2-ReverseEngineering/output/il2cpp-dump/script.json'
+INFO  REPORT: Save succeeded for: /libil2cpp.so (SF2Fast:/libil2cpp.so) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

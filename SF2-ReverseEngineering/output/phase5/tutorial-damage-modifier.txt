@@ -1,0 +1,4096 @@
+1233-	public const AJEILKOPHHM BlockTouches = 83;
+1234-	public const AJEILKOPHHM UnblockTouches = 84;
+1235-	public const AJEILKOPHHM ClickButton = 85;
+1236-	public const AJEILKOPHHM ChangeButtonState = 86;
+1237-	public const AJEILKOPHHM ActivateControl = 87;
+1238-	public const AJEILKOPHHM DeactivateControl = 88;
+1239-	public const AJEILKOPHHM SetStoryTutorialStep = 89;
+1240-	public const AJEILKOPHHM ShowSetTutorial = 90;
+1241-	public const AJEILKOPHHM StoryTutorialMove = 91;
+1242-	public const AJEILKOPHHM StoryTutorialPunchbag = 92;
+1243-	public const AJEILKOPHHM StoryTutorialBuyItem = 93;
+1244-	public const AJEILKOPHHM StoryTutorialLearnPerk = 94;
+1245-	public const AJEILKOPHHM StoryTutorialDoubleSweep = 95;
+1246-	public const AJEILKOPHHM StoryTutorialShowBlock = 96;
+1247-	public const AJEILKOPHHM ForgeTutorialRevealPropertiesPanel = 97;
+1248-	public const AJEILKOPHHM ForgeTutorialOpenForge = 98;
+1249-	public const AJEILKOPHHM ForgeTutorialGiveRequiredMaterials = 99;
+1250-	public const AJEILKOPHHM ForgeTutorialEnchantItem = 100;
+1251-	public const AJEILKOPHHM If = 101;
+1252-	public const AJEILKOPHHM Switch = 102;
+1253-	public const AJEILKOPHHM Run = 103;
+1254-	public const AJEILKOPHHM DeleteSaveAction = 104;
+1255-	public const AJEILKOPHHM UnlockCharacter = 105;
+1256-	public const AJEILKOPHHM BlockDialogTouches = 106;
+1257-	public const AJEILKOPHHM SetPerkAspect = 107;
+1258-	public const AJEILKOPHHM ChangeDojoLocation = 108;
+1259-	public const AJEILKOPHHM FightEnd = 109;
+1260-	public const AJEILKOPHHM FightRestartRound = 110;
+1261-	public const AJEILKOPHHM ShowDebugLine = 111;
+1262-	public const AJEILKOPHHM CheckPremiumPack = 112;
+1263:	public const AJEILKOPHHM SetDamageMod = 113;
+1264-	public const AJEILKOPHHM ResetQualitySettings = 114;
+1265-	public const AJEILKOPHHM FixPaidZeroAspects = 115;
+1266-	public const AJEILKOPHHM OpenRaidZone = 116;
+1267-	public const AJEILKOPHHM ShowLottery = 117;
+1268-	public const AJEILKOPHHM DialogLottery = 118;
+1269-	public const AJEILKOPHHM BuyPack = 119;
+1270-	public const AJEILKOPHHM ShowRaidsGag = 120;
+1271-	public const AJEILKOPHHM OpenLeagueDialog = 121;
+1272-	public const AJEILKOPHHM SwitchToRaids = 122;
+1273-	public const AJEILKOPHHM SwitchToRaidsMap = 123;
+1274-	public const AJEILKOPHHM OpenChat = 124;
+1275-	public const AJEILKOPHHM ConnectToRaids = 125;
+1276-	public const AJEILKOPHHM GiveGift = 126;
+1277-	public const AJEILKOPHHM SetClanTutStepComplete = 127;
+1278-	public const AJEILKOPHHM SetRaidInfoTutorialStep = 128;
+1279-	public const AJEILKOPHHM RaidIndicateRaidBtn = 129;
+1280-	public const AJEILKOPHHM RaidShowLeaguesBtn = 130;
+1281-	public const AJEILKOPHHM RaidFightEquipCharge = 131;
+1282-	public const AJEILKOPHHM RaidFightFlashBuyBtn = 132;
+1283-	public const AJEILKOPHHM RaidFightScrollToNextCharge = 133;
+1284-	public const AJEILKOPHHM RaidFightOpenDialogGiveGems = 134;
+1285-	public const AJEILKOPHHM RaidFightShowFightBtn = 135;
+1286-	public const AJEILKOPHHM BatchLottery = 136;
+1287-	public const AJEILKOPHHM ActivateLottery = 137;
+1288-	public const AJEILKOPHHM RegenerateHashes = 138;
+1289-	public const AJEILKOPHHM TestSales = 139;
+1290-	public const AJEILKOPHHM ClickHint = 140;
+1291-	public const AJEILKOPHHM SceneMenuScroll = 141;
+1292-	public const AJEILKOPHHM SetFightWin = 142;
+1293-	public const AJEILKOPHHM CheckOffersStart = 143;
+1294-	public const AJEILKOPHHM BuyOffer = 144;
+1295-	public const AJEILKOPHHM ChangeOfferState = 145;
+1296-	public const AJEILKOPHHM CheckItemsFromPurchasedOffers = 146;
+1297-	public const AJEILKOPHHM RestoreOfferItemsPerks = 147;
+1298-	public const AJEILKOPHHM Helpshift = 148;
+1299-	public const AJEILKOPHHM RunCallback = 149;
+1300-	public const AJEILKOPHHM UpdatePacksData = 150;
+1301-	public const AJEILKOPHHM ValidatePacks = 151;
+1302-	public const AJEILKOPHHM JoinRaidBattle = 152;
+1303-	public const AJEILKOPHHM ShowBattleForPeriod = 153;
+1304-	public const AJEILKOPHHM UpdateEclipseBattles = 154;
+1305-	public const AJEILKOPHHM ShowRaidLoot = 155;
+1306-	public const AJEILKOPHHM RecheckItemsFromPurchasedOffer = 156;
+1307-}
+1308-
+1309-// Namespace: Nekki.SF2.GUI.Dialogs
+1310-public class ScrollDialogLine : ScrollDialogElement // TypeDefIndex: 27
+1311-{
+1312-	// Fields
+1313-	[SerializeField]
+1314-	private LabelAlias _text; // 0x20
+1315-
+1316-	// Methods
+1317-
+1318-	// RVA: 0x2FF60D8 Offset: 0x2FF20D8 VA: 0x2FF60D8
+1319-	public void Init(NBLEEDEAPHB NOLAOGFOPJG) { }
+1320-
+1321-	// RVA: 0x2FF6184 Offset: 0x2FF2184 VA: 0x2FF6184 Slot: 4
+1322-	public override void UpdateHeightOrLocalization() { }
+1323-
+--
+2975-}
+2976-
+2977-// Namespace: 
+2978-public class NKPJLEMPIKD.GBBCKIANDCN // TypeDefIndex: 86
+2979-{
+2980-	// Fields
+2981-	public NKPJLEMPIKD.FDGCEBFPIOP BGHFADDGPAD; // 0x10
+2982-	public object IGMDDJFPIJL; // 0x18
+2983-	public OLKKAIFGGAK LHNJNJMBLJM; // 0x20
+2984-	public OLKKAIFGGAK EMCFCMFGPME; // 0x28
+2985-	public string BFBIEPIDBON; // 0x30
+2986-
+2987-	// Methods
+2988-
+2989-	// RVA: 0x30005C8 Offset: 0x2FFC5C8 VA: 0x30005C8
+2990-	public void .ctor() { }
+2991-}
+2992-
+2993-// Namespace: 
+2994-public class NKPJLEMPIKD : HDBNGIBFEBA // TypeDefIndex: 87
+2995-{
+2996-	// Fields
+2997-	private ObscuredInt JDNKKGPNHPB; // 0x20
+2998-
+2999-	// Properties
+3000-	public NKPJLEMPIKD.FDGCEBFPIOP BGHFADDGPAD { get; set; }
+3001-
+3002-	// Methods
+3003-
+3004-	// RVA: 0x2FFF28C Offset: 0x2FFB28C VA: 0x2FFF28C
+3005:	public static List<NKPJLEMPIKD> EOHMFJFFFIN(XmlNode AHDGNOJPPIB, HEFOANCOHDC EIKFGOCCOIE) { }
+3006-
+3007-	// RVA: 0x2FFFC84 Offset: 0x2FFBC84 VA: 0x2FFFC84 Slot: 5
+3008-	public virtual void RandomizeObscuredVars() { }
+3009-
+3010-	// RVA: 0x2FFFC74 Offset: 0x2FFBC74 VA: 0x2FFFC74
+3011-	public NKPJLEMPIKD.FDGCEBFPIOP NHGGBEACKBD() { }
+3012-
+3013-	// RVA: 0x2FFFC90 Offset: 0x2FFBC90 VA: 0x2FFFC90
+3014-	public static NKPJLEMPIKD FAOBHLCDKJI(NKPJLEMPIKD IFLBGAIJODP, HEFOANCOHDC EIKFGOCCOIE) { }
+3015-
+3016-	// RVA: 0x3000054 Offset: 0x2FFC054 VA: 0x3000054 Slot: 6
+3017-	public virtual bool EPBENPDCBFE(NKPJLEMPIKD.GBBCKIANDCN PHCGJGCHKCM) { }
+3018-
+3019-	// RVA: 0x30000C4 Offset: 0x2FFC0C4 VA: 0x30000C4
+3020-	protected void GNLPNKGBAFL(NKPJLEMPIKD.FDGCEBFPIOP CJNHFNHJHPE) { }
+3021-
+3022-	// RVA: 0x30000E4 Offset: 0x2FFC0E4 VA: 0x30000E4 Slot: 4
+3023-	public override void HNIHOIAMDPC(XmlNode AHDGNOJPPIB) { }
+3024-
+3025-	// RVA: 0x3000010 Offset: 0x2FFC010 VA: 0x3000010
+3026-	public void .ctor(NKPJLEMPIKD IBKIPBJJCPG) { }
+3027-
+3028-	// RVA: 0x2FFFC6C Offset: 0x2FFBC6C VA: 0x2FFFC6C
+3029-	public void .ctor() { }
+3030-}
+3031-
+3032-// Namespace: 
+3033-public class JFAGMCHGOEH : AJNNHGGLGIF // TypeDefIndex: 88
+3034-{
+3035-	// Fields
+3036-	private string JCOIMPAOPAO; // 0x58
+3037-
+3038-	// Methods
+3039-
+3040-	// RVA: 0x3000620 Offset: 0x2FFC620 VA: 0x3000620
+3041-	public string KOJOCHFNMLM() { }
+3042-
+3043-	// RVA: 0x3000628 Offset: 0x2FFC628 VA: 0x3000628
+3044-	public void .ctor(XmlNode AHDGNOJPPIB) { }
+3045-}
+3046-
+3047-// Namespace: 
+3048-public class IJDEPDNLOGC : BOFEMGGNODC // TypeDefIndex: 89
+3049-{
+3050-	// Fields
+3051-	private string MNFIBNPEAKF; // 0x68
+3052-	private string FDEMMHLEOJK; // 0x70
+3053-
+3054-	// Methods
+3055-
+3056-	// RVA: 0x30006D8 Offset: 0x2FFC6D8 VA: 0x30006D8 Slot: 9
+3057-	public override void HNIHOIAMDPC(XmlNode NPLGCIFGFOK) { }
+3058-
+3059-	// RVA: 0x30007D8 Offset: 0x2FFC7D8 VA: 0x30007D8 Slot: 4
+3060-	public override void PKIFMKGDJJN() { }
+3061-
+3062-	// RVA: 0x30008E4 Offset: 0x2FFC8E4 VA: 0x30008E4 Slot: 5
+3063-	public override void MAHFCKJGBPP(PKHMIGFEJCL AAJBIMFNMBB) { }
+3064-
+3065-	// RVA: 0x3000B24 Offset: 0x2FFCB24 VA: 0x3000B24
+--
+10604-	internal bool EDOEJMJANMG(Product x) { }
+10605-
+10606-	// RVA: 0x32367B8 Offset: 0x32327B8 VA: 0x32367B8
+10607-	public void .ctor() { }
+10608-}
+10609-
+10610-// Namespace: 
+10611-[CompilerGenerated]
+10612-private struct PHGPILAOJBI.OPNKFPDJLEN // TypeDefIndex: 288
+10613-{
+10614-	// Fields
+10615-	public PHGPILAOJBI <>4__this; // 0x0
+10616-	public StringBuilder sb; // 0x8
+10617-}
+10618-
+10619-// Namespace: 
+10620-public class PHGPILAOJBI : FBNLMDFIPNE // TypeDefIndex: 289
+10621-{
+10622-	// Fields
+10623-	[CompilerGenerated]
+10624-	private MJPLIICMMGK <HINONJDDINO>k__BackingField; // 0x10
+10625-	private readonly EPEKNNLDOJO CPDFDIHFOJO; // 0x18
+10626-	private readonly JJJLCNBODNF EAEHGKFFGCL; // 0x20
+10627-
+10628-	// Properties
+10629-	public MJPLIICMMGK MBPMLMMBLDG { get; set; }
+10630-
+10631-	// Methods
+10632-
+10633-	// RVA: 0x3235A14 Offset: 0x3231A14 VA: 0x3235A14 Slot: 5
+10634:	public FEFHGAHGKBK EOHMFJFFFIN(DGGBFKNKEAH NFECGHMPEJG) { }
+10635-
+10636-	// RVA: 0x3236484 Offset: 0x3232484 VA: 0x3236484
+10637-	public void .ctor(EPEKNNLDOJO EMGFKJJHCLM, JJJLCNBODNF JDEMPJPKCMA) { }
+10638-
+10639-	[CompilerGenerated]
+10640-	// RVA: 0x32364C8 Offset: 0x32324C8 VA: 0x32364C8
+10641-	private FEFHGAHGKBK CKMCAMKONEK(IKDJCPOJFNM LEMCNKOMCMI, string ACLPFOHLGMN, ref PHGPILAOJBI.OPNKFPDJLEN ) { }
+10642-
+10643-	[CompilerGenerated]
+10644-	// RVA: 0x3236740 Offset: 0x3232740 VA: 0x3236740 Slot: 6
+10645-	public void ELBNEMOFKOM(MJPLIICMMGK CJNHFNHJHPE) { }
+10646-
+10647-	[CompilerGenerated]
+10648-	// RVA: 0x3236748 Offset: 0x3232748 VA: 0x3236748 Slot: 4
+10649-	public MJPLIICMMGK JONCBEPKIPJ() { }
+10650-
+10651-	[CompilerGenerated]
+10652-	// RVA: 0x3236664 Offset: 0x3232664 VA: 0x3236664
+10653-	private FEFHGAHGKBK BKDHIJHDDJC(PABDDHCGGID KGIHEANHNGD, string ACLPFOHLGMN, ref PHGPILAOJBI.OPNKFPDJLEN ) { }
+10654-
+10655-	[CompilerGenerated]
+10656-	// RVA: 0x3236154 Offset: 0x3232154 VA: 0x3236154
+10657-	private FEFHGAHGKBK DLDNALOFJCL(string ACLPFOHLGMN, ref PHGPILAOJBI.OPNKFPDJLEN ) { }
+10658-}
+10659-
+10660-// Namespace: 
+10661-public class JMIFGHKOLCL // TypeDefIndex: 290
+10662-{
+10663-	// Fields
+10664-	public ECENNHNBAME CLHGGBABJPG; // 0x10
+10665-	public OHFNEFFMKIA ELCBIMMGAFJ; // 0x18
+10666-	public BKHDDKOEEKP.BGGNJLLOHII DJCKADHHMAC; // 0x1C
+10667-	public int JOEGMBNBPMN; // 0x20
+10668-	public float IPPFDLAJFJG; // 0x24
+10669-	public float KACLKDEIAAK; // 0x28
+10670-	public bool LDNBDFNLCOK; // 0x2C
+10671-	public bool HEHDEDAAOJF; // 0x2D
+10672-	public bool DDJLAFGJJPG; // 0x2E
+10673-	public bool CMIMOABBIJC; // 0x2F
+10674-	public bool DMAAHCDPHDI; // 0x30
+10675-	public bool CKOEJKGOCHF; // 0x31
+10676-	public bool OKPIHCKHLAD; // 0x32
+10677-	public bool OOAJMHEECGF; // 0x33
+10678-
+10679-	// Methods
+10680-
+10681-	// RVA: 0x32367E0 Offset: 0x32327E0 VA: 0x32367E0
+10682-	public void .ctor() { }
+10683-
+10684-	// RVA: 0x3236814 Offset: 0x3232814 VA: 0x3236814
+10685-	public void DGLJCGNHLIG() { }
+10686-}
+10687-
+10688-// Namespace: 
+10689-public class NLGPPDPDGPH : NEFKBLNBOAB // TypeDefIndex: 291
+10690-{
+10691-	// Fields
+10692-	private string FNBDGJPPKKO; // 0x20
+10693-
+10694-	// Methods
+--
+10830-	public override void MAHFCKJGBPP(PKHMIGFEJCL MNBMHEAHIIA) { }
+10831-}
+10832-
+10833-// Namespace: 
+10834-public static class FMEJHDAMEKN // TypeDefIndex: 297
+10835-{
+10836-	// Fields
+10837-	public const string KPJCPGAPKCJ = "RaidGiantChests.effect_chest_back_light";
+10838-	public const string MIKCEMCHPJO = "Textures/Sequences/effect_chest_bronze_blicks";
+10839-	public const string NELGFBIDGBK = "Textures/Sequences/effect_chest_silver_blicks";
+10840-	public const string PKJOEPBPAPP = "Textures/Sequences/effect_chest_gold_blicks";
+10841-	public const string DLFLCEOGOAI = "Textures/Sequences/effect_chest_raid_blicks";
+10842-	public const string CBHFIEMIKPE = "Textures/Sequences/RaidEffectNewShowBottom";
+10843-	public const string APLCDNBGPLI = "Textures/Sequences/RaidEffectNewDanCycle";
+10844-	public const string BGNGKBKAHIK = "Textures/Sequences/RaidEffectNewShowTop";
+10845-	public const string IEIJMHOPBAM = "Textures/Sequences/";
+10846-	public const float OMPGAAFBEFA = 0.675;
+10847-	public const float BAMFAJCJDBG = 0.55;
+10848-	public const float PIHLNEGGHEH = 1.22;
+10849-	public const float AJOPEJJADDH = 1.35;
+10850-	public const float EICEBAPCOLB = 0.1;
+10851-	public const float HBIPGLCCHJB = 0.27;
+10852-	public const float DJCAILKPFHM = 0.06;
+10853-	public const float PEPLICEMAPM = 0.04;
+10854-}
+10855-
+10856-// Namespace: 
+10857-public static class JNFFGKAGKKO // TypeDefIndex: 298
+10858-{
+10859-	// Fields
+10860:	public const string EOHMFJFFFIN = "clan_create";
+10861-	public const string JODGPLBHHIA = "clan_destroy";
+10862-	public const string OHHLNIOOKBP = "clan_change_leader";
+10863-	public const string LDFOCKNIMFM = "clan_change_role";
+10864-	public const string LDIJBFCKEGD = "clan_free_join";
+10865-	public const string PGMGDPHDBIL = "clan_get_by_id";
+10866-	public const string NELJDINAIOB = "clan_leave";
+10867-	public const string NBINOBCNGLC = "clan_update_profile";
+10868-	public const string GFCNLNNGHMA = "clan_kick";
+10869-	public const string OKPNIHGPLDO = "clan_find";
+10870-	public const string OPFMKMKHFIA = "clan_raid_create";
+10871-	public const string CLPEGHFEBED = "clan_raid_destroy";
+10872-	public const string KMLABPOBLAP = "clan_raid_kick";
+10873-	public const string CAILLNBEMPC = "clan_raid_join";
+10874-	public const string EMEKIEBCBFL = "clan_raid_leave";
+10875-	public const string FPLJIPNNHAD = "clan_raid_start";
+10876-}
+10877-
+10878-// Namespace: 
+10879-[CompilerGenerated]
+10880-private sealed class LBMBHDPPOOH.PDGEBHKHMLI : IEnumerator<object>, IEnumerator, IDisposable // TypeDefIndex: 299
+10881-{
+10882-	// Fields
+10883-	private int <>1__state; // 0x10
+10884-	private object <>2__current; // 0x18
+10885-	public LBMBHDPPOOH <>4__this; // 0x20
+10886-
+10887-	// Properties
+10888-	private object System.Collections.Generic.IEnumerator<System.Object>.Current { get; }
+10889-	private object System.Collections.IEnumerator.Current { get; }
+10890-
+10891-	// Methods
+10892-
+10893-	[DebuggerHidden]
+10894-	// RVA: 0x32386B4 Offset: 0x32346B4 VA: 0x32386B4
+10895-	public void .ctor(int <>1__state) { }
+10896-
+10897-	[DebuggerHidden]
+10898-	// RVA: 0x32386DC Offset: 0x32346DC VA: 0x32386DC Slot: 5
+10899-	private void System.IDisposable.Dispose() { }
+10900-
+10901-	// RVA: 0x32386E0 Offset: 0x32346E0 VA: 0x32386E0 Slot: 6
+10902-	private bool MoveNext() { }
+10903-
+10904-	[DebuggerHidden]
+10905-	// RVA: 0x32387AC Offset: 0x32347AC VA: 0x32387AC Slot: 4
+10906-	private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+10907-
+10908-	[DebuggerHidden]
+10909-	// RVA: 0x32387B4 Offset: 0x32347B4 VA: 0x32387B4 Slot: 8
+10910-	private void System.Collections.IEnumerator.Reset() { }
+10911-
+10912-	[DebuggerHidden]
+10913-	// RVA: 0x32387EC Offset: 0x32347EC VA: 0x32387EC Slot: 7
+10914-	private object System.Collections.IEnumerator.get_Current() { }
+10915-}
+10916-
+10917-// Namespace: 
+10918-public class LBMBHDPPOOH : BOFEMGGNODC // TypeDefIndex: 300
+10919-{
+10920-	// Fields
+--
+14353-// Namespace: 
+14354-public class BEMDKLCAOEI : IEJKLPPLHMO // TypeDefIndex: 389
+14355-{
+14356-	// Methods
+14357-
+14358-	// RVA: 0x347F9E8 Offset: 0x347B9E8 VA: 0x347F9E8 Slot: 5
+14359-	public IEnumerable<string> DLKKPFHKIPB() { }
+14360-
+14361-	// RVA: 0x347FB58 Offset: 0x347BB58 VA: 0x347FB58 Slot: 6
+14362-	public string IGMDDJFPIJL() { }
+14363-
+14364-	// RVA: 0x347FC08 Offset: 0x347BC08 VA: 0x347FC08 Slot: 8
+14365-	public bool ECKDICODLME() { }
+14366-
+14367-	// RVA: 0x347FC10 Offset: 0x347BC10 VA: 0x347FC10 Slot: 4
+14368-	public string AJJLBBCJAAL(string[] OPAEPDIIOEB) { }
+14369-
+14370-	// RVA: 0x347FD60 Offset: 0x347BD60 VA: 0x347FD60
+14371-	public void .ctor() { }
+14372-
+14373-	// RVA: 0x347FD68 Offset: 0x347BD68 VA: 0x347FD68 Slot: 7
+14374-	public ALABLDEODLA KCBILPIAPHN() { }
+14375-}
+14376-
+14377-// Namespace: 
+14378-public interface GNBEFCGDOEI<TResult> // TypeDefIndex: 390
+14379-{
+14380-	// Methods
+14381-
+14382-	// RVA: -1 Offset: -1 Slot: 0
+14383:	public abstract TResult EOHMFJFFFIN();
+14384-	/* GenericInstMethod :
+14385-	|
+14386-	|-RVA: -1 Offset: -1
+14387:	|-GNBEFCGDOEI<__Il2CppFullySharedGenericType>.EOHMFJFFFIN
+14388-	*/
+14389-}
+14390-
+14391-// Namespace: 
+14392-public static class EEMAEBIOIKM // TypeDefIndex: 391
+14393-{
+14394-	// Fields
+14395-	private static readonly Dictionary<string, List<KeyValuePair<string, Sprite>>> JMCDIEANFCM; // 0x0
+14396-	private static readonly bool HEKGKIBPBPI; // 0x8
+14397-
+14398-	// Methods
+14399-
+14400-	// RVA: 0x347FD70 Offset: 0x347BD70 VA: 0x347FD70
+14401-	private static void .cctor() { }
+14402-
+14403-	// RVA: 0x347FE28 Offset: 0x347BE28 VA: 0x347FE28
+14404-	public static Sprite GKMHEGHFEDN(string OOKEKJMFKPE, string HCAAAAMDCNO) { }
+14405-
+14406-	// RVA: 0x347FF64 Offset: 0x347BF64 VA: 0x347FF64
+14407-	public static void NDNPGAKJLHM() { }
+14408-
+14409-	// RVA: 0x347FFDC Offset: 0x347BFDC VA: 0x347FFDC
+14410-	public static void GADEAHMJDCN(string OOKEKJMFKPE, string HCAAAAMDCNO, Sprite DMMLPNCPPHD) { }
+14411-}
+14412-
+14413-// Namespace: 
+14414-public class JBADJCFCDMD : BOFEMGGNODC // TypeDefIndex: 392
+14415-{
+14416-	// Methods
+14417-
+14418-	// RVA: 0x3480204 Offset: 0x347C204 VA: 0x3480204 Slot: 5
+14419-	public override void MAHFCKJGBPP(PKHMIGFEJCL AAJBIMFNMBB) { }
+14420-
+14421-	// RVA: 0x3480240 Offset: 0x347C240 VA: 0x3480240
+14422-	public void .ctor() { }
+14423-}
+14424-
+14425-// Namespace: 
+14426-public class CIMBHPHICBD : IEJKLPPLHMO // TypeDefIndex: 393
+14427-{
+14428-	// Methods
+14429-
+14430-	// RVA: 0x3480248 Offset: 0x347C248 VA: 0x3480248 Slot: 7
+14431-	public ALABLDEODLA KCBILPIAPHN() { }
+14432-
+14433-	// RVA: 0x3480250 Offset: 0x347C250 VA: 0x3480250 Slot: 5
+14434-	public IEnumerable<string> DLKKPFHKIPB() { }
+14435-
+14436-	// RVA: 0x34803C0 Offset: 0x347C3C0 VA: 0x34803C0
+14437-	public void .ctor() { }
+14438-
+14439-	// RVA: 0x34803C8 Offset: 0x347C3C8 VA: 0x34803C8 Slot: 6
+14440-	public string IGMDDJFPIJL() { }
+14441-
+14442-	// RVA: 0x3480478 Offset: 0x347C478 VA: 0x3480478 Slot: 8
+14443-	public bool ECKDICODLME() { }
+14444-
+14445-	// RVA: 0x3480480 Offset: 0x347C480 VA: 0x3480480 Slot: 4
+14446-	public string AJJLBBCJAAL(string[] OPAEPDIIOEB) { }
+14447-}
+--
+15414-	// RVA: 0x3487C4C Offset: 0x3483C4C VA: 0x3487C4C
+15415-	public void .ctor() { }
+15416-}
+15417-
+15418-// Namespace: 
+15419-public class EHEHBPFEIKB : PNGKLCHKPEO // TypeDefIndex: 418
+15420-{
+15421-	// Fields
+15422-	private bool NNAIOLJMNBM; // 0x68
+15423-	private bool JAAANDACPHJ; // 0x69
+15424-	private Vector3 DLEDNBFKGNJ; // 0x6C
+15425-
+15426-	// Methods
+15427-
+15428-	// RVA: 0x3487C5C Offset: 0x3483C5C VA: 0x3487C5C
+15429-	public void .ctor(XmlNode AHDGNOJPPIB) { }
+15430-
+15431-	// RVA: 0x3487C78 Offset: 0x3483C78 VA: 0x3487C78
+15432-	private void LGCEDHIEFFN(NJPBHDMCLIN AHEFOIOKDOK) { }
+15433-
+15434-	// RVA: 0x3487CB4 Offset: 0x3483CB4 VA: 0x3487CB4
+15435-	public void .ctor() { }
+15436-
+15437-	// RVA: 0x3487CD0 Offset: 0x3483CD0 VA: 0x3487CD0 Slot: 6
+15438-	public override float LHPFGLOFHBL(NJPBHDMCLIN AHEFOIOKDOK) { }
+15439-
+15440-	// RVA: 0x3487D10 Offset: 0x3483D10 VA: 0x3487D10 Slot: 8
+15441-	public override float CJHJMGGINHP(NJPBHDMCLIN AHEFOIOKDOK) { }
+15442-
+15443-	// RVA: 0x3487D4C Offset: 0x3483D4C VA: 0x3487D4C Slot: 4
+15444:	public override void EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+15445-
+15446-	// RVA: 0x3487DE0 Offset: 0x3483DE0 VA: 0x3487DE0 Slot: 7
+15447-	public override Vector3 KILOIOEILFL(NJPBHDMCLIN AHEFOIOKDOK) { }
+15448-}
+15449-
+15450-// Namespace: 
+15451-public static class ENCPFKDEPJB // TypeDefIndex: 419
+15452-{
+15453-	// Methods
+15454-
+15455-	// RVA: 0x3487DFC Offset: 0x3483DFC VA: 0x3487DFC
+15456-	private static void KNPHIKOFCEJ(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH) { }
+15457-
+15458-	// RVA: 0x3487E00 Offset: 0x3483E00 VA: 0x3487E00
+15459-	private static void JOFKGIAPJOJ(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH, float OOGPLJBADCD) { }
+15460-
+15461-	// RVA: 0x3487E04 Offset: 0x3483E04 VA: 0x3487E04
+15462-	private static void NGGNHPHHGPD(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH, float OOGPLJBADCD) { }
+15463-
+15464-	// RVA: 0x3487E08 Offset: 0x3483E08 VA: 0x3487E08
+15465-	private static void MJHOIIDBFKK(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH, float OOGPLJBADCD) { }
+15466-
+15467-	// RVA: 0x3487E0C Offset: 0x3483E0C VA: 0x3487E0C
+15468-	public static void CCOOIIPKJNI(HHNIGLIDHLK NCPANDOCILC) { }
+15469-
+15470-	// RVA: 0x34883EC Offset: 0x34843EC VA: 0x34883EC
+15471-	private static void BAFJCKMHKLL(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, FBBNEILNOKK AAJGEHHPMGH) { }
+15472-
+15473-	// RVA: 0x34883F0 Offset: 0x34843F0 VA: 0x34883F0
+15474-	private static void CMNPGNHBDGA(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH) { }
+15475-
+15476-	// RVA: 0x34883F4 Offset: 0x34843F4 VA: 0x34883F4
+15477-	public static void EAJCLBBOBDH(HHNIGLIDHLK NCPANDOCILC) { }
+15478-
+15479-	// RVA: 0x3488884 Offset: 0x3484884 VA: 0x3488884
+15480-	public static bool LEEPCOFPJIE(HHNIGLIDHLK NCPANDOCILC) { }
+15481-
+15482-	// RVA: 0x3488D44 Offset: 0x3484D44 VA: 0x3488D44
+15483-	private static void BINLPIPLKEI(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, FBBNEILNOKK AAJGEHHPMGH) { }
+15484-
+15485-	// RVA: 0x3488D48 Offset: 0x3484D48 VA: 0x3488D48
+15486-	private static void JJGJCKBDIKA(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, FBBNEILNOKK AAJGEHHPMGH) { }
+15487-
+15488-	// RVA: 0x3488D4C Offset: 0x3484D4C VA: 0x3488D4C
+15489-	private static void DKPMGLHAANN(ADINBPPGIOA NAIJBCMHBFK, int OPHMGAKOJLP, JCLBGAAFKGE AAJGEHHPMGH) { }
+15490-}
+15491-
+15492-// Namespace: 
+15493-public class OICHGEFJHDF : BOFEMGGNODC // TypeDefIndex: 420
+15494-{
+15495-	// Fields
+15496-	private LCKCDEKNLOA JLAFBNCHHFO; // 0x68
+15497-	private LCKCDEKNLOA NBOGMHIMLEC; // 0x70
+15498-	private string MOMNHMKOKAN; // 0x78
+15499-	private string HPIMKAKCJMM; // 0x80
+15500-	private CCLKPGBIBOP KJAPDIOFGHP; // 0x88
+15501-	private DownloadingScreen AMCHMHHIMPO; // 0x90
+15502-
+15503-	// Methods
+15504-
+--
+26333-	public const string NKADEJPENND = "ClanTutIntroShown";
+26334-	public const string IDJINLOBMGD = "ClanTutUnlockClanRaid";
+26335-	public const string APGLEOPCJHE = "ClanTutFirstRaidCreate";
+26336-	public const string NNFCHDNEPKJ = "ClanTutFirstRaidInvite";
+26337-
+26338-	// Methods
+26339-
+26340-	[Extension]
+26341-	// RVA: 0x302FD1C Offset: 0x302BD1C VA: 0x302FD1C
+26342-	public static IKEPNHIAEHO HDLGLCEKGAN(string CJNHFNHJHPE) { }
+26343-
+26344-	[Extension]
+26345-	// RVA: 0x302FE1C Offset: 0x302BE1C VA: 0x302FE1C
+26346-	public static IKEPNHIAEHO CCIALCAAHKG(string CJNHFNHJHPE) { }
+26347-
+26348-	[Extension]
+26349-	// RVA: 0x302FF08 Offset: 0x302BF08 VA: 0x302FF08
+26350-	public static string GKMAFGODLLG(IKEPNHIAEHO CJNHFNHJHPE) { }
+26351-}
+26352-
+26353-// Namespace: 
+26354-public class OJJLPLHNGBP.BELGMANHGIJ : PDBDELCMKJG.DGCHKODLPJG<OJJLPLHNGBP.BELGMANHGIJ> // TypeDefIndex: 681
+26355-{
+26356-	// Fields
+26357-	private Action<NIEPOJOIFNE> HHBINDOFHDF; // 0x38
+26358-	private Action<GPBHNPOEFDO> HBCDBMFDHDH; // 0x40
+26359-
+26360-	// Methods
+26361-
+26362-	// RVA: 0x3030360 Offset: 0x302C360 VA: 0x3030360
+26363:	public static OJJLPLHNGBP.BELGMANHGIJ EOHMFJFFFIN() { }
+26364-
+26365-	// RVA: 0x30303F8 Offset: 0x302C3F8 VA: 0x30303F8 Slot: 4
+26366-	protected override void ALFGGEHJPGL() { }
+26367-
+26368-	// RVA: 0x303049C Offset: 0x302C49C VA: 0x303049C
+26369-	public OJJLPLHNGBP.BELGMANHGIJ JLDAALDPGIE(Action<NIEPOJOIFNE> BLMFLPJJMPF) { }
+26370-
+26371-	// RVA: 0x30304B8 Offset: 0x302C4B8 VA: 0x30304B8
+26372-	public OJJLPLHNGBP HFMIGKLONNL() { }
+26373-
+26374-	// RVA: 0x30303B0 Offset: 0x302C3B0 VA: 0x30303B0
+26375-	public void .ctor() { }
+26376-
+26377-	// RVA: 0x3030598 Offset: 0x302C598 VA: 0x3030598
+26378-	public OJJLPLHNGBP.BELGMANHGIJ JLDAALDPGIE(Action<GPBHNPOEFDO> BLMFLPJJMPF) { }
+26379-}
+26380-
+26381-// Namespace: 
+26382-[CompilerGenerated]
+26383-[Serializable]
+26384-private sealed class OJJLPLHNGBP.<>c // TypeDefIndex: 682
+26385-{
+26386-	// Fields
+26387-	public static readonly OJJLPLHNGBP.<>c <>9; // 0x0
+26388-	[TupleElementNames(new[] { "Name", "Value" })]
+26389-	public static Func<ValueTuple<string, string>, string> <>9__3_0; // 0x8
+26390-
+26391-	// Methods
+26392-
+26393-	// RVA: 0x30305B4 Offset: 0x302C5B4 VA: 0x30305B4
+26394-	internal string JFOKOCHPHMK(ValueTuple<string, string> h) { }
+26395-
+26396-	// RVA: 0x3030610 Offset: 0x302C610 VA: 0x3030610
+26397-	private static void .cctor() { }
+26398-
+26399-	// RVA: 0x3030678 Offset: 0x302C678 VA: 0x3030678
+26400-	public void .ctor() { }
+26401-}
+26402-
+26403-// Namespace: 
+26404-public sealed class OJJLPLHNGBP : PDBDELCMKJG // TypeDefIndex: 683
+26405-{
+26406-	// Fields
+26407-	public readonly Action<NIEPOJOIFNE> JDOEIKJBBON; // 0x38
+26408-	public readonly Action<GPBHNPOEFDO> COLCEFFJGCH; // 0x40
+26409-
+26410-	// Methods
+26411-
+26412-	// RVA: 0x302FF98 Offset: 0x302BF98 VA: 0x302FF98
+26413-	private void .ctor(string CJFAPGEEPLM, TimeSpan MINHPKOPAIE, object OKECKCEAHNA, ValueTuple<string, string>[] EJAPBMFFKII, CancellationToken DEMAKGLNJNN, Action<NIEPOJOIFNE> MBCKEPCPMGJ, Action<GPBHNPOEFDO> EFGLFBIKBHB) { }
+26414-
+26415-	// RVA: 0x302FFDC Offset: 0x302BFDC VA: 0x302FFDC Slot: 3
+26416-	public override string ToString() { }
+26417-}
+26418-
+26419-// Namespace: 
+26420-public enum ParameterScrollItem.GKCLGEGMGCD // TypeDefIndex: 684
+26421-{
+26422-	// Fields
+26423-	public int value__; // 0x0
+--
+32954-	public static float AHIPAMALCCN(float JAICMIMBIOA, float GFMNKEJDJFD) { }
+32955-
+32956-	// RVA: 0x30739B4 Offset: 0x306F9B4 VA: 0x30739B4
+32957-	public void .ctor() { }
+32958-
+32959-	// RVA: 0x307C6DC Offset: 0x30786DC VA: 0x307C6DC
+32960-	public CNDPAJOLKFN PGLILPKGILI(float OOGPLJBADCD) { }
+32961-
+32962-	// RVA: 0x307C6F8 Offset: 0x30786F8 VA: 0x307C6F8
+32963-	public static bool LJOKBIDEOMJ(CNDPAJOLKFN COKCFOBBGLI, CNDPAJOLKFN JEEAGFAHKJF) { }
+32964-
+32965-	// RVA: 0x307C710 Offset: 0x3078710 VA: 0x307C710
+32966-	public static void DPLKDGIBBEL(CNDPAJOLKFN FMPJLBLNHMC, CNDPAJOLKFN IHEPHBIPLPM, float OEBANKNLEMN, CNDPAJOLKFN JGHPAFEFEFB) { }
+32967-
+32968-	// RVA: 0x307BD2C Offset: 0x3077D2C VA: 0x307BD2C
+32969-	public static CNDPAJOLKFN FDDIKIMOHIH() { }
+32970-
+32971-	// RVA: 0x307C764 Offset: 0x3078764 VA: 0x307C764
+32972-	public float FCEAFPLBNGE(CNDPAJOLKFN PHCOHKNFGLE) { }
+32973-
+32974-	// RVA: 0x307C784 Offset: 0x3078784 VA: 0x307C784
+32975-	public static float NAHOANMJIEB(CNDPAJOLKFN BJCLOGCDNEG, CNDPAJOLKFN JDFOLIMEDCJ) { }
+32976-
+32977-	// RVA: 0x307C800 Offset: 0x3078800 VA: 0x307C800
+32978-	public static CNDPAJOLKFN ALBJPLAPOBO(Vector3 PHCOHKNFGLE) { }
+32979-
+32980-	// RVA: 0x307BD94 Offset: 0x3077D94 VA: 0x307BD94
+32981-	public CNDPAJOLKFN GPDMMIIPDAB(CNDPAJOLKFN PHCOHKNFGLE) { }
+32982-
+32983-	// RVA: 0x307C880 Offset: 0x3078880 VA: 0x307C880
+32984:	public static CNDPAJOLKFN EOHMFJFFFIN(XmlNode JHMENEKPIBO) { }
+32985-
+32986-	// RVA: 0x307BCC8 Offset: 0x3077CC8 VA: 0x307BCC8
+32987-	public static float FCEAFPLBNGE(CNDPAJOLKFN BJCLOGCDNEG, CNDPAJOLKFN JDFOLIMEDCJ) { }
+32988-
+32989-	// RVA: 0x3073B68 Offset: 0x306FB68 VA: 0x3073B68
+32990-	public void CPKBJPIHPCL(CNDPAJOLKFN FMPJLBLNHMC, CNDPAJOLKFN IHEPHBIPLPM) { }
+32991-
+32992-	// RVA: 0x307CB4C Offset: 0x3078B4C VA: 0x307CB4C
+32993-	public CNDPAJOLKFN FOOHBJNHOKK(CNDPAJOLKFN PHCOHKNFGLE) { }
+32994-
+32995-	// RVA: 0x307CB70 Offset: 0x3078B70 VA: 0x307CB70
+32996-	public void GHHOKPBPCJI() { }
+32997-
+32998-	// RVA: 0x307CBBC Offset: 0x3078BBC VA: 0x307CBBC
+32999-	public CNDPAJOLKFN LFENGGKOJDO(float IKADKIPIIMD, float OKMABLDHNLJ, float PIBBGDEBBJC) { }
+33000-
+33001-	// RVA: 0x307CBDC Offset: 0x3078BDC VA: 0x307CBDC
+33002-	public CNDPAJOLKFN LOPALOLIHBH(PKHLGDMJPMF FKAIGPBIAHN) { }
+33003-
+33004-	// RVA: 0x307BA50 Offset: 0x3077A50 VA: 0x307BA50
+33005-	public static CNDPAJOLKFN MPOCFELGHDK(CNDPAJOLKFN BJCLOGCDNEG, CNDPAJOLKFN JDFOLIMEDCJ) { }
+33006-
+33007-	// RVA: 0x307BAF0 Offset: 0x3077AF0 VA: 0x307BAF0
+33008-	public static float JHADMABLOMI(CNDPAJOLKFN BJCLOGCDNEG, CNDPAJOLKFN JDFOLIMEDCJ) { }
+33009-
+33010-	// RVA: 0x307C488 Offset: 0x3078488 VA: 0x307C488
+33011-	public float MLHFIIEGCKG() { }
+33012-}
+33013-
+33014-// Namespace: Nekki.SF2.GUI.Fight
+33015-public class EndPvpFightScreen : MonoBehaviour, HAFLPBGEGCI // TypeDefIndex: 828
+33016-{
+33017-	// Fields
+33018-	[SerializeField]
+33019-	private GameObject _endFightContentPrefab; // 0x20
+33020-	[SerializeField]
+33021-	private GameObject _resistanceContentPrefab; // 0x28
+33022-	[SerializeField]
+33023-	private ResolutionImage _background; // 0x30
+33024-	[SerializeField]
+33025-	private Transform _content; // 0x38
+33026-	[SerializeField]
+33027-	private LabelAlias _playerLabel; // 0x40
+33028-	[SerializeField]
+33029-	private DisplayModel _playerAvatar; // 0x48
+33030-	[SerializeField]
+33031-	private Button _animationFinishButton; // 0x50
+33032-	[SerializeField]
+33033-	private GameObject _contentLayout; // 0x58
+33034-	private IGPDCHBJAPD CIKGADOJJMG; // 0x60
+33035-	private EndPvpFightContent DBOLEPNBFAD; // 0x68
+33036-	private ResistanceContent EHKAIEBMIFA; // 0x70
+33037-	private bool DJGIEHCDHDN; // 0x78
+33038-	private List<IGPDCHBJAPD.DHAPBDACLMI> INIAKIIBBHK; // 0x80
+33039-	private MFFKCPDBFPG OFLMHJHPFJM; // 0x88
+33040-	private GameObject KDFFLHPEGEN; // 0x90
+33041-	private bool BAPCPCEFEFM; // 0x98
+33042-	private const string FCFAIOFPLCO = "FightUI.Label_Win";
+33043-	private const string NCALBKMKDED = "FightUI.Label_Lose";
+33044-	private const string JOJONMOKJOP = "FightUI.Label_Timesup";
+--
+35040-
+35041-	// RVA: -1 Offset: -1 Slot: 0
+35042-	public abstract IObservable<Unit> IJGMKIKNLNP();
+35043-
+35044-	// RVA: -1 Offset: -1 Slot: 1
+35045-	public abstract void OMIKONPHMAP(string KJFHGIJLNPC, Action BLMFLPJJMPF);
+35046-
+35047-	// RVA: -1 Offset: -1 Slot: 2
+35048-	public abstract void OAHINKDIKOH();
+35049-}
+35050-
+35051-// Namespace: 
+35052-public class KIENAPHHHDI // TypeDefIndex: 879
+35053-{
+35054-	// Fields
+35055-	private const string JJFEPHHNHBO = "AchievementMessage";
+35056-	private readonly GameObject BFBDMHPIAPG; // 0x10
+35057-
+35058-	// Methods
+35059-
+35060-	// RVA: 0x3090960 Offset: 0x308C960 VA: 0x3090960
+35061-	public void OKGEDPADCHO(int DFIBGGDJPLM) { }
+35062-
+35063-	// RVA: 0x30909D8 Offset: 0x308C9D8 VA: 0x30909D8
+35064-	public void LEAPFADCELA(AchievementMessage KJDDGLONFHO) { }
+35065-
+35066-	// RVA: 0x3090A48 Offset: 0x308CA48 VA: 0x3090A48
+35067-	public void .ctor(GameObject MPBBJAMGECF) { }
+35068-
+35069-	// RVA: 0x3090A78 Offset: 0x308CA78 VA: 0x3090A78
+35070:	public AchievementMessage EOHMFJFFFIN() { }
+35071-}
+35072-
+35073-// Namespace: 
+35074-[CompilerGenerated]
+35075-[Serializable]
+35076-private sealed class NODLJPNGNBG.<>c // TypeDefIndex: 880
+35077-{
+35078-	// Fields
+35079-	public static readonly NODLJPNGNBG.<>c <>9; // 0x0
+35080-
+35081-	// Methods
+35082-
+35083-	// RVA: 0x3091610 Offset: 0x308D610 VA: 0x3091610
+35084-	public void .ctor() { }
+35085-
+35086-	// RVA: 0x3091618 Offset: 0x308D618 VA: 0x3091618
+35087-	private static void .cctor() { }
+35088-
+35089-	// RVA: 0x3091680 Offset: 0x308D680 VA: 0x3091680
+35090-	internal NODLJPNGNBG DMLACMHIPML() { }
+35091-}
+35092-
+35093-// Namespace: 
+35094-public sealed class NODLJPNGNBG : IMessage<NODLJPNGNBG>, IMessage, IEquatable<NODLJPNGNBG>, IDeepCloneable<NODLJPNGNBG> // TypeDefIndex: 881
+35095-{
+35096-	// Fields
+35097-	private static readonly MessageParser<NODLJPNGNBG> NNMODPGDIDE; // 0x0
+35098-	private UnknownFieldSet CKFPENBPNML; // 0x10
+35099-	public const int DAIPHMMHPLH = 1;
+35100-	private long ANAJGHJEEOC; // 0x18
+35101-	public const int IBIFENOEOCB = 2;
+35102-	private int LINGIJDCLLC; // 0x20
+35103-	public const int LAJOAFLDDAA = 3;
+35104-	private bool DMFDEJEDMPO; // 0x24
+35105-	public const int NIDIOMOKADF = 4;
+35106-	private PMCKBFPNGOD PFJPLCAIGJH; // 0x28
+35107-	public const int LPHOIDNJOCI = 5;
+35108-	private ICBMOMGINFH PMMFPJJOPKE; // 0x30
+35109-
+35110-	// Properties
+35111-	[DebuggerNonUserCode]
+35112-	public static MessageParser<NODLJPNGNBG> MCFNNNHICLG { get; }
+35113-	[DebuggerNonUserCode]
+35114-	public static MessageDescriptor PNBMMCGBALL { get; }
+35115-	[DebuggerNonUserCode]
+35116-	private MessageDescriptor PNOLCKLBOEN { get; }
+35117-	[DebuggerNonUserCode]
+35118-	public long JJNNAPJLFNK { get; set; }
+35119-	[DebuggerNonUserCode]
+35120-	public int GJBDOIEIJAG { get; set; }
+35121-	[DebuggerNonUserCode]
+35122-	public bool GFDFMLJDFKP { get; set; }
+35123-	[DebuggerNonUserCode]
+35124-	public PMCKBFPNGOD HHJIJKJCEOF { get; set; }
+35125-	[DebuggerNonUserCode]
+35126-	public ICBMOMGINFH AMAMLPJLCFG { get; set; }
+35127-
+35128-	// Methods
+35129-
+35130-	// RVA: 0x3090AE8 Offset: 0x308CAE8 VA: 0x3090AE8
+--
+40574-	public EAPFCMCJBAG IGHHKCOKNBK { get; set; }
+40575-	public bool EEGLGCICALG { get; set; }
+40576-	public bool PLOPAAPEGPJ { get; set; }
+40577-	private bool FPMMAOHJOEG { get; }
+40578-	public static MDHCGLMBHIG NIAGALCLNIK { get; }
+40579-
+40580-	// Methods
+40581-
+40582-	// RVA: 0x30C7DB4 Offset: 0x30C3DB4 VA: 0x30C7DB4
+40583-	private static string DDIBCCLLJLP() { }
+40584-
+40585-	// RVA: 0x30C7E04 Offset: 0x30C3E04 VA: 0x30C7E04
+40586-	private bool NBFDEJPFNPO() { }
+40587-
+40588-	// RVA: 0x30C7E30 Offset: 0x30C3E30 VA: 0x30C7E30 Slot: 22
+40589-	public void MELBOCOFPGN() { }
+40590-
+40591-	// RVA: 0x30C7EF0 Offset: 0x30C3EF0 VA: 0x30C7EF0 Slot: 23
+40592-	public void IMCOANKDGKK(int JJCOHJLOBAI) { }
+40593-
+40594-	// RVA: 0x30C80F0 Offset: 0x30C40F0 VA: 0x30C80F0 Slot: 21
+40595-	public void MJJCEGIHEEG(string NONPLOOOOAG, int KDNLAOJBFMH) { }
+40596-
+40597-	// RVA: 0x30C81AC Offset: 0x30C41AC VA: 0x30C81AC Slot: 13
+40598-	public void JIOKHKDAFMN(int KDNLAOJBFMH) { }
+40599-
+40600-	// RVA: 0x30C8328 Offset: 0x30C4328 VA: 0x30C8328
+40601-	private void GIMAJOGGBHM() { }
+40602-
+40603-	// RVA: 0x30C8690 Offset: 0x30C4690 VA: 0x30C8690
+40604:	public static void EOHMFJFFFIN() { }
+40605-
+40606-	// RVA: 0x30C8798 Offset: 0x30C4798 VA: 0x30C8798 Slot: 25
+40607-	public void PHHCOEIABJP() { }
+40608-
+40609-	[CompilerGenerated]
+40610-	// RVA: 0x30C87A0 Offset: 0x30C47A0 VA: 0x30C87A0
+40611-	private void GILPCGGNBKI(EAPFCMCJBAG CJNHFNHJHPE) { }
+40612-
+40613-	// RVA: 0x30C87A8 Offset: 0x30C47A8 VA: 0x30C87A8 Slot: 4
+40614-	public void Dispose() { }
+40615-
+40616-	[CompilerGenerated]
+40617-	// RVA: 0x30C8818 Offset: 0x30C4818 VA: 0x30C8818 Slot: 7
+40618-	public EAPFCMCJBAG ODAEAIGEOEB() { }
+40619-
+40620-	// RVA: 0x30C8820 Offset: 0x30C4820 VA: 0x30C8820 Slot: 24
+40621-	public void FJLPLLIFPHJ() { }
+40622-
+40623-	// RVA: 0x30C8828 Offset: 0x30C4828 VA: 0x30C8828 Slot: 27
+40624-	public void EJNEOPIGPEM(int KDNLAOJBFMH) { }
+40625-
+40626-	[CompilerGenerated]
+40627-	// RVA: 0x30C89C8 Offset: 0x30C49C8 VA: 0x30C89C8 Slot: 5
+40628-	public void NKLLGDDNKNE(bool CJNHFNHJHPE) { }
+40629-
+40630-	// RVA: 0x30C89D4 Offset: 0x30C49D4 VA: 0x30C89D4 Slot: 20
+40631-	public void ALDOBGPGOJK(string NONPLOOOOAG, int KDNLAOJBFMH) { }
+40632-
+40633-	// RVA: 0x30C8A34 Offset: 0x30C4A34 VA: 0x30C8A34
+40634-	public static MDHCGLMBHIG AIHNLLGNBLC() { }
+40635-
+40636-	[CompilerGenerated]
+40637-	// RVA: 0x30C8A80 Offset: 0x30C4A80 VA: 0x30C8A80 Slot: 8
+40638-	public bool DBAPDFIILLA() { }
+40639-
+40640-	// RVA: 0x30C8A88 Offset: 0x30C4A88 VA: 0x30C8A88 Slot: 6
+40641-	public void DCIFPFIPGFD() { }
+40642-
+40643-	// RVA: 0x30C7E38 Offset: 0x30C3E38 VA: 0x30C7E38
+40644-	private void JHDKCCOBBED(int OGPGLGPMEPD) { }
+40645-
+40646-	// RVA: 0x30C8B3C Offset: 0x30C4B3C VA: 0x30C8B3C Slot: 26
+40647-	public void PDBOOKOFGDG(int KDNLAOJBFMH) { }
+40648-
+40649-	// RVA: 0x30C8CDC Offset: 0x30C4CDC VA: 0x30C8CDC Slot: 12
+40650-	public void DMNEKAHOKLK() { }
+40651-
+40652-	// RVA: 0x30C8CE4 Offset: 0x30C4CE4 VA: 0x30C8CE4 Slot: 18
+40653-	public void BNGCPBNDGAE() { }
+40654-
+40655-	// RVA: 0x30C8CEC Offset: 0x30C4CEC VA: 0x30C8CEC Slot: 28
+40656-	public void FBJBJPFPNFE() { }
+40657-
+40658-	// RVA: 0x30C8CF4 Offset: 0x30C4CF4 VA: 0x30C8CF4
+40659-	public static void DGLJCGNHLIG() { }
+40660-
+40661-	[CompilerGenerated]
+40662-	// RVA: 0x30C8D5C Offset: 0x30C4D5C VA: 0x30C8D5C Slot: 10
+40663-	public void OAAOPHNOEJG(bool CJNHFNHJHPE) { }
+40664-
+--
+42364-
+42365-	// RVA: 0x30DC1C4 Offset: 0x30D81C4 VA: 0x30DC1C4 Slot: 5
+42366-	public override void MAHFCKJGBPP(PKHMIGFEJCL OKBIKHHKOEN) { }
+42367-
+42368-	// RVA: 0x30DC364 Offset: 0x30D8364 VA: 0x30DC364 Slot: 9
+42369-	public override void HNIHOIAMDPC(XmlNode NPLGCIFGFOK) { }
+42370-}
+42371-
+42372-// Namespace: 
+42373-public class BKMILGLGFCM.IFBNAEMJLJL : PDBDELCMKJG.DGCHKODLPJG<BKMILGLGFCM.IFBNAEMJLJL> // TypeDefIndex: 1069
+42374-{
+42375-	// Fields
+42376-	private WWWForm ICDKHOOOACE; // 0x38
+42377-	private Action<DMKKAPNMDKJ> BLNMHHKCCOD; // 0x40
+42378-
+42379-	// Methods
+42380-
+42381-	// RVA: 0x30DC884 Offset: 0x30D8884 VA: 0x30DC884 Slot: 4
+42382-	protected override void ALFGGEHJPGL() { }
+42383-
+42384-	// RVA: 0x30DC920 Offset: 0x30D8920 VA: 0x30DC920
+42385-	public void .ctor() { }
+42386-
+42387-	// RVA: 0x30DC968 Offset: 0x30D8968 VA: 0x30DC968
+42388-	public BKMILGLGFCM.IFBNAEMJLJL EMCCAHPOFDA(WWWForm OFOIILMAIPG) { }
+42389-
+42390-	// RVA: 0x30DC984 Offset: 0x30D8984 VA: 0x30DC984
+42391-	public BKMILGLGFCM HFMIGKLONNL() { }
+42392-
+42393-	// RVA: 0x30DCA64 Offset: 0x30D8A64 VA: 0x30DCA64
+42394:	public static BKMILGLGFCM.IFBNAEMJLJL EOHMFJFFFIN() { }
+42395-
+42396-	// RVA: 0x30DCAB4 Offset: 0x30D8AB4 VA: 0x30DCAB4
+42397-	public BKMILGLGFCM.IFBNAEMJLJL JLDAALDPGIE(Action<DMKKAPNMDKJ> BLMFLPJJMPF) { }
+42398-}
+42399-
+42400-// Namespace: 
+42401-[CompilerGenerated]
+42402-[Serializable]
+42403-private sealed class BKMILGLGFCM.<>c // TypeDefIndex: 1070
+42404-{
+42405-	// Fields
+42406-	public static readonly BKMILGLGFCM.<>c <>9; // 0x0
+42407-	[TupleElementNames(new[] { "Name", "Value" })]
+42408-	public static Func<ValueTuple<string, string>, string> <>9__3_0; // 0x8
+42409-
+42410-	// Methods
+42411-
+42412-	// RVA: 0x30DCAD0 Offset: 0x30D8AD0 VA: 0x30DCAD0
+42413-	internal string JFOKOCHPHMK(ValueTuple<string, string> h) { }
+42414-
+42415-	// RVA: 0x30DCB2C Offset: 0x30D8B2C VA: 0x30DCB2C
+42416-	public void .ctor() { }
+42417-
+42418-	// RVA: 0x30DCB34 Offset: 0x30D8B34 VA: 0x30DCB34
+42419-	private static void .cctor() { }
+42420-}
+42421-
+42422-// Namespace: 
+42423-public sealed class BKMILGLGFCM : PDBDELCMKJG // TypeDefIndex: 1071
+42424-{
+42425-	// Fields
+42426-	public readonly WWWForm CHMPFPNNPCC; // 0x38
+42427-	public readonly Action<DMKKAPNMDKJ> MIMKJIKCPGP; // 0x40
+42428-
+42429-	// Methods
+42430-
+42431-	// RVA: 0x30DC4BC Offset: 0x30D84BC VA: 0x30DC4BC
+42432-	private void .ctor(string CJFAPGEEPLM, TimeSpan MINHPKOPAIE, object OKECKCEAHNA, ValueTuple<string, string>[] EJAPBMFFKII, CancellationToken DEMAKGLNJNN, WWWForm OFOIILMAIPG, Action<DMKKAPNMDKJ> BLMFLPJJMPF) { }
+42433-
+42434-	// RVA: 0x30DC500 Offset: 0x30D8500 VA: 0x30DC500 Slot: 3
+42435-	public override string ToString() { }
+42436-}
+42437-
+42438-// Namespace: 
+42439-public class GFCCCDLDGEG : IEJKLPPLHMO // TypeDefIndex: 1072
+42440-{
+42441-	// Methods
+42442-
+42443-	// RVA: 0x30DCB9C Offset: 0x30D8B9C VA: 0x30DCB9C Slot: 8
+42444-	public bool ECKDICODLME() { }
+42445-
+42446-	// RVA: 0x30DCBA4 Offset: 0x30D8BA4 VA: 0x30DCBA4
+42447-	public void .ctor() { }
+42448-
+42449-	// RVA: 0x30DCBAC Offset: 0x30D8BAC VA: 0x30DCBAC Slot: 4
+42450-	public string AJJLBBCJAAL(string[] OPAEPDIIOEB) { }
+42451-
+42452-	// RVA: 0x30DD294 Offset: 0x30D9294 VA: 0x30DD294 Slot: 6
+42453-	public string IGMDDJFPIJL() { }
+42454-
+--
+46276-
+46277-	// RVA: 0x30F9BA8 Offset: 0x30F5BA8 VA: 0x30F9BA8 Slot: 8
+46278-	protected override string OFPHPMGMCAL() { }
+46279-
+46280-	// RVA: 0x30F9CE0 Offset: 0x30F5CE0 VA: 0x30F9CE0
+46281-	public void .ctor() { }
+46282-
+46283-	// RVA: 0x30F9D48 Offset: 0x30F5D48 VA: 0x30F9D48 Slot: 9
+46284-	public override void HNIHOIAMDPC(XmlNode NPLGCIFGFOK) { }
+46285-
+46286-	// RVA: 0x30F9E48 Offset: 0x30F5E48 VA: 0x30F9E48 Slot: 5
+46287-	public override void MAHFCKJGBPP(PKHMIGFEJCL AAJBIMFNMBB) { }
+46288-
+46289-	// RVA: 0x30FA440 Offset: 0x30F6440 VA: 0x30FA440
+46290-	private List<PKKLIJLIKGF> DCIBEJLDPHL(HOOAAGABMBL IKKAMAMLIKA, string LMPMHKIABOM) { }
+46291-}
+46292-
+46293-// Namespace: 
+46294-public class MLNACIEDMNN // TypeDefIndex: 1142
+46295-{
+46296-	// Fields
+46297-	private readonly string FPIFOICEKCI; // 0x10
+46298-	private int PGDIGMHNIME; // 0x18
+46299-
+46300-	// Methods
+46301-
+46302-	// RVA: 0x30FA664 Offset: 0x30F6664 VA: 0x30FA664
+46303-	private bool OMADDBJLANO(XmlNode AHDGNOJPPIB) { }
+46304-
+46305-	// RVA: 0x30FA6E0 Offset: 0x30F66E0 VA: 0x30FA6E0
+46306:	public HOOAAGABMBL EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+46307-
+46308-	// RVA: 0x30FA78C Offset: 0x30F678C VA: 0x30FA78C
+46309-	private bool JBICIAFLDGH(XmlNode AHDGNOJPPIB) { }
+46310-
+46311-	// RVA: 0x30FA8AC Offset: 0x30F68AC VA: 0x30FA8AC
+46312-	public void .ctor() { }
+46313-}
+46314-
+46315-// Namespace: 
+46316-public class MBPDLNAIMDJ : BOFEMGGNODC // TypeDefIndex: 1143
+46317-{
+46318-	// Methods
+46319-
+46320-	// RVA: 0x30FA8E0 Offset: 0x30F68E0 VA: 0x30FA8E0 Slot: 5
+46321-	public override void MAHFCKJGBPP(PKHMIGFEJCL AAJBIMFNMBB) { }
+46322-
+46323-	// RVA: 0x30FA96C Offset: 0x30F696C VA: 0x30FA96C
+46324-	public void .ctor() { }
+46325-}
+46326-
+46327-// Namespace: Nekki.SF2.GUI.Dialogs.Raids.Clans
+46328-public class ClanLogoAttributeColorCell : ClanLogoAttributeCell // TypeDefIndex: 1144
+46329-{
+46330-	// Fields
+46331-	[SerializeField]
+46332-	private ResolutionImage _squareShadow; // 0x138
+46333-	[SerializeField]
+46334-	private ResolutionImage _squareBig; // 0x140
+46335-	[SerializeField]
+46336-	private ResolutionImage _squareSmall; // 0x148
+46337-
+46338-	// Methods
+46339-
+46340-	// RVA: 0x30FA974 Offset: 0x30F6974 VA: 0x30FA974 Slot: 53
+46341-	public override void Init(IILNJJJFGLL IMMNELPBGIF, SimpleScroll MGFBPKIBNJI) { }
+46342-
+46343-	// RVA: 0x30FAB94 Offset: 0x30F6B94 VA: 0x30FAB94 Slot: 52
+46344-	public override void SetContentScale(float JKOJPEKLBCI) { }
+46345-
+46346-	// RVA: 0x30FAC04 Offset: 0x30F6C04 VA: 0x30FAC04
+46347-	public void .ctor() { }
+46348-}
+46349-
+46350-// Namespace: 
+46351-public class EBAGAPCEIOM : LDBDCAICCPP // TypeDefIndex: 1145
+46352-{
+46353-	// Fields
+46354-	protected string KLHOPMEDALP; // 0x10
+46355-	protected string DHAMIKMBDEE; // 0x18
+46356-	private const string JHFGNGJJKJK = "/unzipped/";
+46357-
+46358-	// Methods
+46359-
+46360-	// RVA: 0x30FAC0C Offset: 0x30F6C0C VA: 0x30FAC0C Slot: 5
+46361-	public override string PKFOJKHFKKL(string HEEJOJAGIKC) { }
+46362-
+46363-	// RVA: 0x30FAC98 Offset: 0x30F6C98 VA: 0x30FAC98
+46364-	public void .ctor(string AAIHDEKMIJG, string BCJOFBLBHAC) { }
+46365-
+46366-	// RVA: 0x30FAD4C Offset: 0x30F6D4C VA: 0x30FAD4C Slot: 6
+--
+54011-	private NJPBBPOABKP <MLBBLNHFENE>k__BackingField; // 0x50
+54012-	[CompilerGenerated]
+54013-	private NILLKLHKLHG <MIOHGLOGDHL>k__BackingField; // 0x58
+54014-
+54015-	// Properties
+54016-	public string JIJLBFGKNJK { get; set; }
+54017-	public string MKJNOIGPNFF { get; set; }
+54018-	public string BFBIEPIDBON { get; set; }
+54019-	public NGOAAMJBCGI BGHFADDGPAD { get; set; }
+54020-	public bool IKFEGFFFNFH { get; set; }
+54021-	public NJPBBPOABKP LBBECOIEOMK { get; set; }
+54022-	public NILLKLHKLHG EGNNBHJHNON { get; set; }
+54023-
+54024-	// Methods
+54025-
+54026-	// RVA: 0x31606E0 Offset: 0x315C6E0 VA: 0x31606E0 Slot: 5
+54027-	public virtual void GIENGNEGHPJ(EHCCNKFIPPA KOKHLOCPDIK) { }
+54028-
+54029-	[CompilerGenerated]
+54030-	// RVA: 0x31606E4 Offset: 0x315C6E4 VA: 0x31606E4
+54031-	protected void HDKIDEOOBMH(NJPBBPOABKP CJNHFNHJHPE) { }
+54032-
+54033-	// RVA: 0x31606EC Offset: 0x315C6EC VA: 0x31606EC
+54034-	public OLKKAIFGGAK PCBFLJOBLMI(OLKKAIFGGAK BCKBBGCOMJD) { }
+54035-
+54036-	[CompilerGenerated]
+54037-	// RVA: 0x3160724 Offset: 0x315C724 VA: 0x3160724
+54038-	protected void CONJDDIFMGC(string CJNHFNHJHPE) { }
+54039-
+54040-	// RVA: 0x316072C Offset: 0x315C72C VA: 0x316072C
+54041:	public static List<HJNEOLCKEMD> EOHMFJFFFIN(XmlNode AHDGNOJPPIB, HEFOANCOHDC EIKFGOCCOIE, NJPBBPOABKP AEDJMMHJIEH) { }
+54042-
+54043-	[CompilerGenerated]
+54044-	// RVA: 0x31619CC Offset: 0x315D9CC VA: 0x31619CC
+54045-	public bool JBBGLBPOKOI() { }
+54046-
+54047-	// RVA: 0x31619D4 Offset: 0x315D9D4 VA: 0x31619D4 Slot: 6
+54048-	public virtual void LLCONNGHGKD(MMDDDDFHOLG.DOCBHLNBECF CPECAEHDDDB) { }
+54049-
+54050-	[CompilerGenerated]
+54051-	// RVA: 0x31619D8 Offset: 0x315D9D8 VA: 0x31619D8
+54052-	public string LICMNBHDPEO() { }
+54053-
+54054-	[CompilerGenerated]
+54055-	// RVA: 0x31619E0 Offset: 0x315D9E0 VA: 0x31619E0
+54056-	public string NEDAGPLPFMA() { }
+54057-
+54058-	// RVA: 0x31619E8 Offset: 0x315D9E8 VA: 0x31619E8
+54059-	public static HJNEOLCKEMD FAOBHLCDKJI(HJNEOLCKEMD CPECAEHDDDB, HEFOANCOHDC EIKFGOCCOIE, NJPBBPOABKP AEDJMMHJIEH) { }
+54060-
+54061-	// RVA: 0x3162664 Offset: 0x315E664 VA: 0x3162664 Slot: 7
+54062-	public virtual void RandomizeObscuredVars() { }
+54063-
+54064-	[CompilerGenerated]
+54065-	// RVA: 0x3162670 Offset: 0x315E670 VA: 0x3162670
+54066-	public NJPBBPOABKP ABALBFADNFJ() { }
+54067-
+54068-	[CompilerGenerated]
+54069-	// RVA: 0x3162678 Offset: 0x315E678 VA: 0x3162678
+54070-	protected void HCOCAAIGNNL(string CJNHFNHJHPE) { }
+54071-
+54072-	// RVA: 0x3162680 Offset: 0x315E680 VA: 0x3162680
+54073-	protected void GNLPNKGBAFL(NGOAAMJBCGI CJNHFNHJHPE) { }
+54074-
+54075-	[CompilerGenerated]
+54076-	// RVA: 0x31626A0 Offset: 0x315E6A0 VA: 0x31626A0
+54077-	protected void GNIOHGBKPME(NILLKLHKLHG CJNHFNHJHPE) { }
+54078-
+54079-	[CompilerGenerated]
+54080-	// RVA: 0x31626A8 Offset: 0x315E6A8 VA: 0x31626A8
+54081-	protected void IGNLMOFBBKP(bool CJNHFNHJHPE) { }
+54082-
+54083-	// RVA: 0x31626B4 Offset: 0x315E6B4 VA: 0x31626B4
+54084-	public void .ctor() { }
+54085-
+54086-	[CompilerGenerated]
+54087-	// RVA: 0x31626BC Offset: 0x315E6BC VA: 0x31626BC
+54088-	public string KCHJCGEMCGE() { }
+54089-
+54090-	[CompilerGenerated]
+54091-	// RVA: 0x31626C4 Offset: 0x315E6C4 VA: 0x31626C4
+54092-	public NILLKLHKLHG CFGGKLJEMHE() { }
+54093-
+54094-	// RVA: 0x31626CC Offset: 0x315E6CC VA: 0x31626CC Slot: 4
+54095-	public override void HNIHOIAMDPC(XmlNode AHDGNOJPPIB) { }
+54096-
+54097-	// RVA: 0x3162654 Offset: 0x315E654 VA: 0x3162654
+54098-	public NGOAAMJBCGI NHGGBEACKBD() { }
+54099-
+54100-	// RVA: 0x3162938 Offset: 0x315E938 VA: 0x3162938
+54101-	public void .ctor(HJNEOLCKEMD IBKIPBJJCPG) { }
+--
+55158-	public void OGIJKENGDPM(bool CJNHFNHJHPE) { }
+55159-}
+55160-
+55161-// Namespace: 
+55162-public class JHHFDBLANPH // TypeDefIndex: 1373
+55163-{
+55164-	// Fields
+55165-	private List<JHHFDBLANPH.MNHKJDJJINH> EJNOBBDDBDO; // 0x10
+55166-	private int IOMNCJGDGNC; // 0x18
+55167-	private string MKEEEDOKPMM; // 0x20
+55168-	private static Dictionary<string, JHHFDBLANPH> EOPCNLCKANK; // 0x0
+55169-
+55170-	// Properties
+55171-	public List<JHHFDBLANPH.MNHKJDJJINH> EGNNBHJHNON { get; }
+55172-
+55173-	// Methods
+55174-
+55175-	// RVA: 0x316D284 Offset: 0x3169284 VA: 0x316D284
+55176-	private static void .cctor() { }
+55177-
+55178-	// RVA: 0x316D31C Offset: 0x316931C VA: 0x316D31C
+55179-	public void IOBDPIBFLPL() { }
+55180-
+55181-	// RVA: 0x316D5C0 Offset: 0x31695C0 VA: 0x316D5C0
+55182-	private void .ctor(XmlDocument EPHIMGPGNPK, string EIJDDKJONFO) { }
+55183-
+55184-	// RVA: 0x316E29C Offset: 0x316A29C VA: 0x316E29C
+55185-	public void GBJGBHNMPOE() { }
+55186-
+55187-	// RVA: 0x316E498 Offset: 0x316A498 VA: 0x316E498
+55188:	public static JHHFDBLANPH EOHMFJFFFIN(string EIJDDKJONFO, bool HCFJIALLIJJ = False) { }
+55189-
+55190-	// RVA: 0x316DEA0 Offset: 0x3169EA0 VA: 0x316DEA0
+55191-	private void FIJCDMCDGCF(XmlNode GNEFHGGHFBL, List<JHHFDBLANPH.MNHKJDJJINH> CLDOMICJKPE) { }
+55192-
+55193-	// RVA: 0x316E61C Offset: 0x316A61C VA: 0x316E61C
+55194-	private JHHFDBLANPH.MNHKJDJJINH LLOLAGGFMCJ(XmlNode HDIAJLKOKLI, string AFKICLAFDKC) { }
+55195-
+55196-	// RVA: 0x316F0D8 Offset: 0x316B0D8 VA: 0x316F0D8
+55197-	public static void NECODEBPGNE() { }
+55198-
+55199-	// RVA: 0x316F150 Offset: 0x316B150 VA: 0x316F150
+55200-	public List<JHHFDBLANPH.MNHKJDJJINH> CFGGKLJEMHE() { }
+55201-}
+55202-
+55203-// Namespace: InControl
+55204-public struct VersionInfo : IComparable<VersionInfo> // TypeDefIndex: 1374
+55205-{
+55206-	// Fields
+55207-	public int Major; // 0x0
+55208-	public int Minor; // 0x4
+55209-	public int Patch; // 0x8
+55210-	public int Build; // 0xC
+55211-
+55212-	// Methods
+55213-
+55214-	// RVA: 0x316F1AC Offset: 0x316B1AC VA: 0x316F1AC
+55215-	public void .ctor(int major, int minor = 0, int patch = 0, int build = 0) { }
+55216-
+55217-	// RVA: 0x316F1B8 Offset: 0x316B1B8 VA: 0x316F1B8
+55218-	public static VersionInfo InControlVersion() { }
+55219-
+55220-	// RVA: 0x316F1CC Offset: 0x316B1CC VA: 0x316F1CC
+55221-	public static VersionInfo UnityVersion() { }
+55222-
+55223-	// RVA: 0x316F358 Offset: 0x316B358 VA: 0x316F358 Slot: 4
+55224-	public int CompareTo(VersionInfo other) { }
+55225-
+55226-	// RVA: 0x316F3B4 Offset: 0x316B3B4 VA: 0x316F3B4
+55227-	public static bool op_Equality(VersionInfo a, VersionInfo b) { }
+55228-
+55229-	// RVA: 0x316F3E4 Offset: 0x316B3E4 VA: 0x316F3E4
+55230-	public static bool op_Inequality(VersionInfo a, VersionInfo b) { }
+55231-
+55232-	// RVA: 0x316F414 Offset: 0x316B414 VA: 0x316F414
+55233-	public static bool op_LessThanOrEqual(VersionInfo a, VersionInfo b) { }
+55234-
+55235-	// RVA: 0x316F444 Offset: 0x316B444 VA: 0x316F444
+55236-	public static bool op_GreaterThanOrEqual(VersionInfo a, VersionInfo b) { }
+55237-
+55238-	// RVA: 0x316F474 Offset: 0x316B474 VA: 0x316F474
+55239-	public static bool op_LessThan(VersionInfo a, VersionInfo b) { }
+55240-
+55241-	// RVA: 0x316F4A0 Offset: 0x316B4A0 VA: 0x316F4A0
+55242-	public static bool op_GreaterThan(VersionInfo a, VersionInfo b) { }
+55243-
+55244-	// RVA: 0x316F4D0 Offset: 0x316B4D0 VA: 0x316F4D0 Slot: 3
+55245-	public override string ToString() { }
+55246-
+55247-	// RVA: 0x316F72C Offset: 0x316B72C VA: 0x316F72C
+55248-	public string ToShortString() { }
+--
+55609-	private void JKENKFGECHO(EOLFEKNCPLM HEHMPFLAEGE) { }
+55610-
+55611-	// RVA: 0x3172E38 Offset: 0x316EE38 VA: 0x3172E38
+55612-	private void Update() { }
+55613-
+55614-	// RVA: 0x3172F40 Offset: 0x316EF40 VA: 0x3172F40
+55615-	public static RaidPlayerInfoRoot Current() { }
+55616-
+55617-	// RVA: 0x3172398 Offset: 0x316E398 VA: 0x3172398
+55618-	private void HOIIHIFOMGO(bool CJNHFNHJHPE) { }
+55619-}
+55620-
+55621-// Namespace: 
+55622-public abstract class OMNMIEMIMKC // TypeDefIndex: 1384
+55623-{
+55624-	// Fields
+55625-	protected IBACDOKNEIG JBNGADJBDHB; // 0x10
+55626-
+55627-	// Properties
+55628-	public IBACDOKNEIG BGHFADDGPAD { get; }
+55629-
+55630-	// Methods
+55631-
+55632-	// RVA: -1 Offset: -1 Slot: 4
+55633-	public abstract bool PPBANLLIGDK(IGFGDDANEPE NKCMBEFHFII, int DPCEFBCDHPA);
+55634-
+55635-	// RVA: 0x317308C Offset: 0x316F08C VA: 0x317308C
+55636-	protected void .ctor(IBACDOKNEIG BKFOLMBMFNP) { }
+55637-
+55638-	// RVA: 0x31730B4 Offset: 0x316F0B4 VA: 0x31730B4
+55639:	public static OMNMIEMIMKC EOHMFJFFFIN(XmlNode JHMENEKPIBO) { }
+55640-
+55641-	// RVA: 0x3173204 Offset: 0x316F204 VA: 0x3173204 Slot: 5
+55642-	public virtual void RandomizeObscuredVars() { }
+55643-
+55644-	// RVA: 0x3173208 Offset: 0x316F208 VA: 0x3173208
+55645-	public IBACDOKNEIG NHGGBEACKBD() { }
+55646-}
+55647-
+55648-// Namespace: 
+55649-public class KFHBBNGEAAN // TypeDefIndex: 1385
+55650-{
+55651-	// Fields
+55652-	private SimpleScroll PDHMLFAMNCO; // 0x10
+55653-	private RectTransform NDPOMFMHCMB; // 0x18
+55654-	private int FLDDAODOMLC; // 0x20
+55655-	private int JLDNANEPIJI; // 0x24
+55656-	private float KPGBDEPEHJD; // 0x28
+55657-	private Vector2 ABCKKKLHKFE; // 0x2C
+55658-
+55659-	// Methods
+55660-
+55661-	// RVA: 0x3173210 Offset: 0x316F210 VA: 0x3173210
+55662-	public void AOHMPMALGPL(int IPJBDMAEMBF, Vector2 EBBMEPHKODK, float GCDIOJKMKIN) { }
+55663-
+55664-	// RVA: 0x31733D8 Offset: 0x316F3D8 VA: 0x31733D8
+55665-	private void NCGAMIBJPMH() { }
+55666-
+55667-	// RVA: 0x31735A8 Offset: 0x316F5A8 VA: 0x31735A8
+55668-	public void .ctor(SimpleScroll MGFBPKIBNJI) { }
+55669-
+55670-	// RVA: 0x3173220 Offset: 0x316F220 VA: 0x3173220
+55671-	public void BJFFOMOPHEO() { }
+55672-}
+55673-
+55674-// Namespace: 
+55675-public class EDPOPBABBHB : NOCMDCMLGPN // TypeDefIndex: 1386
+55676-{
+55677-	// Properties
+55678-	public bool JHMIJJPDMDP { get; }
+55679-
+55680-	// Methods
+55681-
+55682-	// RVA: 0x3173620 Offset: 0x316F620 VA: 0x3173620 Slot: 5
+55683-	public void BLPABBKBKDK(Action BLMFLPJJMPF) { }
+55684-
+55685-	// RVA: 0x3173638 Offset: 0x316F638 VA: 0x3173638
+55686-	public void .ctor() { }
+55687-
+55688-	// RVA: 0x3173640 Offset: 0x316F640 VA: 0x3173640 Slot: 4
+55689-	public bool JIIJDOPBGAN() { }
+55690-}
+55691-
+55692-// Namespace: 
+55693-public static class IBILBKNKKDG // TypeDefIndex: 1387
+55694-{
+55695-	// Fields
+55696-	private static bool ECCPBJGMNPE; // 0x0
+55697-	private static EOJBGBDLBKJ IOPFMDCMMLD; // 0x8
+55698-	private static NHOILKKCIMI BAMNHCAKCIG; // 0x10
+55699-
+--
+61556-	public override void Init() { }
+61557-
+61558-	// RVA: 0x31A9740 Offset: 0x31A5740 VA: 0x31A9740
+61559-	public void .ctor() { }
+61560-}
+61561-
+61562-// Namespace: 
+61563-public class PHGBGGEGMLE : HPEENDCCJND // TypeDefIndex: 1547
+61564-{
+61565-	// Methods
+61566-
+61567-	// RVA: 0x31A9748 Offset: 0x31A5748 VA: 0x31A9748
+61568-	public void .ctor() { }
+61569-
+61570-	// RVA: 0x31A9750 Offset: 0x31A5750 VA: 0x31A9750 Slot: 5
+61571-	protected override object CJOHHBMFAAG() { }
+61572-
+61573-	// RVA: 0x31A9888 Offset: 0x31A5888 VA: 0x31A9888 Slot: 6
+61574-	protected override string AKPPNIPNKDH() { }
+61575-
+61576-	// RVA: 0x31A98C8 Offset: 0x31A58C8 VA: 0x31A98C8 Slot: 7
+61577-	protected override void ODGFCLOEKJD() { }
+61578-}
+61579-
+61580-// Namespace: 
+61581-public interface PCKHOACODGE<TArg1, TArg2, TArg3, TResult> // TypeDefIndex: 1548
+61582-{
+61583-	// Methods
+61584-
+61585-	// RVA: -1 Offset: -1 Slot: 0
+61586:	public abstract TResult EOHMFJFFFIN(TArg1 BDDKFJJKABP, TArg2 LPFLHIHMNMA, TArg3 INDGIALFJKC);
+61587-	/* GenericInstMethod :
+61588-	|
+61589-	|-RVA: -1 Offset: -1
+61590:	|-PCKHOACODGE<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.EOHMFJFFFIN
+61591-	*/
+61592-}
+61593-
+61594-// Namespace: 
+61595-public static class OOBBAGLCFPF // TypeDefIndex: 1549
+61596-{
+61597-	// Fields
+61598-	private const int HNMLNAEJEOG = -10000;
+61599-
+61600-	// Methods
+61601-
+61602-	// RVA: 0x31A9950 Offset: 0x31A5950 VA: 0x31A9950
+61603-	public static bool IGOCIGBDBEI(AADKBCFCLKK IHODMKCBNKJ) { }
+61604-
+61605-	// RVA: 0x31A9A78 Offset: 0x31A5A78 VA: 0x31A9A78
+61606-	public static long KLIMJDLDMCI(AADKBCFCLKK IHODMKCBNKJ) { }
+61607-
+61608-	// RVA: 0x31A9AA0 Offset: 0x31A5AA0 VA: 0x31A9AA0
+61609-	public static bool IFFNMNFGOII(AADKBCFCLKK IIPPMAOIKHB) { }
+61610-
+61611-	// RVA: 0x31A9B24 Offset: 0x31A5B24 VA: 0x31A9B24
+61612-	public static bool LJEHOIFPLJK(AADKBCFCLKK IHODMKCBNKJ) { }
+61613-
+61614-	// RVA: 0x31A9B74 Offset: 0x31A5B74 VA: 0x31A9B74
+61615-	public static void KDJGNPFFBDL(AADKBCFCLKK DBBIOFNFOCI) { }
+61616-
+61617-	// RVA: 0x31A9F00 Offset: 0x31A5F00 VA: 0x31A9F00
+61618-	public static bool EJBFAOJGGNB(AADKBCFCLKK IHODMKCBNKJ) { }
+61619-
+61620-	// RVA: 0x31A9FE4 Offset: 0x31A5FE4 VA: 0x31A9FE4
+61621-	public static long ACNOPBOADGE(AADKBCFCLKK IHODMKCBNKJ) { }
+61622-
+61623-	// RVA: 0x31A9984 Offset: 0x31A5984 VA: 0x31A9984
+61624-	public static int FKFDENOLEKK(AADKBCFCLKK IHODMKCBNKJ) { }
+61625-
+61626-	// RVA: 0x31A99AC Offset: 0x31A59AC VA: 0x31A99AC
+61627-	public static float OECPILPMHCA(AADKBCFCLKK IHODMKCBNKJ) { }
+61628-
+61629-	// RVA: 0x31AA0A0 Offset: 0x31A60A0 VA: 0x31AA0A0
+61630-	public static bool FLMDOPMDKID(AADKBCFCLKK IHODMKCBNKJ) { }
+61631-
+61632-	// RVA: 0x31A9F60 Offset: 0x31A5F60 VA: 0x31A9F60
+61633-	public static long ECMGIIFNEDE(AADKBCFCLKK IHODMKCBNKJ) { }
+61634-
+61635-	// RVA: 0x31AA068 Offset: 0x31A6068 VA: 0x31AA068
+61636-	public static long EMCFJLGHAOE(AADKBCFCLKK IHODMKCBNKJ) { }
+61637-
+61638-	// RVA: 0x31A9AFC Offset: 0x31A5AFC VA: 0x31A9AFC
+61639-	public static bool ECCKBGBDALK(AADKBCFCLKK IIPPMAOIKHB) { }
+61640-
+61641-	// RVA: 0x31AA198 Offset: 0x31A6198 VA: 0x31AA198
+61642-	public static int CGAMEAEGLCA(AADKBCFCLKK IHODMKCBNKJ) { }
+61643-}
+61644-
+61645-// Namespace: 
+61646-public enum FNGHHNDKDJB.JPKOOJFFHEG // TypeDefIndex: 1550
+61647-{
+61648-	// Fields
+61649-	public int value__; // 0x0
+61650-	public const FNGHHNDKDJB.JPKOOJFFHEG TopOnly = 0;
+--
+63169-
+63170-	// RVA: 0x31B4540 Offset: 0x31B0540 VA: 0x31B4540
+63171-	private void CFPJAFNAAME() { }
+63172-
+63173-	// RVA: 0x31B4628 Offset: 0x31B0628 VA: 0x31B4628
+63174-	private void HCOPLDHOCBA() { }
+63175-
+63176-	// RVA: 0x31B4730 Offset: 0x31B0730 VA: 0x31B4730
+63177-	private void PGPALEGOKKA() { }
+63178-
+63179-	// RVA: 0x31B4738 Offset: 0x31B0738 VA: 0x31B4738
+63180-	public void .ctor() { }
+63181-}
+63182-
+63183-// Namespace: 
+63184-public enum EOLINGHAHFL // TypeDefIndex: 1593
+63185-{
+63186-	// Fields
+63187-	public int value__; // 0x0
+63188-	public const EOLINGHAHFL COMBO_START = 0;
+63189-	public const EOLINGHAHFL COMBO_INCREASE = 1;
+63190-	public const EOLINGHAHFL COMBO_STOP = 2;
+63191-}
+63192-
+63193-// Namespace: 
+63194-public interface FHODCFDMHKC<TArg1, TArg2, TResult> // TypeDefIndex: 1594
+63195-{
+63196-	// Methods
+63197-
+63198-	// RVA: -1 Offset: -1 Slot: 0
+63199:	public abstract TResult EOHMFJFFFIN(TArg1 BDDKFJJKABP, TArg2 LPFLHIHMNMA);
+63200-	/* GenericInstMethod :
+63201-	|
+63202-	|-RVA: -1 Offset: -1
+63203:	|-FHODCFDMHKC<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.EOHMFJFFFIN
+63204-	*/
+63205-}
+63206-
+63207-// Namespace: 
+63208-public static class AJAMDCEKAFE // TypeDefIndex: 1595
+63209-{
+63210-	// Fields
+63211-	private static long CEONKIEGMEB; // 0x0
+63212-
+63213-	// Methods
+63214-
+63215-	// RVA: 0x31B4740 Offset: 0x31B0740 VA: 0x31B4740
+63216-	public static void BJMKPONFOPK() { }
+63217-
+63218-	// RVA: 0x31AE070 Offset: 0x31AA070 VA: 0x31AE070
+63219-	public static Nullable<bool> FAEBPLENEGK(int DPJIDNBJIBG, string[] OPAEPDIIOEB) { }
+63220-
+63221-	// RVA: 0x31B47BC Offset: 0x31B07BC VA: 0x31B47BC
+63222-	public static Nullable<float> FOKFAIPDIMB(int DPJIDNBJIBG, string[] OPAEPDIIOEB) { }
+63223-
+63224-	// RVA: 0x31B488C Offset: 0x31B088C VA: 0x31B488C
+63225-	public static Nullable<long> KCCCDOBCCNN(int DPJIDNBJIBG, string[] OPAEPDIIOEB) { }
+63226-
+63227-	// RVA: -1 Offset: -1
+63228-	public static T OFNFLPIIAAD<T>(int DPJIDNBJIBG, string[] OPAEPDIIOEB, T GGGCLHJFMBC) { }
+63229-	/* GenericInstMethod :
+63230-	|
+63231-	|-RVA: 0x1D8D590 Offset: 0x1D89590 VA: 0x1D8D590
+63232-	|-AJAMDCEKAFE.OFNFLPIIAAD<Int32Enum>
+63233-	|
+63234-	|-RVA: 0x1D8D770 Offset: 0x1D89770 VA: 0x1D8D770
+63235-	|-AJAMDCEKAFE.OFNFLPIIAAD<__Il2CppFullySharedGenericStructType>
+63236-	*/
+63237-
+63238-	// RVA: -1 Offset: -1
+63239-	public static T OFNFLPIIAAD<T>(int DPJIDNBJIBG, string[] OPAEPDIIOEB) { }
+63240-	/* GenericInstMethod :
+63241-	|
+63242-	|-RVA: 0x1D8D3E8 Offset: 0x1D893E8 VA: 0x1D8D3E8
+63243-	|-AJAMDCEKAFE.OFNFLPIIAAD<__Il2CppFullySharedGenericStructType>
+63244-	*/
+63245-
+63246-	// RVA: 0x31B4930 Offset: 0x31B0930 VA: 0x31B4930
+63247-	public static Nullable<int> NANCFCIGNEE(int DPJIDNBJIBG, string[] OPAEPDIIOEB) { }
+63248-
+63249-	// RVA: 0x31B49D8 Offset: 0x31B09D8 VA: 0x31B49D8
+63250-	public static List<string> IMDBPBLPCCO(int KBAJGAHMEAF, string[] OPAEPDIIOEB, int HLOBIOJPEKN = 1000, Func<string, string> GFAGKLLGEII) { }
+63251-
+63252-	// RVA: -1 Offset: -1
+63253-	public static T DEHMMGKGLCK<T>(int JJMCKHDALCF, T NGFCPILIEFN) { }
+63254-	/* GenericInstMethod :
+63255-	|
+63256-	|-RVA: 0x1D8C83C Offset: 0x1D8883C VA: 0x1D8C83C
+63257-	|-AJAMDCEKAFE.DEHMMGKGLCK<Int32Enum>
+63258-	|
+63259-	|-RVA: 0x1D8C9EC Offset: 0x1D889EC VA: 0x1D8C9EC
+63260-	|-AJAMDCEKAFE.DEHMMGKGLCK<__Il2CppFullySharedGenericType>
+63261-	*/
+63262-
+63263-	// RVA: 0x31B4B50 Offset: 0x31B0B50 VA: 0x31B4B50
+--
+68497-	public string HLMDCHDDELG; // 0x28
+68498-	public bool GCOJOACAHJA; // 0x30
+68499-	private FKGKLILLOBG PHBEOHIEDOP; // 0x38
+68500-	private FKGKLILLOBG KIFDEDHNJCA; // 0x40
+68501-	private List<PNGKLCHKPEO.PLCIDMPOECL> EFNHMHALHPE; // 0x48
+68502-	private List<PNGKLCHKPEO.PLCIDMPOECL> PCHEGEBOKAF; // 0x50
+68503-	private PNGKLCHKPEO.LGAFLKDKBPL JPJMGEPBOOP; // 0x58
+68504-	private PNGKLCHKPEO.LGAFLKDKBPL BEMCNJHEADJ; // 0x60
+68505-
+68506-	// Methods
+68507-
+68508-	// RVA: 0x31E5068 Offset: 0x31E1068 VA: 0x31E5068
+68509-	private PNGKLCHKPEO.LGAFLKDKBPL GHNDNCOCIPC(NJPBHDMCLIN AHEFOIOKDOK) { }
+68510-
+68511-	// RVA: 0x31E5598 Offset: 0x31E1598 VA: 0x31E5598
+68512-	private IEFEBEDLHNN IFFHCBKGMKC(NJPBHDMCLIN AHEFOIOKDOK) { }
+68513-
+68514-	// RVA: 0x31E55B0 Offset: 0x31E15B0 VA: 0x31E55B0
+68515-	protected PNGKLCHKPEO.LGAFLKDKBPL NHADNNDDNGI(NJPBHDMCLIN AHEFOIOKDOK) { }
+68516-
+68517-	// RVA: 0x31E57A8 Offset: 0x31E17A8 VA: 0x31E57A8
+68518-	public void .ctor() { }
+68519-
+68520-	// RVA: 0x31E5928 Offset: 0x31E1928 VA: 0x31E5928
+68521-	protected NJPBHDMCLIN.KLLGIFHMMIP JHBMNNPHEPD(NJPBHDMCLIN AHEFOIOKDOK) { }
+68522-
+68523-	// RVA: 0x31E5A98 Offset: 0x31E1A98 VA: 0x31E5A98
+68524-	protected Vector2 AGNJJGHIJJE(NJPBHDMCLIN AHEFOIOKDOK, NJPBHDMCLIN.KLLGIFHMMIP GKCJAGLEGPC) { }
+68525-
+68526-	// RVA: 0x31E5C28 Offset: 0x31E1C28 VA: 0x31E5C28 Slot: 4
+68527:	public virtual void EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+68528-
+68529-	// RVA: 0x31E600C Offset: 0x31E200C VA: 0x31E600C
+68530-	protected CNDPAJOLKFN AKHHLNDNHGF(IEFEBEDLHNN AHDGNOJPPIB) { }
+68531-
+68532-	// RVA: 0x31E6154 Offset: 0x31E2154 VA: 0x31E6154 Slot: 5
+68533-	public virtual float HKDKDDHELEB(NJPBHDMCLIN AHEFOIOKDOK) { }
+68534-
+68535-	// RVA: 0x31E6170 Offset: 0x31E2170 VA: 0x31E6170
+68536:	public void EOHMFJFFFIN(string ODEBMINEHOC, string FOBBLEELKOM, string JNBKCMLPDAE) { }
+68537-
+68538-	// RVA: 0x31E62BC Offset: 0x31E22BC VA: 0x31E62BC Slot: 6
+68539-	public virtual float LHPFGLOFHBL(NJPBHDMCLIN AHEFOIOKDOK) { }
+68540-
+68541-	// RVA: 0x31E62D8 Offset: 0x31E22D8 VA: 0x31E62D8 Slot: 7
+68542-	public virtual Vector3 KILOIOEILFL(NJPBHDMCLIN AHEFOIOKDOK) { }
+68543-
+68544-	// RVA: 0x31E67C8 Offset: 0x31E27C8 VA: 0x31E67C8
+68545-	protected IEFEBEDLHNN FNBPOBHFGHG(NJPBHDMCLIN AHEFOIOKDOK) { }
+68546-
+68547-	// RVA: 0x31E69A0 Offset: 0x31E29A0 VA: 0x31E69A0
+68548-	public void NODBBDLAIHD() { }
+68549-
+68550-	// RVA: 0x31E6A70 Offset: 0x31E2A70 VA: 0x31E6A70
+68551-	public void RandomizeObscuredVars() { }
+68552-
+68553-	// RVA: 0x31E6C30 Offset: 0x31E2C30 VA: 0x31E6C30
+68554-	public void .ctor(XmlNode AHDGNOJPPIB) { }
+68555-
+68556-	// RVA: 0x31E52DC Offset: 0x31E12DC VA: 0x31E52DC
+68557-	private PNGKLCHKPEO.LGAFLKDKBPL OKODHBNONJA(NJPBHDMCLIN AHEFOIOKDOK, List<PNGKLCHKPEO.PLCIDMPOECL> BHFLMNBKDAA) { }
+68558-
+68559-	// RVA: 0x31E6D64 Offset: 0x31E2D64 VA: 0x31E6D64
+68560-	public void KEAKEIPABPP(GBJGJEGPHKD NCNGALIAHJL, bool FOFCAILEKJD, IEFEBEDLHNN IIBPJLKGEBP, bool BHKCLMLKLNB, GBJGJEGPHKD CHBJNMMEAPG) { }
+68561-
+68562-	// RVA: 0x31E6F54 Offset: 0x31E2F54 VA: 0x31E6F54 Slot: 8
+68563-	public virtual float CJHJMGGINHP(NJPBHDMCLIN AHEFOIOKDOK) { }
+68564-}
+68565-
+68566-// Namespace: Nekki.SF2.GUI.Pvp
+68567-[Serializable]
+68568-public class RandomItem // TypeDefIndex: 1764
+68569-{
+68570-	// Fields
+68571-	public ResolutionImage _GrayBox; // 0x10
+68572-	public ResolutionImage _Preview; // 0x18
+68573-
+68574-	// Methods
+68575-
+68576-	// RVA: 0x31E70DC Offset: 0x31E30DC VA: 0x31E70DC
+68577-	public void .ctor() { }
+68578-}
+68579-
+68580-// Namespace: 
+68581-public class MNLIBPAOCLG // TypeDefIndex: 1765
+68582-{
+68583-	// Fields
+68584-	private const float MBFFDBDNDPO = 300;
+68585-	private const string NOAGNHCJJAG = "Textures/fight/pointers/arrow";
+68586-	private const string JJKKNMCMPAI = "Textures/fight/pointers/arrowSecondPlayer";
+68587-	private const float KNIFGCNDFFK = 10;
+68588-	private const float ALLEOHHLDCD = 45;
+68589-	private static Texture2D OEPIDHMGLGA; // 0x0
+68590-	private SpriteRenderer NGMNLILMJAP; // 0x10
+68591-	private SpriteRenderer JFILNBPGNKO; // 0x18
+68592-	private SpriteRenderer JNBHKOBOIMD; // 0x20
+68593-	private int DOGMHNFPALG; // 0x28
+68594-	private GameObject EHBIBHGMKGD; // 0x30
+68595-	private MEHKKHFBNLM DDDKDGIEBFP; // 0x38
+68596-	private GameObject BAKAPMIJMEN; // 0x40
+--
+70049-
+70050-	// RVA: 0x3208504 Offset: 0x3204504 VA: 0x3208504
+70051-	public void NKFHOECJPFO() { }
+70052-
+70053-	// RVA: 0x3201D58 Offset: 0x31FDD58 VA: 0x3201D58
+70054-	private static bool HNGHAMGFMCI(HOOAAGABMBL IKKAMAMLIKA) { }
+70055-
+70056-	[CompilerGenerated]
+70057-	// RVA: 0x3208614 Offset: 0x3204614 VA: 0x3208614
+70058-	public int NOOBJABOFAK() { }
+70059-
+70060-	// RVA: 0x3203850 Offset: 0x31FF850 VA: 0x3203850
+70061-	public static MEJIKMPNBNL KHHBHBLIANB(string KGLJICLJHEL) { }
+70062-
+70063-	// RVA: 0x320861C Offset: 0x320461C VA: 0x320861C
+70064-	public void DGHLELADKNM(int HCILIHJHEOM) { }
+70065-
+70066-	// RVA: 0x3208770 Offset: 0x3204770 VA: 0x3208770
+70067-	public void GELKKNCJPBC(string ALHDMEKMLPH) { }
+70068-
+70069-	// RVA: 0x32076B4 Offset: 0x32036B4 VA: 0x32076B4
+70070-	public bool DGKCKLENNLI(List<int> FGPFLEGPNNE) { }
+70071-}
+70072-
+70073-// Namespace: 
+70074-public class NEKMLJBFJFG // TypeDefIndex: 1787
+70075-{
+70076-	// Methods
+70077-
+70078-	// RVA: 0x32090C0 Offset: 0x32050C0 VA: 0x32090C0
+70079:	public static KJFPGDFNFCL EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+70080-
+70081-	// RVA: 0x3209724 Offset: 0x3205724 VA: 0x3209724
+70082-	public void .ctor() { }
+70083-}
+70084-
+70085-// Namespace: 
+70086-public class IOHDCPBJGFF : ODKDFMHHLIP // TypeDefIndex: 1788
+70087-{
+70088-	// Fields
+70089-	public string DONLEDMPGCF; // 0x38
+70090-
+70091-	// Methods
+70092-
+70093-	// RVA: 0x320972C Offset: 0x320572C VA: 0x320972C
+70094-	public void .ctor() { }
+70095-
+70096-	// RVA: 0x320978C Offset: 0x320578C VA: 0x320978C
+70097-	public void .ctor(OLCBPIHLPEC OMPNCGNDGMI) { }
+70098-}
+70099-
+70100-// Namespace: 
+70101-[CompilerGenerated]
+70102-[Serializable]
+70103-private sealed class Util.<>c // TypeDefIndex: 1789
+70104-{
+70105-	// Fields
+70106-	public static readonly Util.<>c <>9; // 0x0
+70107-	public static Action <>9__2_0; // 0x8
+70108-
+70109-	// Methods
+70110-
+70111-	// RVA: 0x320A0E8 Offset: 0x32060E8 VA: 0x320A0E8
+70112-	private static void .cctor() { }
+70113-
+70114-	// RVA: 0x320A158 Offset: 0x3206158 VA: 0x320A158
+70115-	internal void AKPCDCNNOHH() { }
+70116-
+70117-	// RVA: 0x320A150 Offset: 0x3206150 VA: 0x320A150
+70118-	public void .ctor() { }
+70119-}
+70120-
+70121-// Namespace: 
+70122-[Extension]
+70123-public static class Util // TypeDefIndex: 1790
+70124-{
+70125-	// Fields
+70126-	public const float FBCDLIEHMKI = 1E-10;
+70127-	public static bool IEGHLFIBMBL; // 0x0
+70128-
+70129-	// Methods
+70130-
+70131-	[Extension]
+70132-	// RVA: 0x32097DC Offset: 0x32057DC VA: 0x32097DC
+70133-	public static string BNIOOKFFIGC(GameObject LAIGNDBNBJG) { }
+70134-
+70135-	// RVA: 0x32098FC Offset: 0x32058FC VA: 0x32098FC
+70136-	public static float EGNDHMHOPCG(float MFENNGDJCMF, float CHOCOAGNFDD, float CIGIGIJOFMK, float BLFMJKGBOMI, float KEFILECBPMF) { }
+70137-
+70138-	// RVA: 0x32099F8 Offset: 0x32059F8 VA: 0x32099F8
+70139-	public static int JPFMDIGLLHB(long ELACKBJPMNB) { }
+--
+78962-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_ROUND = 9;
+78963-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_BULLETS = 10;
+78964-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_MAGIC_CHARGE = 11;
+78965-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_MOD_EXISTS = 12;
+78966-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_PAIN = 13;
+78967-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_OPERATOR = 14;
+78968-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_IN_THE_AREA = 15;
+78969-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_PERK_START = 16;
+78970-	public const ILGLOCBJFEG.PFGDFECKALC CONDITION_PERK_COMPARISON = 17;
+78971-}
+78972-
+78973-// Namespace: 
+78974-public abstract class ILGLOCBJFEG : HDBNGIBFEBA // TypeDefIndex: 2011
+78975-{
+78976-	// Fields
+78977-	protected object IGMDDJFPIJL; // 0x20
+78978-	private ObscuredInt JDNKKGPNHPB; // 0x28
+78979-
+78980-	// Properties
+78981-	public ILGLOCBJFEG.PFGDFECKALC BGHFADDGPAD { get; set; }
+78982-
+78983-	// Methods
+78984-
+78985-	// RVA: 0x32963F0 Offset: 0x32923F0 VA: 0x32963F0
+78986-	public void .ctor() { }
+78987-
+78988-	// RVA: 0x3296438 Offset: 0x3292438 VA: 0x3296438
+78989-	public ILGLOCBJFEG.PFGDFECKALC NHGGBEACKBD() { }
+78990-
+78991-	// RVA: 0x3296448 Offset: 0x3292448 VA: 0x3296448
+78992:	public static List<ILGLOCBJFEG> EOHMFJFFFIN(XmlNode AHDGNOJPPIB, HEFOANCOHDC EIKFGOCCOIE) { }
+78993-
+78994-	// RVA: 0x3296FF8 Offset: 0x3292FF8 VA: 0x3296FF8
+78995-	protected OLKKAIFGGAK EMHAFDFJFIA(OLKKAIFGGAK BCKBBGCOMJD) { }
+78996-
+78997-	// RVA: 0x3297030 Offset: 0x3293030 VA: 0x3297030 Slot: 5
+78998-	public virtual void RandomizeObscuredVars() { }
+78999-
+79000-	// RVA: 0x3296418 Offset: 0x3292418 VA: 0x3296418
+79001-	protected void GNLPNKGBAFL(ILGLOCBJFEG.PFGDFECKALC CJNHFNHJHPE) { }
+79002-
+79003-	// RVA: -1 Offset: -1 Slot: 6
+79004-	public abstract bool EPBENPDCBFE(OLKKAIFGGAK BCKBBGCOMJD, List<string> FPEHEJBLCAO);
+79005-}
+79006-
+79007-// Namespace: Nekki.SF2.GUI.Profile
+79008-public class PerkContent : MonoBehaviour // TypeDefIndex: 2012
+79009-{
+79010-	// Fields
+79011-	[SerializeField]
+79012-	private GameObject _Keys; // 0x20
+79013-	[SerializeField]
+79014-	private LabelAlias _DescriptionLabel; // 0x28
+79015-	[SerializeField]
+79016-	private LabelAlias _ImprovedLabel; // 0x30
+79017-	[SerializeField]
+79018-	private LabelButton _ImproveButton; // 0x38
+79019-	[SerializeField]
+79020-	private GameObject _KeyIconPrefab; // 0x40
+79021-	private List<KeyIcon> CHKIKLICNBL; // 0x48
+79022-	private JLGNBOILFLN OFLJEENFLDG; // 0x50
+79023-	private bool PABIMIFJJKF; // 0x58
+79024-	private ECENNHNBAME GGGJLIBFAOI; // 0x60
+79025-
+79026-	// Properties
+79027-	public LabelButton CDHMJBAHMLD { get; }
+79028-
+79029-	// Methods
+79030-
+79031-	// RVA: 0x329703C Offset: 0x329303C VA: 0x329703C
+79032-	private void IEFEHKIGBFG() { }
+79033-
+79034-	// RVA: 0x32971CC Offset: 0x32931CC VA: 0x32971CC
+79035-	public LabelButton get_ImproveButton() { }
+79036-
+79037-	// RVA: 0x32971D4 Offset: 0x32931D4 VA: 0x32971D4
+79038-	private void Update() { }
+79039-
+79040-	// RVA: 0x32972B4 Offset: 0x32932B4 VA: 0x32972B4
+79041-	public void Refresh(JLGNBOILFLN CDEABOAKDEJ, bool LOBGCBPLKFJ) { }
+79042-
+79043-	// RVA: 0x329744C Offset: 0x329344C VA: 0x329744C
+79044-	public void .ctor() { }
+79045-
+79046-	// RVA: 0x32971D8 Offset: 0x32931D8 VA: 0x32971D8
+79047-	private void KBMNKDPMMPE() { }
+79048-
+79049-	// RVA: 0x32974D4 Offset: 0x32934D4 VA: 0x32974D4
+79050-	public void OnImproveButtonClick() { }
+79051-
+79052-	// RVA: 0x32975A4 Offset: 0x32935A4 VA: 0x32975A4
+--
+84900-	// RVA: 0x32DDA7C Offset: 0x32D9A7C VA: 0x32DDA7C
+84901-	public void .ctor(DMMJFKCBHEK OOJKNECICBP, int JJMCKHDALCF) { }
+84902-}
+84903-
+84904-// Namespace: 
+84905-public abstract class BMNKDDCJACM // TypeDefIndex: 2177
+84906-{
+84907-	// Properties
+84908-	public abstract Sprite DMMLPNCPPHD { get; set; }
+84909-	public abstract SpriteDrawMode COMPCBNGHIL { get; set; }
+84910-	public abstract Vector2 PGFAIJMMOHJ { get; set; }
+84911-	public abstract Color EFJKPCADGJH { get; set; }
+84912-	public abstract float EDJCPPPOKFK { get; set; }
+84913-	public abstract Vector2 MMJMCPMBJMP { get; set; }
+84914-
+84915-	// Methods
+84916-
+84917-	// RVA: -1 Offset: -1 Slot: 4
+84918-	public abstract void IIMBMIOOJGB(SpriteDrawMode CJNHFNHJHPE);
+84919-
+84920-	// RVA: -1 Offset: -1 Slot: 5
+84921-	public abstract void IFMPFHKICDM(Sprite CJNHFNHJHPE);
+84922-
+84923-	// RVA: -1 Offset: -1 Slot: 6
+84924-	public abstract void KDMBCCPCLAJ(float CJNHFNHJHPE);
+84925-
+84926-	// RVA: -1 Offset: -1 Slot: 7
+84927-	public abstract void AHEDIEFFBMC(Vector2 CJNHFNHJHPE);
+84928-
+84929-	// RVA: 0x32DDAB0 Offset: 0x32D9AB0 VA: 0x32DDAB0
+84930:	public static BMNKDDCJACM EOHMFJFFFIN(GameObject CMMIJCJOBBF, bool NFHILKEHKML) { }
+84931-
+84932-	// RVA: -1 Offset: -1 Slot: 8
+84933-	public abstract void IDBKLACIJIK(Color CJNHFNHJHPE);
+84934-
+84935-	// RVA: -1 Offset: -1 Slot: 9
+84936-	public abstract void ALNPMBFHOMO(Vector2 CJNHFNHJHPE);
+84937-
+84938-	// RVA: -1 Offset: -1 Slot: 10
+84939-	public abstract SpriteDrawMode PCLDIKNPONG();
+84940-
+84941-	// RVA: 0x32DDB44 Offset: 0x32D9B44 VA: 0x32DDB44
+84942-	protected void .ctor() { }
+84943-
+84944-	// RVA: -1 Offset: -1 Slot: 11
+84945-	public abstract float JLKDMMHCFDD();
+84946-
+84947-	// RVA: -1 Offset: -1 Slot: 12
+84948-	public abstract Sprite DBHCDDAICPJ();
+84949-
+84950-	// RVA: -1 Offset: -1 Slot: 13
+84951-	public abstract Vector2 GGOLGLLAOEP();
+84952-
+84953-	// RVA: -1 Offset: -1 Slot: 14
+84954-	public abstract Vector2 KKKNIFBPMFH();
+84955-
+84956-	// RVA: -1 Offset: -1 Slot: 15
+84957-	public abstract Color NKCPPFNFDEO();
+84958-}
+84959-
+84960-// Namespace: 
+84961-public class IBCHOCDIMIP // TypeDefIndex: 2178
+84962-{
+84963-	// Fields
+84964-	public JMIFGHKOLCL OMJKJPDFDBF; // 0x10
+84965-	public JMIFGHKOLCL AKNFNACBAHE; // 0x18
+84966-	public int MANOJCJPHMF; // 0x20
+84967-	public HEDFKJBDBFN ICCAOOHCGIM; // 0x24
+84968-
+84969-	// Methods
+84970-
+84971-	// RVA: 0x32DDB4C Offset: 0x32D9B4C VA: 0x32DDB4C
+84972-	public void .ctor() { }
+84973-}
+84974-
+84975-// Namespace: 
+84976-public class PPICCLAKFCA : HONDOIKDLOD, IDisposable // TypeDefIndex: 2179
+84977-{
+84978-	// Fields
+84979-	private readonly CompositeDisposable IHADHPMEOFI; // 0x10
+84980-	private readonly HGAPAPKMHCF<CdnZoneMappingConfig> OAOMFCGPCBP; // 0x18
+84981-	private readonly CFOCLEDKNKL CGBEFGDEDKH; // 0x20
+84982-	private readonly HCOKCPNMKFK BCHLEFPBFHO; // 0x28
+84983-	private readonly CJLNLIOJFLM DHBPHINEKBL; // 0x30
+84984-
+84985-	// Methods
+84986-
+84987-	// RVA: 0x32DDBDC Offset: 0x32D9BDC VA: 0x32DDBDC
+84988-	private void PIIJHKMOKAO() { }
+84989-
+84990-	// RVA: 0x32DDE40 Offset: 0x32D9E40 VA: 0x32DDE40 Slot: 5
+--
+89026-{
+89027-	// Fields
+89028-	[SerializeField]
+89029-	private LabelAlias _replaysLabel; // 0x28
+89030-	[SerializeField]
+89031-	private LabelAlias _lblDescription; // 0x30
+89032-	[SerializeField]
+89033-	private PrizePanel _prizePanel; // 0x38
+89034-
+89035-	// Methods
+89036-
+89037-	// RVA: 0x3308A14 Offset: 0x3304A14 VA: 0x3308A14
+89038-	public void .ctor() { }
+89039-
+89040-	// RVA: 0x3308A1C Offset: 0x3304A1C VA: 0x3308A1C
+89041-	private void HKCNMPNMAJA(OOMHDDBCBJP BANHBMINMMP) { }
+89042-
+89043-	// RVA: 0x3308B50 Offset: 0x3304B50 VA: 0x3308B50
+89044-	private bool JEAINKCPKKN(AFFHKININGD AGONJKOMAAA) { }
+89045-
+89046-	// RVA: 0x3308D00 Offset: 0x3304D00 VA: 0x3308D00
+89047-	public void Init(OOMHDDBCBJP BANHBMINMMP, AFFHKININGD AGONJKOMAAA) { }
+89048-}
+89049-
+89050-// Namespace: 
+89051-public class PFLBGCPNEIM // TypeDefIndex: 2295
+89052-{
+89053-	// Methods
+89054-
+89055-	// RVA: 0x3308E58 Offset: 0x3304E58 VA: 0x3308E58
+89056:	public static BOFEMGGNODC EOHMFJFFFIN(string HCBBECJJIKK, string HBDNGIDONHG, FPPKHNNABAD LFHPEEKGNDO, XmlNode AHDGNOJPPIB) { }
+89057-
+89058-	// RVA: 0x33090C4 Offset: 0x33050C4 VA: 0x33090C4
+89059-	public void .ctor() { }
+89060-
+89061-	// RVA: 0x3309064 Offset: 0x3305064 VA: 0x3309064
+89062:	public static BOFEMGGNODC EOHMFJFFFIN(AJEILKOPHHM ACCIHBHMFPN, string HBDNGIDONHG, FPPKHNNABAD LFHPEEKGNDO, XmlNode AHDGNOJPPIB) { }
+89063-
+89064-	// RVA: 0x3309010 Offset: 0x3305010 VA: 0x3309010
+89065-	private static BOFEMGGNODC OABMGIDBMKF() { }
+89066-
+89067-	// RVA: 0x3308F94 Offset: 0x3304F94 VA: 0x3308F94
+89068:	private static bool HGMMJIIEOLF(string HCBBECJJIKK, out AJEILKOPHHM ACCIHBHMFPN) { }
+89069-
+89070-	// RVA: 0x33090CC Offset: 0x33050CC VA: 0x33090CC
+89071:	private static BOFEMGGNODC EOHMFJFFFIN(AJEILKOPHHM ACCIHBHMFPN) { }
+89072-}
+89073-
+89074-// Namespace: Nekki.SF2.GUI.Menu
+89075-public class MenuAdvertisingButton : MonoBehaviour // TypeDefIndex: 2296
+89076-{
+89077-	// Fields
+89078-	private const string AGMDELPHKMJ = "BP";
+89079-	private const string POPJOEHGBGO = "TikTok";
+89080-	private const string FMDJMPPLKBP = "SF3";
+89081-	private const string AFMMIJELMNM = "SFArena";
+89082-	private const string NGEGCPFIAMI = "Roulette";
+89083-	private const string KGBKEMNFDLI = "UI/Textures/SF3/";
+89084-	private const string AMAJNAPMOMF = "SF3AdvButton.btn_SF3_pressed";
+89085-	private const string DNFEMKMGHKE = "SF3AdvButton.btn_SF3";
+89086-	private const string CEMPDJDBHBF = "UI/Textures/SF3/SF3AdvButton.Charge_Highlight";
+89087-	private const string IOKBAPKPGBM = "UI/Textures/SF3/SF3AdvButton.btn_icon_SF3";
+89088-	private const string DJCLDEILGHD = "UI/Textures/SFA/btn_icon_Arena";
+89089-	private const string DKEEDICEFKH = "UI/Textures/TickToc/btn_tiktok";
+89090-	private const string NEKOOIBJLBO = "UI/Textures/TickToc/btn_tiktok";
+89091-	private const string JBFHKCICLFB = "UI/Textures/BP/";
+89092-	private const string CBJACLGANDM = "BpAdvButton.btn_BP_pressed";
+89093-	private const string EJMCBNEDKHE = "BpAdvButton.btn_BP";
+89094-	private const string OOGFBOOLEIA = "UI/Textures/BP/BpAdvButton.Charge_Highlight_BP";
+89095-	private const string PCLOIHELEGM = "UI/Textures/BP/BpAdvButton.icon_BattlePass";
+89096-	private static readonly Color ODHANEOKIOL; // 0x0
+89097-	[SerializeField]
+89098-	private float _advAnimationTime; // 0x20
+89099-	[SerializeField]
+89100-	private float _waitStartShowPergament; // 0x24
+89101-	[SerializeField]
+89102-	private float _waitStartHidePergament; // 0x28
+89103-	[SerializeField]
+89104-	private ResolutionButton _advButton; // 0x30
+89105-	[SerializeField]
+89106-	private ResolutionImage _buttonIcon; // 0x38
+89107-	[SerializeField]
+89108-	private ResolutionImage _shineBorder; // 0x40
+89109-	[SerializeField]
+89110-	private CocosAnimation _pergamentEffect; // 0x48
+89111-	[CompilerGenerated]
+89112-	private CBLABOPKBKD <FONGIJNHBLK>k__BackingField; // 0x50
+89113-	private CBLABOPKBKD COHMICDNKCB; // 0x58
+89114-	[CompilerGenerated]
+89115-	private bool <NNCECFJGBFF>k__BackingField; // 0x60
+89116-	private Sequence NEDADGIEPNI; // 0x68
+89117-	private IEnumerator OJLNBGBHEBK; // 0x70
+89118-	private IEnumerator NACLAKCDEOP; // 0x78
+89119-	private bool CPODNGPDPDC; // 0x80
+89120-
+89121-	// Properties
+89122-	public CBLABOPKBKD BNKIPPHKFDM { get; set; }
+89123-	public bool GJPKCMOOCFI { get; set; }
+89124-
+89125-	// Methods
+89126-
+89127-	[CompilerGenerated]
+89128-	// RVA: 0x330AAF4 Offset: 0x3306AF4 VA: 0x330AAF4
+89129-	public CBLABOPKBKD get_ButtonItem() { }
+89130-
+89131-	// RVA: 0x330AAFC Offset: 0x3306AFC VA: 0x330AAFC
+--
+96652-	// RVA: 0x337A45C Offset: 0x337645C VA: 0x337A45C
+96653-	public void .ctor() { }
+96654-
+96655-	// RVA: 0x337A464 Offset: 0x3376464 VA: 0x337A464
+96656-	internal string IJLAGGGOAKC(KeyValuePair<string, string> kvp) { }
+96657-}
+96658-
+96659-// Namespace: 
+96660-public class LLDOMGIEPNE : CPHBJEDCAEO, IDisposable // TypeDefIndex: 2494
+96661-{
+96662-	// Fields
+96663-	private MNBNELNLOCB IOPFMDCMMLD; // 0x10
+96664-	private readonly CompositeDisposable BNAIPPCOGPE; // 0x18
+96665-	[CompilerGenerated]
+96666-	private Action BIFPFOCAPFD; // 0x20
+96667-	[CompilerGenerated]
+96668-	private Action<string> EBFCGDOJJEM; // 0x28
+96669-	[CompilerGenerated]
+96670-	private Action<PCJHNLGCCOB> CAMHBHJJKCD; // 0x30
+96671-	[CompilerGenerated]
+96672-	private string <JCOGANJOOHC>k__BackingField; // 0x38
+96673-	private static LLDOMGIEPNE CBDMFFMCJBK; // 0x0
+96674-
+96675-	// Properties
+96676-	public string DCFGAAAPAII { get; set; }
+96677-	public static CPHBJEDCAEO NIAGALCLNIK { get; }
+96678-
+96679-	// Methods
+96680-
+96681-	// RVA: 0x3378FD4 Offset: 0x3374FD4 VA: 0x3378FD4
+96682:	public static void EOHMFJFFFIN() { }
+96683-
+96684-	[CompilerGenerated]
+96685-	// RVA: 0x337955C Offset: 0x337555C VA: 0x337955C
+96686-	private void OFDOOENPCBE(Action JLPMKKKMANE) { }
+96687-
+96688-	[CompilerGenerated]
+96689-	// RVA: 0x3379608 Offset: 0x3375608 VA: 0x3379608
+96690-	private void LEGDCFPPPJG(Unit HOKBHLPPCAH) { }
+96691-
+96692-	[CompilerGenerated]
+96693-	// RVA: 0x3379678 Offset: 0x3375678 VA: 0x3379678 Slot: 9
+96694-	public void BCEAEOIODAP(Action<string> CJNHFNHJHPE) { }
+96695-
+96696-	// RVA: 0x3379728 Offset: 0x3375728 VA: 0x3379728
+96697-	public static CPHBJEDCAEO AIHNLLGNBLC() { }
+96698-
+96699-	[CompilerGenerated]
+96700-	// RVA: 0x3379774 Offset: 0x3375774 VA: 0x3379774 Slot: 7
+96701-	public void GJCJCCHFDKG(Action<PCJHNLGCCOB> CJNHFNHJHPE) { }
+96702-
+96703-	[CompilerGenerated]
+96704-	// RVA: 0x3379824 Offset: 0x3375824 VA: 0x3379824
+96705-	private void AJMEOKKLDPF(Action<string> JLPMKKKMANE) { }
+96706-
+96707-	[CompilerGenerated]
+96708-	// RVA: 0x33798D0 Offset: 0x33758D0 VA: 0x33798D0 Slot: 5
+96709-	public void MHGKHJHMOED(Action<string> CJNHFNHJHPE) { }
+96710-
+96711-	[CompilerGenerated]
+96712-	// RVA: 0x3379980 Offset: 0x3375980 VA: 0x3379980
+96713-	private void OGMDDKMLMKO(Action<PCJHNLGCCOB> JLPMKKKMANE) { }
+96714-
+96715-	// RVA: 0x3379A28 Offset: 0x3375A28 VA: 0x3379A28
+96716-	private static MNBNELNLOCB ADLLFHPKFIB() { }
+96717-
+96718-	[CompilerGenerated]
+96719-	// RVA: 0x3379AFC Offset: 0x3375AFC VA: 0x3379AFC
+96720-	private void OKJEMPOOMOD(PCJHNLGCCOB NONPLOOOOAG) { }
+96721-
+96722-	// RVA: 0x3379E7C Offset: 0x3375E7C VA: 0x3379E7C Slot: 11
+96723-	public void Dispose() { }
+96724-
+96725-	[CompilerGenerated]
+96726-	// RVA: 0x3379EE8 Offset: 0x3375EE8 VA: 0x3379EE8 Slot: 8
+96727-	public void BIEFPKNCHOG(Action CJNHFNHJHPE) { }
+96728-
+96729-	[CompilerGenerated]
+96730-	// RVA: 0x3379F84 Offset: 0x3375F84 VA: 0x3379F84
+96731-	private void KJHBAIINPKL(string NPAAFDINGAB) { }
+96732-
+96733-	[CompilerGenerated]
+96734-	// RVA: 0x337A02C Offset: 0x337602C VA: 0x337A02C
+96735-	private void BGEJPAJNJHI(Action JLPMKKKMANE) { }
+96736-
+96737-	[CompilerGenerated]
+96738-	// RVA: 0x337A0D8 Offset: 0x33760D8 VA: 0x337A0D8
+96739-	private void AHEKNMBPDEL(Action<PCJHNLGCCOB> JLPMKKKMANE) { }
+96740-
+96741-	// RVA: 0x33790D4 Offset: 0x33750D4 VA: 0x33790D4
+96742-	private void GIMAJOGGBHM() { }
+--
+104000-
+104001-	// RVA: 0x33C8AB0 Offset: 0x33C4AB0 VA: 0x33C8AB0
+104002-	public void JOIFLMJEEJK() { }
+104003-
+104004-	// RVA: 0x33C9434 Offset: 0x33C5434 VA: 0x33C9434
+104005-	public void LLCONNGHGKD() { }
+104006-
+104007-	[IteratorStateMachine(typeof(BANPLPOPIGI.EODFBIJMPNB))]
+104008-	// RVA: 0x33C94A4 Offset: 0x33C54A4 VA: 0x33C94A4
+104009-	private IEnumerator NHOJCBHAMIK() { }
+104010-
+104011-	// RVA: 0x33C9538 Offset: 0x33C5538 VA: 0x33C9538
+104012-	private void MALAFKIOFFB() { }
+104013-
+104014-	// RVA: 0x33C8F74 Offset: 0x33C4F74 VA: 0x33C8F74
+104015-	private void NCDOMAGEGCF() { }
+104016-
+104017-	// RVA: 0x33C9074 Offset: 0x33C5074 VA: 0x33C9074
+104018-	private void NKLNDGMMAAH(object CJNHFNHJHPE) { }
+104019-
+104020-	// RVA: 0x33C97FC Offset: 0x33C57FC VA: 0x33C97FC
+104021-	public bool OIDEAAIMGMA() { }
+104022-}
+104023-
+104024-// Namespace: 
+104025-public static class OINHIBPHHJM // TypeDefIndex: 2684
+104026-{
+104027-	// Methods
+104028-
+104029-	// RVA: 0x33C9B24 Offset: 0x33C5B24 VA: 0x33C9B24
+104030:	public static IIMNGGHGKOD EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+104031-}
+104032-
+104033-// Namespace: Nekki.SF2.GUI.Pvp
+104034-public class WeaponPvpCell : TableViewCell // TypeDefIndex: 2685
+104035-{
+104036-	// Fields
+104037-	[SerializeField]
+104038-	private LabelAlias _NameLabel; // 0x40
+104039-	[SerializeField]
+104040-	private ResolutionImage _PerkIcon; // 0x48
+104041-	[SerializeField]
+104042-	private LabelAlias _DefaultWeaponLabel; // 0x50
+104043-	[SerializeField]
+104044-	private ResolutionImage _Icon; // 0x58
+104045-	private HOOAAGABMBL PCBECBEFJOI; // 0x60
+104046-
+104047-	// Properties
+104048-	public HOOAAGABMBL FHCMNOHPBFG { get; set; }
+104049-
+104050-	// Methods
+104051-
+104052-	// RVA: 0x33CA3F4 Offset: 0x33C63F4 VA: 0x33CA3F4
+104053-	private void LOBFFNCDANO() { }
+104054-
+104055-	// RVA: 0x33CA518 Offset: 0x33C6518 VA: 0x33CA518
+104056-	public void set_ItemInfo(HOOAAGABMBL CJNHFNHJHPE) { }
+104057-
+104058-	// RVA: 0x33CA8A8 Offset: 0x33C68A8 VA: 0x33CA8A8 Slot: 9
+104059-	public override void SetSelected() { }
+104060-
+104061-	// RVA: 0x33CA8AC Offset: 0x33C68AC VA: 0x33CA8AC
+104062-	public HOOAAGABMBL get_ItemInfo() { }
+104063-
+104064-	// RVA: 0x33CA8B4 Offset: 0x33C68B4 VA: 0x33CA8B4
+104065-	public void .ctor() { }
+104066-
+104067-	// RVA: 0x33CA8BC Offset: 0x33C68BC VA: 0x33CA8BC Slot: 10
+104068-	public override void Display() { }
+104069-
+104070-	// RVA: 0x33CA8C0 Offset: 0x33C68C0 VA: 0x33CA8C0 Slot: 8
+104071-	public override void SetHighlighted() { }
+104072-}
+104073-
+104074-// Namespace: 
+104075-public enum JPGAILBOMOF // TypeDefIndex: 2686
+104076-{
+104077-	// Fields
+104078-	public int value__; // 0x0
+104079-	public const JPGAILBOMOF GAME_OVER_NONE = -2;
+104080-	public const JPGAILBOMOF GAME_OVER_SURRENDER = -1;
+104081-	public const JPGAILBOMOF GAME_OVER_LOSS = 0;
+104082-	public const JPGAILBOMOF GAME_OVER_WIN = 1;
+104083-	public const JPGAILBOMOF GAME_OVER_RAID_TIMEOUT = 2;
+104084-	public const JPGAILBOMOF GAME_OVER_RAID_ROUND_TIMEOUT = 3;
+104085-}
+104086-
+104087-// Namespace: 
+104088-public class FCPAHDIGJGN : NHJCFGACFDF // TypeDefIndex: 2687
+104089-{
+104090-	// Properties
+--
+123160-	public void .ctor() { }
+123161-
+123162-	// RVA: 0x34D9BBC Offset: 0x34D5BBC VA: 0x34D9BBC
+123163-	protected void DHOGAAIOAIC(Vector2 ONPKLLJPABD, float KGAENKKEEPK, float GMOPOJHAMBE, bool JGINHMEOGFE = True) { }
+123164-
+123165-	// RVA: 0x34D9D90 Offset: 0x34D5D90 VA: 0x34D9D90 Slot: 4
+123166-	protected override void Awake() { }
+123167-}
+123168-
+123169-// Namespace: 
+123170-public class IIJACPOFEEK : NEFKBLNBOAB // TypeDefIndex: 3153
+123171-{
+123172-	// Methods
+123173-
+123174-	// RVA: 0x34D9DB0 Offset: 0x34D5DB0 VA: 0x34D9DB0
+123175-	public void .ctor(string HEEJOJAGIKC) { }
+123176-
+123177-	// RVA: 0x34D9DBC Offset: 0x34D5DBC VA: 0x34D9DBC Slot: 5
+123178-	protected override bool HNIHOIAMDPC(JMDPBFOCHHP GALCGHPGAIB, XmlDocument LKILNGEECIJ) { }
+123179-}
+123180-
+123181-// Namespace: 
+123182-public class LFMDPJJICHF // TypeDefIndex: 3154
+123183-{
+123184-	// Methods
+123185-
+123186-	// RVA: 0x34D9E14 Offset: 0x34D5E14 VA: 0x34D9E14
+123187-	public static void BBFCCAOAJII(List<IENLNOEDCFF> HPACPFLKHPK, XmlNode OBDMHHJBLKL) { }
+123188-
+123189-	// RVA: 0x34DA1D8 Offset: 0x34D61D8 VA: 0x34DA1D8
+123190:	public static IENLNOEDCFF EOHMFJFFFIN(XmlNode AHDGNOJPPIB) { }
+123191-
+123192-	// RVA: 0x34DA7D0 Offset: 0x34D67D0 VA: 0x34DA7D0
+123193-	public void .ctor() { }
+123194-}
+123195-
+123196-// Namespace: 
+123197-[Serializable]
+123198-private sealed class DialogCanvasController.DialogData // TypeDefIndex: 3155
+123199-{
+123200-	// Fields
+123201-	public HKMLPEALIII Type; // 0x10
+123202-	public BaseDialog Dialog; // 0x18
+123203-
+123204-	// Methods
+123205-
+123206-	// RVA: 0x34DAD0C Offset: 0x34D6D0C VA: 0x34DAD0C
+123207-	public void .ctor() { }
+123208-}
+123209-
+123210-// Namespace: 
+123211-[CompilerGenerated]
+123212-private sealed class DialogCanvasController.JHFDCOFEGJM // TypeDefIndex: 3156
+123213-{
+123214-	// Fields
+123215-	public HKMLPEALIII type; // 0x10
+123216-
+123217-	// Methods
+123218-
+123219-	// RVA: 0x34DAD14 Offset: 0x34D6D14 VA: 0x34DAD14
+123220-	internal bool GNFLOPCHGNF(DialogCanvasController.DialogData data) { }
+123221-
+123222-	// RVA: 0x34DAA3C Offset: 0x34D6A3C VA: 0x34DAA3C
+123223-	public void .ctor() { }
+123224-}
+123225-
+123226-// Namespace: Nekki.SF2.GUI.Dialogs
+123227-public sealed class DialogCanvasController : MonoBehaviour // TypeDefIndex: 3157
+123228-{
+123229-	// Fields
+123230-	[SerializeField]
+123231-	private ResolutionImage _background; // 0x20
+123232-	[SerializeField]
+123233-	private RectTransform _inputBlocker; // 0x28
+123234-	[SerializeField]
+123235-	private RectTransform _chatHidedMount; // 0x30
+123236-	[SerializeField]
+123237-	private RectTransform _dialogsMount; // 0x38
+123238-	[SerializeField]
+123239-	private RectTransform _chatShownMount; // 0x40
+123240-	[SerializeField]
+123241-	private List<DialogCanvasController.DialogData> _dialogs; // 0x48
+123242-	private static DialogCanvasController CBDMFFMCJBK; // 0x0
+123243-
+123244-	// Properties
+123245-	public static DialogCanvasController NIAGALCLNIK { get; }
+123246-
+123247-	// Methods
+123248-
+123249-	// RVA: 0x34DA7D8 Offset: 0x34D67D8 VA: 0x34DA7D8
+123250-	public void .ctor() { }
+--
+129191-	public void EKGMIDPANDE(string CJNHFNHJHPE) { }
+129192-
+129193-	[DebuggerNonUserCode]
+129194-	// RVA: 0x351ADBC Offset: 0x3516DBC VA: 0x351ADBC
+129195-	public void .ctor(EKCGNICFDEO IBKIPBJJCPG) { }
+129196-
+129197-	[DebuggerNonUserCode]
+129198-	// RVA: 0x351AFC8 Offset: 0x3516FC8 VA: 0x351AFC8 Slot: 5
+129199-	public void MergeFrom(CodedInputStream AIGOBLJEBCA) { }
+129200-
+129201-	[DebuggerNonUserCode]
+129202-	// RVA: 0x351B064 Offset: 0x3517064 VA: 0x351B064 Slot: 6
+129203-	public void WriteTo(CodedOutputStream JBGJLELBMJF) { }
+129204-
+129205-	// RVA: 0x351B100 Offset: 0x3517100 VA: 0x351B100
+129206-	public static MessageDescriptor FFHIHGCDGAK() { }
+129207-
+129208-	// RVA: 0x351B204 Offset: 0x3517204 VA: 0x351B204 Slot: 8
+129209-	private MessageDescriptor pb::Google.Protobuf.IMessage.get_Descriptor() { }
+129210-
+129211-	// RVA: 0x351B250 Offset: 0x3517250 VA: 0x351B250
+129212-	private static void .cctor() { }
+129213-}
+129214-
+129215-// Namespace: 
+129216-public interface BCOKGJBMHPB<TArg, TResult> // TypeDefIndex: 3283
+129217-{
+129218-	// Methods
+129219-
+129220-	// RVA: -1 Offset: -1 Slot: 0
+129221:	public abstract TResult EOHMFJFFFIN(TArg PLPFOJADDML);
+129222-	/* GenericInstMethod :
+129223-	|
+129224-	|-RVA: -1 Offset: -1
+129225:	|-BCOKGJBMHPB<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.EOHMFJFFFIN
+129226-	*/
+129227-}
+129228-
+129229-// Namespace: 
+129230-[CompilerGenerated]
+129231-[Serializable]
+129232-private sealed class KJLBJAOALEO.<>c // TypeDefIndex: 3284
+129233-{
+129234-	// Fields
+129235-	public static readonly KJLBJAOALEO.<>c <>9; // 0x0
+129236-	[TupleElementNames(new[] { "AdInfo", "ErrorInfo" })]
+129237-	public static Func<Action<ValueTuple<LevelPlayAdInfo, LevelPlayAdError>>, Action<LevelPlayAdInfo, LevelPlayAdError>> <>9__3_8; // 0x8
+129238-	[TupleElementNames(new[] { "AdInfo", "Reward" })]
+129239-	public static Func<Action<ValueTuple<LevelPlayAdInfo, LevelPlayReward>>, Action<LevelPlayAdInfo, LevelPlayReward>> <>9__3_11; // 0x10
+129240-
+129241-	// Methods
+129242-
+129243-	// RVA: 0x351CAC8 Offset: 0x3518AC8 VA: 0x351CAC8
+129244-	internal Action<LevelPlayAdInfo, LevelPlayReward> AKLCBIPLFOO(Action<ValueTuple<LevelPlayAdInfo, LevelPlayReward>> h) { }
+129245-
+129246-	// RVA: 0x351CB8C Offset: 0x3518B8C VA: 0x351CB8C
+129247-	public void .ctor() { }
+129248-
+129249-	// RVA: 0x351CB94 Offset: 0x3518B94 VA: 0x351CB94
+129250-	internal Action<LevelPlayAdInfo, LevelPlayAdError> DACCEKBJBBC(Action<ValueTuple<LevelPlayAdInfo, LevelPlayAdError>> h) { }
+129251-
+129252-	// RVA: 0x351CC58 Offset: 0x3518C58 VA: 0x351CC58
+129253-	private static void .cctor() { }
+129254-}
+129255-
+129256-// Namespace: 
+129257-[CompilerGenerated]
+129258-private sealed class KJLBJAOALEO.AJDDNOMFCML // TypeDefIndex: 3285
+129259-{
+129260-	// Fields
+129261-	[TupleElementNames(new[] { "AdInfo", "ErrorInfo" })]
+129262-	public Action<ValueTuple<LevelPlayAdInfo, LevelPlayAdError>> h; // 0x10
+129263-
+129264-	// Methods
+129265-
+129266-	// RVA: 0x351CCC0 Offset: 0x3518CC0 VA: 0x351CCC0
+129267-	internal void NCBJALAEJGI(LevelPlayAdInfo adInfo, LevelPlayAdError errorInfo) { }
+129268-
+129269-	// RVA: 0x351CC50 Offset: 0x3518C50 VA: 0x351CC50
+129270-	public void .ctor() { }
+129271-}
+129272-
+129273-// Namespace: 
+129274-[CompilerGenerated]
+129275-private sealed class KJLBJAOALEO.INOJFHGMEIB // TypeDefIndex: 3286
+129276-{
+129277-	// Fields
+129278-	[TupleElementNames(new[] { "AdInfo", "Reward" })]
+129279-	public Action<ValueTuple<LevelPlayAdInfo, LevelPlayReward>> h; // 0x10
+129280-
+129281-	// Methods
+129282-
+129283-	// RVA: 0x351CD50 Offset: 0x3518D50 VA: 0x351CD50
+129284-	internal void OKFIAAKDMNA(LevelPlayAdInfo adInfo, LevelPlayReward reward) { }
+129285-
+--
+135692-	public string IGMDDJFPIJL() { }
+135693-
+135694-	// RVA: 0x3569560 Offset: 0x3565560 VA: 0x3569560 Slot: 4
+135695-	public string AJJLBBCJAAL(string[] OPAEPDIIOEB) { }
+135696-
+135697-	// RVA: 0x35697C8 Offset: 0x35657C8 VA: 0x35697C8 Slot: 7
+135698-	public ALABLDEODLA KCBILPIAPHN() { }
+135699-}
+135700-
+135701-// Namespace: 
+135702-public enum LCAJGLLBBEC.ELJAALFNLIP // TypeDefIndex: 3463
+135703-{
+135704-	// Fields
+135705-	public int value__; // 0x0
+135706-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_NULL = 0;
+135707-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_THIS = 1;
+135708-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_OTHER = 2;
+135709-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_PARENT = 3;
+135710-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_CHILD = 4;
+135711-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_BOTH = 5;
+135712-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_ENEMY_CHILD = 6;
+135713-	public const LCAJGLLBBEC.ELJAALFNLIP MODEL_SUPER_PARENT = 7;
+135714-}
+135715-
+135716-// Namespace: 
+135717-public static class LCAJGLLBBEC // TypeDefIndex: 3464
+135718-{
+135719-	// Methods
+135720-
+135721-	// RVA: 0x3569968 Offset: 0x3565968 VA: 0x3569968
+135722:	public static LCAJGLLBBEC.ELJAALFNLIP HGMMJIIEOLF(string ACCIHBHMFPN) { }
+135723-}
+135724-
+135725-// Namespace: Nekki.SF2.GUI
+135726-[Serializable]
+135727-public class RaidMapUIModule : UIModule // TypeDefIndex: 3465
+135728-{
+135729-	// Fields
+135730-	public RaidToggleButton RaidToggleButton; // 0x28
+135731-	public MapCurrencyPanel RaidKeysPanel; // 0x30
+135732-	public Button RaidMapScrollButton; // 0x38
+135733-	public HintBoxAutoKilled RaidHintPrefab; // 0x40
+135734-	public RectTransform RaidHintPos; // 0x48
+135735-	[CompilerGenerated]
+135736-	private RaidQuestsButton <RaidDailyQuestsButton>k__BackingField; // 0x50
+135737-	[SerializeField]
+135738-	private RectTransform _raidDailyQuestsButtonSpawnPos; // 0x58
+135739-
+135740-	// Properties
+135741-	public RaidQuestsButton RaidDailyQuestsButton { get; set; }
+135742-
+135743-	// Methods
+135744-
+135745-	// RVA: 0x3569C2C Offset: 0x3565C2C VA: 0x3569C2C Slot: 7
+135746-	protected override void BJBEBBGINAH() { }
+135747-
+135748-	[CompilerGenerated]
+135749-	// RVA: 0x3569CF8 Offset: 0x3565CF8 VA: 0x3569CF8
+135750-	public void set_RaidDailyQuestsButton(RaidQuestsButton CJNHFNHJHPE) { }
+135751-
+135752-	[CompilerGenerated]
+135753-	// RVA: 0x3569D00 Offset: 0x3565D00 VA: 0x3569D00
+135754-	public RaidQuestsButton get_RaidDailyQuestsButton() { }
+135755-
+135756-	// RVA: 0x3569D08 Offset: 0x3565D08 VA: 0x3569D08
+135757-	public void .ctor() { }
+135758-}
+135759-
+135760-// Namespace: 
+135761-private enum RaidPlayerScreen.OFPFPKMLPGD // TypeDefIndex: 3466
+135762-{
+135763-	// Fields
+135764-	public int value__; // 0x0
+135765-	public const RaidPlayerScreen.OFPFPKMLPGD PI_GENERAL_INFO = 0;
+135766-	public const RaidPlayerScreen.OFPFPKMLPGD PI_PLAYER_EQUIPMENT = 1;
+135767-	public const RaidPlayerScreen.OFPFPKMLPGD PI_STAT_3 = 2;
+135768-	public const RaidPlayerScreen.OFPFPKMLPGD PI_TOP_MEDALS = 3;
+135769-	public const RaidPlayerScreen.OFPFPKMLPGD PI_STAT_5 = 4;
+135770-}
+135771-
+135772-// Namespace: 
+135773-[CompilerGenerated]
+135774-[Serializable]
+135775-private sealed class RaidPlayerScreen.<>c // TypeDefIndex: 3467
+135776-{
+135777-	// Fields
+135778-	public static readonly RaidPlayerScreen.<>c <>9; // 0x0
+135779-	public static Action <>9__32_0; // 0x8
+135780-
+135781-	// Methods
+135782-
+--
+494090-	// Fields
+494091-	public int value__; // 0x0
+494092-	public const LEAHJPAKPJF HasSymbol = 1;
+494093-	public const LEAHJPAKPJF HasMatch = 2;
+494094-	public const LEAHJPAKPJF HasSymbolAndMatch = 3;
+494095-}
+494096-
+494097-// Namespace: 
+494098-private class OGOAKKFBJCA.ODKEAEDJIBL // TypeDefIndex: 8153
+494099-{
+494100-	// Fields
+494101-	private IBMLIKINCJG BNJKDAGCPDO; // 0x10
+494102-	private IBMLIKINCJG MKAACJFBEAL; // 0x14
+494103-	private HGKBNCOPEFD[] LCIJNKJDCFJ; // 0x18
+494104-	private HGKBNCOPEFD[] IICEKGKPMLI; // 0x20
+494105-	private HGKBNCOPEFD JFLMJKDEPEM; // 0x28
+494106-	private uint EIEHGOICLAL; // 0x38
+494107-
+494108-	// Methods
+494109-
+494110-	// RVA: 0x1CCA614 Offset: 0x1CC6614 VA: 0x1CCA614
+494111-	public void .ctor() { }
+494112-
+494113-	// RVA: 0x1CCAF0C Offset: 0x1CC6F0C VA: 0x1CCAF0C
+494114-	public uint HNOPGFODECN(DIMKJJPBLAF APFCILFIJJE, uint JNMGFJONCNI) { }
+494115-
+494116-	// RVA: 0x1CCB080 Offset: 0x1CC7080 VA: 0x1CCB080
+494117-	public void GIENGNEGHPJ() { }
+494118-
+494119-	// RVA: 0x1CCB124 Offset: 0x1CC7124 VA: 0x1CCB124
+494120:	public void EOHMFJFFFIN(uint AMEEFFCHPBE) { }
+494121-}
+494122-
+494123-// Namespace: 
+494124-private struct OGOAKKFBJCA.OEGGEFPEIHO.PPGFCCNCCMC // TypeDefIndex: 8154
+494125-{
+494126-	// Fields
+494127-	private IBMLIKINCJG[] ENIAHLBPHAH; // 0x0
+494128-
+494129-	// Methods
+494130-
+494131-	// RVA: 0x1CCB284 Offset: 0x1CC7284 VA: 0x1CCB284
+494132-	public byte JMBAJJPIMDH(DIMKJJPBLAF APFCILFIJJE) { }
+494133-
+494134-	// RVA: 0x1CCB33C Offset: 0x1CC733C VA: 0x1CCB33C
+494135-	public byte JLGLOMGFHMN(DIMKJJPBLAF APFCILFIJJE, byte FPNKMDBPJKM) { }
+494136-
+494137-	// RVA: 0x1CCB204 Offset: 0x1CC7204 VA: 0x1CCB204
+494138:	public void EOHMFJFFFIN() { }
+494139-
+494140-	// RVA: 0x1CCB2E4 Offset: 0x1CC72E4 VA: 0x1CCB2E4
+494141-	public void GIENGNEGHPJ() { }
+494142-}
+494143-
+494144-// Namespace: 
+494145-private class OGOAKKFBJCA.OEGGEFPEIHO // TypeDefIndex: 8155
+494146-{
+494147-	// Fields
+494148-	private OGOAKKFBJCA.OEGGEFPEIHO.PPGFCCNCCMC[] OIKLPOLCAJK; // 0x10
+494149-	private int KLEOGMGIJMA; // 0x18
+494150-	private int HJKJPAHKKGJ; // 0x1C
+494151-	private uint BEKODGNLODA; // 0x20
+494152-
+494153-	// Methods
+494154-
+494155-	// RVA: 0x1CCA6C8 Offset: 0x1CC66C8 VA: 0x1CCA6C8
+494156-	public void .ctor() { }
+494157-
+494158-	// RVA: 0x1CCA20C Offset: 0x1CC620C VA: 0x1CCA20C
+494159:	public void EOHMFJFFFIN(int GHLAGPJJHPE, int JNHGBKMDBNG) { }
+494160-
+494161-	// RVA: 0x1CCAE34 Offset: 0x1CC6E34 VA: 0x1CCAE34
+494162-	public byte JMBAJJPIMDH(DIMKJJPBLAF APFCILFIJJE, uint EMPKHNEPHPO, byte IBNAIIJHDCI) { }
+494163-
+494164-	// RVA: 0x1CCB25C Offset: 0x1CC725C VA: 0x1CCB25C
+494165-	private uint CJHJKOEPBMG(uint EMPKHNEPHPO, byte IBNAIIJHDCI) { }
+494166-
+494167-	// RVA: 0x1CCB018 Offset: 0x1CC7018 VA: 0x1CCB018
+494168-	public void GIENGNEGHPJ() { }
+494169-
+494170-	// RVA: 0x1CCAE98 Offset: 0x1CC6E98 VA: 0x1CCAE98
+494171-	public byte JLGLOMGFHMN(DIMKJJPBLAF APFCILFIJJE, uint EMPKHNEPHPO, byte IBNAIIJHDCI, byte FPNKMDBPJKM) { }
+494172-}
+494173-
+494174-// Namespace: 
+494175-public class OGOAKKFBJCA : OPKPKNGPFDP, FHFFAHLPPGJ // TypeDefIndex: 8156
+494176-{
+494177-	// Fields
+494178-	private ACFGENGNADP EGJCMEOJGHG; // 0x10
+494179-	private DIMKJJPBLAF JMPFOIHKILB; // 0x18
+494180-	private IBMLIKINCJG[] ALLABPAENKF; // 0x20
+494181-	private IBMLIKINCJG[] LOOKFNCBALO; // 0x28
+494182-	private IBMLIKINCJG[] LNGFGKJFBHG; // 0x30
+494183-	private IBMLIKINCJG[] CHJHGHPGGMP; // 0x38
+494184-	private IBMLIKINCJG[] INFJPLALKEA; // 0x40
+494185-	private IBMLIKINCJG[] IDGJDMMNENF; // 0x48
+494186-	private HGKBNCOPEFD[] AJIDCNPHEEF; // 0x50
+494187-	private IBMLIKINCJG[] DOEEBLOMHHI; // 0x58
+494188-	private HGKBNCOPEFD LHJOBGALAAG; // 0x60
+494189-	private OGOAKKFBJCA.ODKEAEDJIBL EEKJEELJCHD; // 0x70
+494190-	private OGOAKKFBJCA.ODKEAEDJIBL PCEOMGAHBBC; // 0x78
+494191-	private OGOAKKFBJCA.OEGGEFPEIHO EGNNONEFKPP; // 0x80
+494192-	private uint EHLNFCFEMIN; // 0x88
+494193-	private uint BDIGPEJNPDK; // 0x8C
+494194-	private uint FPPMBPOMMCF; // 0x90
+494195-	private bool FHADLAPHBKF; // 0x94
+494196-
+494197-	// Methods
+494198-
+494199-	// RVA: 0x1CC9F70 Offset: 0x1CC5F70 VA: 0x1CC9F70
+494200-	private void LKMGGMBDIBL(uint PCNNBGMAOEG) { }
+494201-
+494202-	// RVA: 0x1CCA018 Offset: 0x1CC6018 VA: 0x1CCA018 Slot: 5
+494203-	public void ACKIOJKDMHD(byte[] IGENMMGPAEG) { }
+494204-
+494205-	// RVA: 0x1CCA128 Offset: 0x1CC6128 VA: 0x1CCA128
+494206-	private void ACMNBJLOHLH(int AMHDDFENBJD, int PEDDMDPDGEG) { }
+494207-
+494208-	// RVA: 0x1CCA300 Offset: 0x1CC6300 VA: 0x1CCA300
+494209-	public bool LCKLEDFPJCE(Stream EKDNAOBCDIM) { }
+494210-
+494211-	// RVA: 0x1CCA328 Offset: 0x1CC6328 VA: 0x1CCA328
+494212-	public void .ctor() { }
+494213-
+494214-	// RVA: 0x1CCA6D0 Offset: 0x1CC66D0 VA: 0x1CCA6D0 Slot: 4
+494215-	public void BAKEKHHEKIB(Stream CHCMNIAJLJH, Stream ALEMABPBFLN, long PHHIMEBIHAM, long JHJFEHBONGL, HCLNBIMEHPE NMGMBECEPHC) { }
+494216-
+494217-	// RVA: 0x1CCABA8 Offset: 0x1CC6BA8 VA: 0x1CCABA8
+494218-	private void GIENGNEGHPJ(Stream CHCMNIAJLJH, Stream ALEMABPBFLN) { }
+494219-
+--
+495269-	private const uint HLMELKOMMHA = 65536;
+495270-	private const uint NHLLFFAFGKG = 1;
+495271-	private const uint CKAFEILJBIB = 1024;
+495272-	private const uint JPDNJNKIMPB = 0;
+495273-	private const uint GPEEAFBINLA = 2147483647;
+495274-	private uint CIEHMIJBMIC; // 0x70
+495275-	private uint FDGJBICKAAJ; // 0x74
+495276-	private uint HDLBGAAOADN; // 0x78
+495277-
+495278-	// Methods
+495279-
+495280-	// RVA: 0x1CD1B50 Offset: 0x1CCDB50 VA: 0x1CD1B50
+495281-	private void IMINLGEKHIH() { }
+495282-
+495283-	// RVA: 0x1CD1BA0 Offset: 0x1CCDBA0 VA: 0x1CD1BA0
+495284-	private void GOBAFCPOGNM(uint[] GHAAKPDHIJJ, uint CPCKNCNEJDP, uint AHKNLLLMCDC) { }
+495285-
+495286-	// RVA: 0x1CD1BF0 Offset: 0x1CCDBF0 VA: 0x1CD1BF0
+495287-	public void .ctor() { }
+495288-
+495289-	// RVA: 0x1CD1C14 Offset: 0x1CCDC14 VA: 0x1CD1C14
+495290-	public void IOBDIMLHHIM(uint ACECABOJJIJ) { }
+495291-
+495292-	// RVA: 0x1CD1C1C Offset: 0x1CCDC1C VA: 0x1CD1C1C
+495293-	public void OHEOFJOECPJ() { }
+495294-
+495295-	// RVA: 0x1CD1C64 Offset: 0x1CCDC64 VA: 0x1CD1C64
+495296-	public void DAFNMENKDOK(int JKFNPGALANB) { }
+495297-
+495298-	// RVA: 0x1CD1CA8 Offset: 0x1CCDCA8 VA: 0x1CD1CA8 Slot: 5
+495299:	public void EOHMFJFFFIN(uint JJBCMMCABHH, uint OMEEMEHBGBB, uint GDLCBPBDFEO, uint ELDEEEOIPJJ) { }
+495300-
+495301-	// RVA: 0x1CD1E34 Offset: 0x1CCDE34 VA: 0x1CD1E34 Slot: 11
+495302-	public byte ABBBJPGOEIG(int DPJIDNBJIBG) { }
+495303-
+495304-	// RVA: 0x1CD1E3C Offset: 0x1CCDE3C VA: 0x1CD1E3C Slot: 8
+495305-	public void CMANGENINFO(Stream EKDNAOBCDIM) { }
+495306-
+495307-	// RVA: 0x1CD1E44 Offset: 0x1CCDE44 VA: 0x1CD1E44 Slot: 10
+495308-	public uint LMJGJCIAKBM() { }
+495309-
+495310-	// RVA: 0x1CD1E4C Offset: 0x1CCDE4C VA: 0x1CD1E4C Slot: 7
+495311-	public void ADMBLMPMHNL(uint GKIFFEHFCOO) { }
+495312-
+495313-	// RVA: 0x1CD22C0 Offset: 0x1CCE2C0 VA: 0x1CD22C0 Slot: 12
+495314-	public uint GJPEFOEGHEL(int DPJIDNBJIBG, uint OHIILDIGEIF, uint NMCDMCKINPM) { }
+495315-
+495316-	// RVA: 0x1CD22C8 Offset: 0x1CCE2C8 VA: 0x1CD22C8 Slot: 13
+495317-	public void GEDPLMAGHDM() { }
+495318-
+495319-	// RVA: 0x1CD22D0 Offset: 0x1CCE2D0 VA: 0x1CD22D0 Slot: 6
+495320-	public uint NHICDCKGLMP(uint[] HGLMOCGEFPE) { }
+495321-
+495322-	// RVA: 0x1CD29B8 Offset: 0x1CCE9B8 VA: 0x1CD29B8 Slot: 9
+495323-	public void GIENGNEGHPJ() { }
+495324-}
+495325-
+495326-// Namespace: EZCameraShake
+495327-[AddComponentMenu("EZ Camera Shake/Camera Shaker")]
+495328-public class CameraShaker : MonoBehaviour // TypeDefIndex: 8194
+495329-{
+495330-	// Fields
+495331-	public static CameraShaker Instance; // 0x0
+495332-	private static Dictionary<string, CameraShaker> MCHDCIPOLKG; // 0x8
+495333-	public Vector3 DefaultPosInfluence; // 0x20
+495334-	public Vector3 DefaultRotInfluence; // 0x2C
+495335-	private Vector3 LIAOHDEFHPN; // 0x38
+495336-	private Vector3 AOFAJAHMOGM; // 0x44
+495337-	private List<CMBNBDMMALG> PPIIJPBDJNL; // 0x50
+495338-
+495339-	// Properties
+495340-	public List<CMBNBDMMALG> HLKIEOMHPOJ { get; }
+495341-
+495342-	// Methods
+495343-
+495344-	// RVA: 0x1CD2A20 Offset: 0x1CCEA20 VA: 0x1CD2A20
+495345-	private void Awake() { }
+495346-
+495347-	// RVA: 0x1CD2B98 Offset: 0x1CCEB98 VA: 0x1CD2B98
+495348-	private void Update() { }
+495349-
+495350-	// RVA: 0x1CD2D98 Offset: 0x1CCED98 VA: 0x1CD2D98
+495351-	public static CameraShaker GetInstance(string KGLJICLJHEL) { }
+495352-
+495353-	// RVA: 0x1CD2EB0 Offset: 0x1CCEEB0 VA: 0x1CD2EB0
+495354-	public CMBNBDMMALG Shake(CMBNBDMMALG EKDLBHMJMHA) { }
+495355-
+495356-	// RVA: 0x1CD2F60 Offset: 0x1CCEF60 VA: 0x1CD2F60
+495357-	public CMBNBDMMALG ShakeOnce(float JNIHBFLMIKK, float OKLCEOJDPLE, float GLPODKNLBEF, float IKHDDKANMMG) { }
+495358-
+495359-	// RVA: 0x1CD30A0 Offset: 0x1CCF0A0 VA: 0x1CD30A0
+--
+496673-	|-RVA: 0x2394830 Offset: 0x2390830 VA: 0x2394830
+496674-	|-EHOFKBDKGBK<object, object>.JODGPLBHHIA
+496675-	|
+496676-	|-RVA: 0x2394BD0 Offset: 0x2390BD0 VA: 0x2394BD0
+496677-	|-EHOFKBDKGBK<object, __Il2CppFullySharedGenericType>.JODGPLBHHIA
+496678-	*/
+496679-
+496680-	// RVA: -1 Offset: -1
+496681-	public static bool PKGCFMKHOKN() { }
+496682-	/* GenericInstMethod :
+496683-	|
+496684-	|-RVA: 0x23948A8 Offset: 0x23908A8 VA: 0x23948A8
+496685-	|-EHOFKBDKGBK<object, object>.PKGCFMKHOKN
+496686-	|
+496687-	|-RVA: 0x2394C48 Offset: 0x2390C48 VA: 0x2394C48
+496688-	|-EHOFKBDKGBK<object, __Il2CppFullySharedGenericType>.PKGCFMKHOKN
+496689-	*/
+496690-
+496691-	// RVA: -1 Offset: -1
+496692-	protected void .ctor() { }
+496693-	/* GenericInstMethod :
+496694-	|
+496695-	|-RVA: 0x23948E8 Offset: 0x23908E8 VA: 0x23948E8
+496696-	|-EHOFKBDKGBK<object, object>..ctor
+496697-	|
+496698-	|-RVA: 0x2394C88 Offset: 0x2390C88 VA: 0x2394C88
+496699-	|-EHOFKBDKGBK<object, __Il2CppFullySharedGenericType>..ctor
+496700-	*/
+496701-
+496702-	// RVA: -1 Offset: -1
+496703:	public static void EOHMFJFFFIN() { }
+496704-	/* GenericInstMethod :
+496705-	|
+496706-	|-RVA: 0x23948F0 Offset: 0x23908F0 VA: 0x23948F0
+496707:	|-EHOFKBDKGBK<object, object>.EOHMFJFFFIN
+496708-	|
+496709-	|-RVA: 0x2394C90 Offset: 0x2390C90 VA: 0x2394C90
+496710:	|-EHOFKBDKGBK<object, __Il2CppFullySharedGenericType>.EOHMFJFFFIN
+496711-	*/
+496712-
+496713-	// RVA: -1 Offset: -1 Slot: 5
+496714-	protected abstract void GIMAJOGGBHM();
+496715-	/* GenericInstMethod :
+496716-	|
+496717-	|-RVA: -1 Offset: -1
+496718-	|-EHOFKBDKGBK<object, __Il2CppFullySharedGenericType>.GIMAJOGGBHM
+496719-	*/
+496720-}
+496721-
+496722-// Namespace: 
+496723-public sealed class MKCABHFDPJI : CBOLFBECJGJ // TypeDefIndex: 8249
+496724-{
+496725-	// Fields
+496726-	[CompilerGenerated]
+496727-	private object <AJBLFMPFEIO>k__BackingField; // 0x10
+496728-	[CompilerGenerated]
+496729-	private Type <GMPAEDFIIHF>k__BackingField; // 0x18
+496730-	[CompilerGenerated]
+496731-	private Type <MMIFODLLCFM>k__BackingField; // 0x20
+496732-
+496733-	// Properties
+496734-	public object JAICMIMBIOA { get; set; }
+496735-	public Type BGHFADDGPAD { get; set; }
+496736-	public Type CFIHEOJDLGJ { get; set; }
+496737-
+496738-	// Methods
+496739-
+496740-	[CompilerGenerated]
+496741-	// RVA: 0x1CDF85C Offset: 0x1CDB85C VA: 0x1CDF85C
+496742-	private void GNLPNKGBAFL(Type CJNHFNHJHPE) { }
+496743-
+496744-	[CompilerGenerated]
+496745-	// RVA: 0x1CDF864 Offset: 0x1CDB864 VA: 0x1CDF864
+496746-	private void PKPLAKAMOPO(object CJNHFNHJHPE) { }
+496747-
+496748-	[CompilerGenerated]
+496749-	// RVA: 0x1CDF86C Offset: 0x1CDB86C VA: 0x1CDF86C Slot: 5
+496750-	public object CNKOOLDMAGC() { }
+496751-
+496752-	[CompilerGenerated]
+496753-	// RVA: 0x1CDF874 Offset: 0x1CDB874 VA: 0x1CDF874 Slot: 4
+496754-	public Type NHGGBEACKBD() { }
+496755-
+496756-	[CompilerGenerated]
+496757-	// RVA: 0x1CDF87C Offset: 0x1CDB87C VA: 0x1CDF87C
+496758-	private void OFMLAACAEND(Type CJNHFNHJHPE) { }
+496759-
+496760-	// RVA: 0x1CDF884 Offset: 0x1CDB884 VA: 0x1CDF884
+496761-	public void .ctor(object CJNHFNHJHPE, Type ACCIHBHMFPN, Type PECBNMIEHMI) { }
+496762-
+496763-	[CompilerGenerated]
+496764-	// RVA: 0x1CDF9C8 Offset: 0x1CDB9C8 VA: 0x1CDF9C8 Slot: 6
+496765-	public Type JGHLODNDPGE() { }
+496766-}
+496767-
+496768-// Namespace: 
+496769-[CompilerGenerated]
+496770-private sealed class HAAMBKMJIPA.EODBIEPCDMG // TypeDefIndex: 8250
+--
+499913-	// RVA: 0x1CF6080 Offset: 0x1CF2080 VA: 0x1CF6080
+499914-	private static void FixCulture() { }
+499915-}
+499916-
+499917-// Namespace: 
+499918-public class ACFGENGNADP // TypeDefIndex: 8318
+499919-{
+499920-	// Fields
+499921-	private byte[] NMBHNPMMJFA; // 0x10
+499922-	private uint BBCFCIAPOKE; // 0x18
+499923-	private uint GMPEDGNFAJP; // 0x1C
+499924-	private uint OFPIKIGCHFD; // 0x20
+499925-	private Stream IHCDIHOCPMI; // 0x28
+499926-	public uint IDPMBGPNDPD; // 0x30
+499927-
+499928-	// Methods
+499929-
+499930-	// RVA: 0x1CF6144 Offset: 0x1CF2144 VA: 0x1CF6144
+499931-	public void GEDPLMAGHDM() { }
+499932-
+499933-	// RVA: 0x1CF61BC Offset: 0x1CF21BC VA: 0x1CF61BC
+499934-	public byte HPLAEPDGAHB(uint OHIILDIGEIF) { }
+499935-
+499936-	// RVA: 0x1CF6164 Offset: 0x1CF2164 VA: 0x1CF6164
+499937-	public void BBAJEEAHGHH() { }
+499938-
+499939-	// RVA: 0x1CF6204 Offset: 0x1CF2204 VA: 0x1CF6204
+499940-	public void GIENGNEGHPJ(Stream EKDNAOBCDIM, bool NHKIMBBLIBB) { }
+499941-
+499942-	// RVA: 0x1CF6264 Offset: 0x1CF2264 VA: 0x1CF6264
+499943:	public void EOHMFJFFFIN(uint BFGMGCKBOJC) { }
+499944-
+499945-	// RVA: 0x1CF62D8 Offset: 0x1CF22D8 VA: 0x1CF62D8
+499946-	public void NBKIFGAIGMA(uint OHIILDIGEIF, uint AJGMAFEDBDJ) { }
+499947-
+499948-	// RVA: 0x1CF638C Offset: 0x1CF238C VA: 0x1CF638C
+499949-	public bool LCKLEDFPJCE(Stream EKDNAOBCDIM) { }
+499950-
+499951-	// RVA: 0x1CF6468 Offset: 0x1CF2468 VA: 0x1CF6468
+499952-	public void .ctor() { }
+499953-
+499954-	// RVA: 0x1CF6470 Offset: 0x1CF2470 VA: 0x1CF6470
+499955-	public void OBEADPMEAFP(byte IHEPHBIPLPM) { }
+499956-}
+499957-
+499958-// Namespace: 
+499959-public class CAKLDOIBCGB // TypeDefIndex: 8319
+499960-{
+499961-	// Fields
+499962-	public byte[] GOLAAIKKEGJ; // 0x10
+499963-	private Stream IHCDIHOCPMI; // 0x18
+499964-	private uint EFNIPKBOMFD; // 0x20
+499965-	private bool LODPCKANPGH; // 0x24
+499966-	private uint CFHJINPHFCC; // 0x28
+499967-	public uint LIMDNAHFKPF; // 0x2C
+499968-	public uint AEPIGDALBNB; // 0x30
+499969-	public uint BBCFCIAPOKE; // 0x34
+499970-	private uint AIOCEJCCIPA; // 0x38
+499971-	private uint HGFKLCDOIFI; // 0x3C
+499972-	public uint OFPIKIGCHFD; // 0x40
+499973-
+499974-	// Methods
+499975-
+499976-	// RVA: 0x1CF64C0 Offset: 0x1CF24C0 VA: 0x1CF64C0
+499977-	public byte ABBBJPGOEIG(int DPJIDNBJIBG) { }
+499978-
+499979-	// RVA: 0x1CF6530 Offset: 0x1CF2530 VA: 0x1CF6530
+499980-	public void CMANGENINFO(Stream EKDNAOBCDIM) { }
+499981-
+499982-	// RVA: 0x1CF6538 Offset: 0x1CF2538 VA: 0x1CF6538
+499983-	public void MMGNGCADNHI(int AHKNLLLMCDC) { }
+499984-
+499985-	// RVA: 0x1CF656C Offset: 0x1CF256C VA: 0x1CF656C
+499986-	private void CLNAOMIIBLH() { }
+499987-
+499988-	// RVA: 0x1CF6578 Offset: 0x1CF2578 VA: 0x1CF6578
+499989-	public uint LMJGJCIAKBM() { }
+499990-
+499991-	// RVA: 0x1CF6588 Offset: 0x1CF2588 VA: 0x1CF6588
+499992-	public void GIENGNEGHPJ() { }
+499993-
+499994-	// RVA: 0x1CF65A4 Offset: 0x1CF25A4 VA: 0x1CF65A4
+499995:	public void EOHMFJFFFIN(uint IHPCMGFFCFB, uint JKGJJHOIGKB, uint HHLJGFPDLNF) { }
+499996-
+499997-	// RVA: 0x1CF6658 Offset: 0x1CF2658 VA: 0x1CF6658
+499998-	public void .ctor() { }
+499999-
+500000-	// RVA: 0x1CF6660 Offset: 0x1CF2660 VA: 0x1CF6660
+500001-	public uint GJPEFOEGHEL(int DPJIDNBJIBG, uint OHIILDIGEIF, uint NMCDMCKINPM) { }
+500002-
+500003-	// RVA: 0x1CF670C Offset: 0x1CF270C VA: 0x1CF670C
+500004-	public void HDCEHNLEPDF() { }
+500005-
+500006-	// RVA: 0x1CF6798 Offset: 0x1CF2798 VA: 0x1CF6798
+500007-	public void GEDPLMAGHDM() { }
+500008-
+500009-	// RVA: 0x1CF67A4 Offset: 0x1CF27A4 VA: 0x1CF67A4 Slot: 4
+500010-	public virtual void FLMOJMHGMCN() { }
+500011-
+500012-	// RVA: 0x1CF6850 Offset: 0x1CF2850 VA: 0x1CF6850
+500013-	public void OHEOFJOECPJ() { }
+500014-}
+500015-
+500016-// Namespace: 
+500017-public enum KKDACMBNCIM.DMEIFMKECGD // TypeDefIndex: 8320
+500018-{
+500019-	// Fields
+500020-	public int value__; // 0x0
+500021-	public const KKDACMBNCIM.DMEIFMKECGD Size32 = 0;
+500022-	public const KKDACMBNCIM.DMEIFMKECGD Size64 = 1;
+500023-	public const KKDACMBNCIM.DMEIFMKECGD Size128 = 2;
+500024-}
+500025-
+500026-// Namespace: 
+500027-[CompilerGenerated]
+500028-private sealed class KKDACMBNCIM.GHFHJICOLEP // TypeDefIndex: 8321
+500029-{
+500030-	// Fields
+500031-	public ulong[] h; // 0x10
+500032-	public byte[] remainderData; // 0x18
+500033-
+500034-	// Methods
+500035-
+500036-	// RVA: 0x1CF7834 Offset: 0x1CF3834 VA: 0x1CF7834
+500037-	public void .ctor() { }
+500038-
+500039-	// RVA: 0x1CF8BD4 Offset: 0x1CF4BD4 VA: 0x1CF8BD4
+500040-	internal void NCINNPGLLON(byte[] dataGroup, int position, int length) { }
+500041-
+500042-	// RVA: 0x1CF8C54 Offset: 0x1CF4C54 VA: 0x1CF8C54
+500043-	internal void CCDKIICKEOK(byte[] remainder, int position, int length) { }
+500044-}
+500045-
+500046-// Namespace: 
+500047-[CompilerGenerated]
+500048-private sealed class KKDACMBNCIM.FCELHCJGLJJ // TypeDefIndex: 8322
+500049-{
+500050-	// Fields
+500051-	public ulong[] h; // 0x10
+500052-	public byte[] remainderData; // 0x18
+500053-	public int remainderLength; // 0x20
+500054-
+500055-	// Methods
+--
+506098-	private void set_Minor(int CJNHFNHJHPE) { }
+506099-
+506100-	// RVA: 0x1D27B88 Offset: 0x1D23B88 VA: 0x1D27B88
+506101-	public void .ctor(int IHGLNBBEBPG, int EIPIOMJBKLD) { }
+506102-
+506103-	// RVA: 0x1D27BB4 Offset: 0x1D23BB4 VA: 0x1D27BB4 Slot: 0
+506104-	public override bool Equals(object HBHPFKJMGCK) { }
+506105-
+506106-	// RVA: 0x1D27C5C Offset: 0x1D23C5C VA: 0x1D27C5C Slot: 2
+506107-	public override int GetHashCode() { }
+506108-}
+506109-
+506110-// Namespace: SimpleJSON
+506111-public enum JSONTextMode // TypeDefIndex: 8492
+506112-{
+506113-	// Fields
+506114-	public int value__; // 0x0
+506115-	public const JSONTextMode Compact = 0;
+506116-	public const JSONTextMode Indent = 1;
+506117-}
+506118-
+506119-// Namespace: 
+506120-public sealed class DJLJLKKPDEM : BPMLOCFCGLE // TypeDefIndex: 8493
+506121-{
+506122-	// Fields
+506123-	private static readonly Dictionary<Type, Type> ABDCCBIMCCH; // 0x0
+506124-
+506125-	// Methods
+506126-
+506127-	// RVA: 0x1D27CA4 Offset: 0x1D23CA4 VA: 0x1D27CA4 Slot: 4
+506128:	public object EOHMFJFFFIN(Type ACCIHBHMFPN) { }
+506129-
+506130-	// RVA: 0x1D27E98 Offset: 0x1D23E98 VA: 0x1D27E98
+506131-	private static void .cctor() { }
+506132-
+506133-	// RVA: 0x1D280CC Offset: 0x1D240CC VA: 0x1D280CC
+506134-	public void .ctor() { }
+506135-}
+506136-
+506137-// Namespace: 
+506138-[CompilerGenerated]
+506139-[Serializable]
+506140-private sealed class BAPIPOJMMHK.<>c // TypeDefIndex: 8494
+506141-{
+506142-	// Fields
+506143-	public static readonly BAPIPOJMMHK.<>c <>9; // 0x0
+506144-	public static MatchEvaluator <>9__0_0; // 0x8
+506145-
+506146-	// Methods
+506147-
+506148-	// RVA: 0x1D2854C Offset: 0x1D2454C VA: 0x1D2854C
+506149-	private static void .cctor() { }
+506150-
+506151-	// RVA: 0x1D285B4 Offset: 0x1D245B4 VA: 0x1D285B4
+506152-	public void .ctor() { }
+506153-
+506154-	// RVA: 0x1D285BC Offset: 0x1D245BC VA: 0x1D285BC
+506155-	internal string KFKAKMNHCOP(Match match) { }
+506156-}
+506157-
+506158-// Namespace: 
+506159-[CompilerGenerated]
+506160-private sealed class BAPIPOJMMHK.CNIHIKFEFLF // TypeDefIndex: 8495
+506161-{
+506162-	// Fields
+506163-	public string separator; // 0x10
+506164-
+506165-	// Methods
+506166-
+506167-	// RVA: 0x1D28638 Offset: 0x1D24638 VA: 0x1D28638
+506168-	internal string AKJBMDCAKPH(Match match) { }
+506169-
+506170-	// RVA: 0x1D28544 Offset: 0x1D24544 VA: 0x1D28544
+506171-	public void .ctor() { }
+506172-}
+506173-
+506174-// Namespace: 
+506175-[Extension]
+506176-internal static class BAPIPOJMMHK // TypeDefIndex: 8496
+506177-{
+506178-	// Methods
+506179-
+506180-	[Extension]
+506181-	// RVA: 0x1D280D4 Offset: 0x1D240D4 VA: 0x1D280D4
+506182-	public static string OBNHDIOCDMP(string DIHAKADKIKM) { }
+506183-
+506184-	// RVA: 0x1D28154 Offset: 0x1D24154 VA: 0x1D28154
+506185-	private static string BCHAEMOIDAH(string DIHAKADKIKM, Func<char, char> IDCBDMIHEIO) { }
+506186-
+506187-	[Extension]
+506188-	// RVA: 0x1D28320 Offset: 0x1D24320 VA: 0x1D28320
+--
+508442-	// Fields
+508443-	private readonly BPMLOCFCGLE LAMMDNOGMKC; // 0x10
+508444-
+508445-	// Methods
+508446-
+508447-	// RVA: 0x1D39364 Offset: 0x1D35364 VA: 0x1D39364 Slot: 4
+508448-	private bool KJKGBOKHFBI(JPIBJBCEMEK KAFIKLLGOIB, Type AGACPJPNKJB, Func<JPIBJBCEMEK, Type, object> BBEGOCPKABG, out object CJNHFNHJHPE) { }
+508449-
+508450-	// RVA: 0x1D39A78 Offset: 0x1D35A78 VA: 0x1D39A78
+508451-	public void .ctor(BPMLOCFCGLE NIJLDHDFIOF) { }
+508452-}
+508453-
+508454-// Namespace: 
+508455-private enum FAANHJKFFDM.GNKPDFKIHEN // TypeDefIndex: 8554
+508456-{
+508457-	// Fields
+508458-	public int value__; // 0x0
+508459-	public const FAANHJKFFDM.GNKPDFKIHEN BT2 = 0;
+508460-	public const FAANHJKFFDM.GNKPDFKIHEN BT4 = 1;
+508461-}
+508462-
+508463-// Namespace: 
+508464-public struct FAANHJKFFDM.PGOJILBNHPI.BKCBINPKBBN // TypeDefIndex: 8555
+508465-{
+508466-	// Fields
+508467-	private OBDCDKGALFD[] ECOJINEMCPN; // 0x0
+508468-
+508469-	// Methods
+508470-
+508471-	// RVA: 0x1D3F14C Offset: 0x1D3B14C VA: 0x1D3F14C
+508472:	public void EOHMFJFFFIN() { }
+508473-
+508474-	// RVA: 0x1D3EFAC Offset: 0x1D3AFAC VA: 0x1D3EFAC
+508475-	public void DHLFOMOBMGJ(GDBIGDJAHMO PGJKHMPCEAL, byte FPNKMDBPJKM, byte MOEAIFCNBOA) { }
+508476-
+508477-	// RVA: 0x1D3EEE8 Offset: 0x1D3AEE8 VA: 0x1D3EEE8
+508478-	public void FMNFHJOMHAK(GDBIGDJAHMO PGJKHMPCEAL, byte MOEAIFCNBOA) { }
+508479-
+508480-	// RVA: 0x1D3F0B4 Offset: 0x1D3B0B4 VA: 0x1D3F0B4
+508481-	public void GIENGNEGHPJ() { }
+508482-
+508483-	// RVA: 0x1D3D18C Offset: 0x1D3918C VA: 0x1D3D18C
+508484-	public uint EGDKJKPBMBI(bool FLHHDFHNJGJ, byte FPNKMDBPJKM, byte MOEAIFCNBOA) { }
+508485-}
+508486-
+508487-// Namespace: 
+508488-private class FAANHJKFFDM.PGOJILBNHPI // TypeDefIndex: 8556
+508489-{
+508490-	// Fields
+508491-	private FAANHJKFFDM.PGOJILBNHPI.BKCBINPKBBN[] OIKLPOLCAJK; // 0x10
+508492-	private int KLEOGMGIJMA; // 0x18
+508493-	private int HJKJPAHKKGJ; // 0x1C
+508494-	private uint BEKODGNLODA; // 0x20
+508495-
+508496-	// Methods
+508497-
+508498-	// RVA: 0x1D3E024 Offset: 0x1D3A024 VA: 0x1D3E024
+508499-	public void GIENGNEGHPJ() { }
+508500-
+508501-	// RVA: 0x1D39F5C Offset: 0x1D35F5C VA: 0x1D39F5C
+508502:	public void EOHMFJFFFIN(int GHLAGPJJHPE, int JNHGBKMDBNG) { }
+508503-
+508504-	// RVA: 0x1D3DB88 Offset: 0x1D39B88 VA: 0x1D3DB88
+508505-	public void .ctor() { }
+508506-
+508507-	// RVA: 0x1D3D138 Offset: 0x1D39138 VA: 0x1D3D138
+508508-	public FAANHJKFFDM.PGOJILBNHPI.BKCBINPKBBN PHJAPAHOHCO(uint EMPKHNEPHPO, byte IBNAIIJHDCI) { }
+508509-}
+508510-
+508511-// Namespace: 
+508512-private class FAANHJKFFDM.NAPNADNJHOP // TypeDefIndex: 8557
+508513-{
+508514-	// Fields
+508515-	private OBDCDKGALFD MDGLFKFDEJA; // 0x10
+508516-	private OBDCDKGALFD JJNPDAMAOHN; // 0x14
+508517-	private PIHDCJILDNF[] MJILGNCNPKL; // 0x18
+508518-	private PIHDCJILDNF[] AJOGGLMALDD; // 0x20
+508519-	private PIHDCJILDNF MMAEHKLHCBK; // 0x28
+508520-
+508521-	// Methods
+508522-
+508523-	// RVA: 0x1D3F1A4 Offset: 0x1D3B1A4 VA: 0x1D3F1A4
+508524-	public void .ctor() { }
+508525-
+508526-	// RVA: 0x1D3F300 Offset: 0x1D3B300 VA: 0x1D3F300
+508527-	public void FMNFHJOMHAK(GDBIGDJAHMO PGJKHMPCEAL, uint MOEAIFCNBOA, uint JNMGFJONCNI) { }
+508528-
+508529-	// RVA: 0x1D3F464 Offset: 0x1D3B464 VA: 0x1D3F464
+508530-	public void BHOHNEPOMAB(uint JNMGFJONCNI, uint EMKPKLNKKLA, uint[] OMIBBBBKMPO, uint LBNAPKGDFJM) { }
+508531-
+508532-	// RVA: 0x1D3E08C Offset: 0x1D3A08C VA: 0x1D3E08C
+508533-	public void GIENGNEGHPJ(uint AMEEFFCHPBE) { }
+508534-}
+508535-
+508536-// Namespace: 
+508537-private class FAANHJKFFDM.CLLNMKDMKAA : FAANHJKFFDM.NAPNADNJHOP // TypeDefIndex: 8558
+508538-{
+508539-	// Fields
+508540-	private uint[] DCJHEFNELKE; // 0x38
+508541-	private uint FAKEMKBIMFD; // 0x40
+508542-	private uint[] GKAMCPJJLEK; // 0x48
+508543-
+508544-	// Methods
+508545-
+508546-	// RVA: 0x1D3DB0C Offset: 0x1D39B0C VA: 0x1D3DB0C
+508547-	public void .ctor() { }
+508548-
+508549-	// RVA: 0x1D3F674 Offset: 0x1D3B674 VA: 0x1D3F674
+508550-	private void ILIHMNOBIKM(uint JNMGFJONCNI) { }
+508551-
+508552-	// RVA: 0x1D3A7FC Offset: 0x1D367FC VA: 0x1D3A7FC
+508553-	public void DBLLBNFPEAC(uint AMEEFFCHPBE) { }
+508554-
+508555-	// RVA: 0x1D3DFC0 Offset: 0x1D39FC0 VA: 0x1D3DFC0
+508556-	public void FMNFHJOMHAK(GDBIGDJAHMO PGJKHMPCEAL, uint MOEAIFCNBOA, uint JNMGFJONCNI) { }
+508557-
+508558-	// RVA: 0x1D3D308 Offset: 0x1D39308 VA: 0x1D3D308
+508559-	public uint EGDKJKPBMBI(uint MOEAIFCNBOA, uint JNMGFJONCNI) { }
+508560-
+508561-	// RVA: 0x1D3F6CC Offset: 0x1D3B6CC VA: 0x1D3F6CC
+508562-	public void KOOJGKIHLOM(uint KFEOMKNICJF) { }
+--
+508633-	private uint[] HHICGOEADDG; // 0xC8
+508634-	private uint[] AKEPBJCKHNO; // 0xD0
+508635-	private uint[] JPPDFHFOJEI; // 0xD8
+508636-	private uint AEGKAGNIHNB; // 0xE0
+508637-	private uint FEGAGABNOLA; // 0xE4
+508638-	private int NCLGLEKAHLG; // 0xE8
+508639-	private uint MBJPBIKHMIK; // 0xEC
+508640-	private int FNANACKNJIN; // 0xF0
+508641-	private int GKBAJMLABHI; // 0xF4
+508642-	private uint DCEDIMCEBMB; // 0xF8
+508643-	private uint ELKMOEOKMIJ; // 0xFC
+508644-	private uint LMPMMOLPHKM; // 0x100
+508645-	private long JJFFBNPCBIJ; // 0x108
+508646-	private bool MFBLHGJKAIC; // 0x110
+508647-	private Stream GCBFEGBGMPH; // 0x118
+508648-	private FAANHJKFFDM.GNKPDFKIHEN KNFCMEFIBDJ; // 0x120
+508649-	private bool BNJDBCOIGOG; // 0x124
+508650-	private bool EFJLJGNFEMB; // 0x125
+508651-	private uint[] HJPINENGBAE; // 0x128
+508652-	private uint[] OBIPKHLNAKI; // 0x130
+508653-	private const int OKNNADJLJFO = 5;
+508654-	private byte[] IGENMMGPAEG; // 0x138
+508655-	private uint[] EDNDODCIGII; // 0x140
+508656-	private uint AANJPLNNPHD; // 0x148
+508657-	private static string[] BCFKPODFHPG; // 0x8
+508658-	private uint DCKGPELEOOM; // 0x14C
+508659-
+508660-	// Methods
+508661-
+508662-	// RVA: 0x1D39DF8 Offset: 0x1D35DF8 VA: 0x1D39DF8
+508663:	private void EOHMFJFFFIN() { }
+508664-
+508665-	// RVA: 0x1D3A050 Offset: 0x1D36050 VA: 0x1D3A050
+508666-	private void BALDJEILGLH() { }
+508667-
+508668-	// RVA: 0x1D3A140 Offset: 0x1D36140 VA: 0x1D3A140
+508669-	private void MBHIAKAEJIC(Stream ALEMABPBFLN) { }
+508670-
+508671-	// RVA: 0x1D3A15C Offset: 0x1D3615C VA: 0x1D3A15C
+508672-	private void IGMOLMJDMKG(Stream CHCMNIAJLJH, Stream ALEMABPBFLN, long PHHIMEBIHAM, long JHJFEHBONGL) { }
+508673-
+508674-	// RVA: 0x1D3A838 Offset: 0x1D36838 VA: 0x1D3A838
+508675-	private uint BCHEOFKHPNK(OMOFFNHGCJO.AMOOPNACABK HJEBKCDDBAB, uint JNMGFJONCNI) { }
+508676-
+508677-	// RVA: 0x1D3A8F4 Offset: 0x1D368F4 VA: 0x1D3A8F4 Slot: 5
+508678-	public void KCLEGKMBICJ(PIPLLBNOMHH[] DNCCILIMOEL, object[] IGENMMGPAEG) { }
+508679-
+508680-	// RVA: 0x1D3ACB8 Offset: 0x1D36CB8 VA: 0x1D3ACB8
+508681-	private void OBCBADFGGFA(bool ADAKJHFMLOH) { }
+508682-
+508683-	// RVA: 0x1D3A124 Offset: 0x1D36124 VA: 0x1D3A124
+508684-	private void FFCAFPDPNDK() { }
+508685-
+508686-	// RVA: 0x1D3ACC4 Offset: 0x1D36CC4 VA: 0x1D3ACC4
+508687-	private uint FNIJPMKIJAH(out uint IFDBIEPGCGB, uint CBAIBKEPLNO) { }
+508688-
+508689-	// RVA: 0x1D3ADB0 Offset: 0x1D36DB0 VA: 0x1D3ADB0
+508690-	private bool JAANAGOKHBD(uint JMFLMNGFLIE, uint LAMFIJIDKAN) { }
+508691-
+508692-	// RVA: 0x1D3A074 Offset: 0x1D36074 VA: 0x1D3A074
+508693-	private void GAENOMKPDGO() { }
+508694-
+508695-	// RVA: 0x1D3ADCC Offset: 0x1D36DCC VA: 0x1D3ADCC
+508696-	private void CCDKLHHMLPD() { }
+508697-
+508698-	// RVA: 0x1D3AE20 Offset: 0x1D36E20 VA: 0x1D3AE20
+508699-	private uint LEAMALIEBKD(uint NEABLAAOODD, OMOFFNHGCJO.AMOOPNACABK HJEBKCDDBAB, uint JNMGFJONCNI) { }
+508700-
+508701-	// RVA: 0x1D3AF74 Offset: 0x1D36F74 VA: 0x1D3AF74
+508702-	private uint GCKPCOPGHKG(uint BLEOKMIDGIK, out uint IFDBIEPGCGB) { }
+508703-
+508704-	// RVA: 0x1D3D340 Offset: 0x1D39340 VA: 0x1D3D340
+508705-	private uint CDLLDAIMPNH(uint EMPKHNEPHPO, uint AJGMAFEDBDJ, uint JNMGFJONCNI) { }
+508706-
+508707-	// RVA: 0x1D3D5AC Offset: 0x1D395AC VA: 0x1D3D5AC Slot: 6
+508708-	public void MDLGPGFMMJM(Stream ALEMABPBFLN) { }
+508709-
+508710-	// RVA: 0x1D3ABF0 Offset: 0x1D36BF0 VA: 0x1D3ABF0
+508711-	private static int IJFJAKBCOLD(string HGPGMCGOOLL) { }
+508712-
+508713-	// RVA: 0x1D3D464 Offset: 0x1D39464 VA: 0x1D3D464
+508714-	private uint EJJKBFPGODB(uint NEABLAAOODD, uint AJGMAFEDBDJ, OMOFFNHGCJO.AMOOPNACABK HJEBKCDDBAB, uint JNMGFJONCNI) { }
+508715-
+508716-	// RVA: 0x1D3D64C Offset: 0x1D3964C VA: 0x1D3D64C
+508717-	public void .ctor() { }
+508718-
+508719-	// RVA: 0x1D3A790 Offset: 0x1D36790 VA: 0x1D3A790
+508720-	private void EGLCNLLJAIA() { }
+508721-
+508722-	// RVA: 0x1D3A4B8 Offset: 0x1D364B8 VA: 0x1D3A4B8
+508723-	private void IPDOFPNHLJG() { }
+--
+513908-	// Methods
+513909-
+513910-	// RVA: 0x1D63AF4 Offset: 0x1D5FAF4 VA: 0x1D63AF4
+513911-	public static string HLPIJJKLEGA(string CNCNCAECMIJ) { }
+513912-
+513913-	// RVA: 0x1D63BAC Offset: 0x1D5FBAC VA: 0x1D63BAC
+513914-	private static void .cctor() { }
+513915-}
+513916-
+513917-// Namespace: 
+513918-public abstract class IOPHPDJJOND<T> // TypeDefIndex: 8735
+513919-{
+513920-	// Fields
+513921-	private static T CBDMFFMCJBK; // 0x0
+513922-
+513923-	// Properties
+513924-	public static T NIAGALCLNIK { get; }
+513925-	public static bool BMDFLBMBHIO { get; }
+513926-
+513927-	// Methods
+513928-
+513929-	// RVA: -1 Offset: -1
+513930-	public static bool PKGCFMKHOKN() { }
+513931-	/* GenericInstMethod :
+513932-	|
+513933-	|-RVA: 0x2578DE0 Offset: 0x2574DE0 VA: 0x2578DE0
+513934-	|-IOPHPDJJOND<object>.PKGCFMKHOKN
+513935-	*/
+513936-
+513937-	// RVA: -1 Offset: -1
+513938:	public static void EOHMFJFFFIN() { }
+513939-	/* GenericInstMethod :
+513940-	|
+513941-	|-RVA: 0x2578E20 Offset: 0x2574E20 VA: 0x2578E20
+513942:	|-IOPHPDJJOND<object>.EOHMFJFFFIN
+513943-	*/
+513944-
+513945-	// RVA: -1 Offset: -1
+513946-	protected void .ctor() { }
+513947-	/* GenericInstMethod :
+513948-	|
+513949-	|-RVA: 0x2578F34 Offset: 0x2574F34 VA: 0x2578F34
+513950-	|-IOPHPDJJOND<object>..ctor
+513951-	*/
+513952-
+513953-	// RVA: -1 Offset: -1
+513954-	public static void JODGPLBHHIA() { }
+513955-	/* GenericInstMethod :
+513956-	|
+513957-	|-RVA: 0x2578F3C Offset: 0x2574F3C VA: 0x2578F3C
+513958-	|-IOPHPDJJOND<object>.JODGPLBHHIA
+513959-	*/
+513960-
+513961-	// RVA: -1 Offset: -1
+513962-	public static T AIHNLLGNBLC() { }
+513963-	/* GenericInstMethod :
+513964-	|
+513965-	|-RVA: 0x2578FB4 Offset: 0x2574FB4 VA: 0x2578FB4
+513966-	|-IOPHPDJJOND<object>.AIHNLLGNBLC
+513967-	*/
+513968-
+513969-	// RVA: -1 Offset: -1 Slot: 4
+513970-	protected abstract void GIMAJOGGBHM();
+513971-	/* GenericInstMethod :
+513972-	|
+513973-	|-RVA: -1 Offset: -1
+513974-	|-IOPHPDJJOND<object>.GIMAJOGGBHM
+513975-	*/
+513976-
+513977-	// RVA: -1 Offset: -1 Slot: 5
+513978-	protected abstract void OIFHOGLBCOL();
+513979-	/* GenericInstMethod :
+513980-	|
+513981-	|-RVA: -1 Offset: -1
+513982-	|-IOPHPDJJOND<object>.OIFHOGLBCOL
+513983-	*/
+513984-}
+513985-
+513986-// Namespace: 
+513987-public sealed class DPAEPPGHLDM : BPMLOCFCGLE // TypeDefIndex: 8736
+513988-{
+513989-	// Fields
+513990-	private readonly Func<Type, object> NMGJIKPPJBC; // 0x10
+513991-
+513992-	// Methods
+513993-
+513994-	// RVA: 0x1D641AC Offset: 0x1D601AC VA: 0x1D641AC Slot: 4
+513995:	public object EOHMFJFFFIN(Type ACCIHBHMFPN) { }
+513996-
+513997-	// RVA: 0x1D641D0 Offset: 0x1D601D0 VA: 0x1D641D0
+513998-	public void .ctor(Func<Type, object> ALDBHFFEEEG) { }
+513999-}
+514000-
+514001-// Namespace: 
+514002-public class NEHNBJKKABI // TypeDefIndex: 8737
+514003-{
+514004-	// Fields
+514005-	public const string CGIBPMEHAIB = "data";
+514006-	private static bool JOBALMMDPAF; // 0x0
+514007-	public const bool JMPAHKPAJBC = False;
+514008-
+514009-	// Methods
+514010-
+514011-	// RVA: 0x1D6424C Offset: 0x1D6024C VA: 0x1D6424C
+514012-	public static long PNFNGNCFDFD(string AAIHDEKMIJG) { }
+514013-
+514014-	// RVA: 0x1D643F4 Offset: 0x1D603F4 VA: 0x1D643F4
+514015-	public static void JODGPLBHHIA() { }
+514016-
+514017-	// RVA: 0x1D64484 Offset: 0x1D60484 VA: 0x1D64484
+514018-	public static TextWriter OJNJKKLFKNB(string AAIHDEKMIJG, bool LOHFCPCHNLP = False) { }
+514019-
+514020-	// RVA: 0x1D64624 Offset: 0x1D60624 VA: 0x1D64624
+514021-	public static bool DMCCMJNHNIB(string BEGBGPPOGDH, string MAGJFFBDFLN) { }
+514022-
+514023-	// RVA: 0x1D6490C Offset: 0x1D6090C VA: 0x1D6490C
+514024-	public static void IJPLOODAJLB(string AAIHDEKMIJG, Action<FileStream> CPECAEHDDDB, FileMode KEMDLBKINAD = 4, FileAccess AJLEMGKEIHE = 2) { }
+514025-
+514026-	// RVA: 0x1D64374 Offset: 0x1D60374 VA: 0x1D64374
+514027-	public static bool HALDCNGHJCO(string AAIHDEKMIJG) { }
+514028-
+514029-	// RVA: 0x1D64B8C Offset: 0x1D60B8C VA: 0x1D64B8C
+514030-	public static void JKJGPOMABIO() { }
+514031-
+514032-	// RVA: 0x1D64C0C Offset: 0x1D60C0C VA: 0x1D64C0C
+514033-	public static void AIJFIAOKNPK(XmlDocument MNENAKFHDNA, string AAIHDEKMIJG) { }
+514034-
+514035-	// RVA: 0x1D64CE0 Offset: 0x1D60CE0 VA: 0x1D64CE0
+514036-	public static void IIOJEPFDGLE(string AAIHDEKMIJG, bool HIJNMMNAPKN = True) { }
+514037-
+514038-	// RVA: 0x1D64E78 Offset: 0x1D60E78 VA: 0x1D64E78
+514039-	public static void OJNJKKLFKNB(string AAIHDEKMIJG, Action<TextWriter> CPECAEHDDDB, bool LOHFCPCHNLP = False) { }
+514040-
+514041-	// RVA: 0x1D65048 Offset: 0x1D61048 VA: 0x1D65048
+514042-	public static void JPMNOKLGLLO(string AAIHDEKMIJG, string FDLJCNLNCOC = "") { }
+514043-
+514044-	// RVA: 0x1D651C8 Offset: 0x1D611C8 VA: 0x1D651C8
+514045-	public static string HNHDDLHILAH(string AAIHDEKMIJG) { }
+514046-
+514047-	// RVA: 0x1D650D8 Offset: 0x1D610D8 VA: 0x1D650D8
+514048-	public static void DNECLDMBFOH(string AAIHDEKMIJG, string FDLJCNLNCOC = "", bool MNJGNKMBLBB = False) { }
+514049-
+514050-	// RVA: 0x1D65240 Offset: 0x1D61240 VA: 0x1D65240
+514051-	public static void GPNPELOHJCJ(string AAIHDEKMIJG, string FDLJCNLNCOC) { }
+514052-
+514053-	// RVA: 0x1D65288 Offset: 0x1D61288 VA: 0x1D65288
+514054-	public static string PGCKPMAGCNL(string AAIHDEKMIJG, int DPOMBGDLHCJ) { }
+514055-
+--
+514430-	// Methods
+514431-
+514432-	// RVA: 0x1D68538 Offset: 0x1D64538 VA: 0x1D68538
+514433-	internal bool KBFAGGGMFCC(LDKMHOEHHDN c) { }
+514434-
+514435-	// RVA: 0x1D68530 Offset: 0x1D64530 VA: 0x1D68530
+514436-	public void .ctor() { }
+514437-}
+514438-
+514439-// Namespace: 
+514440-public sealed class CJBIKNKIIHK : JNPHCOPEDFF // TypeDefIndex: 8749
+514441-{
+514442-	// Fields
+514443-	private readonly IEnumerable<LDKMHOEHHDN> IMCCJFGEPGI; // 0x10
+514444-
+514445-	// Methods
+514446-
+514447-	// RVA: 0x1D68300 Offset: 0x1D64300 VA: 0x1D68300
+514448-	public void .ctor(IEnumerable<LDKMHOEHHDN> IMCCJFGEPGI) { }
+514449-
+514450-	// RVA: 0x1D6837C Offset: 0x1D6437C VA: 0x1D6837C Slot: 4
+514451-	private bool KJKGBOKHFBI(JPIBJBCEMEK KAFIKLLGOIB, Type AGACPJPNKJB, Func<JPIBJBCEMEK, Type, object> BBEGOCPKABG, out object CJNHFNHJHPE) { }
+514452-}
+514453-
+514454-// Namespace: 
+514455-internal interface IIPHCFDKLFB : OAGIEKDPLGD // TypeDefIndex: 8750
+514456-{
+514457-	// Methods
+514458-
+514459-	// RVA: -1 Offset: -1 Slot: 0
+514460:	public abstract void EOHMFJFFFIN(uint JJBCMMCABHH, uint OMEEMEHBGBB, uint GDLCBPBDFEO, uint ELDEEEOIPJJ);
+514461-
+514462-	// RVA: -1 Offset: -1 Slot: 1
+514463-	public abstract uint NHICDCKGLMP(uint[] HGLMOCGEFPE);
+514464-
+514465-	// RVA: -1 Offset: -1 Slot: 2
+514466-	public abstract void ADMBLMPMHNL(uint GKIFFEHFCOO);
+514467-}
+514468-
+514469-// Namespace: 
+514470-public class NCNCKGBEGGF : CustomYieldInstruction // TypeDefIndex: 8751
+514471-{
+514472-	// Fields
+514473-	[CompilerGenerated]
+514474-	private float <BDOPBFJHMKI>k__BackingField; // 0x10
+514475-
+514476-	// Properties
+514477-	public float KBFOKFPKAKN { get; set; }
+514478-	public override bool MCOHLLHKDPM { get; }
+514479-
+514480-	// Methods
+514481-
+514482-	// RVA: 0x1D685E4 Offset: 0x1D645E4 VA: 0x1D685E4 Slot: 7
+514483-	public override bool get_keepWaiting() { }
+514484-
+514485-	[CompilerGenerated]
+514486-	// RVA: 0x1D686C0 Offset: 0x1D646C0 VA: 0x1D686C0
+514487-	public float HHNBLAGAAME() { }
+514488-
+514489-	// RVA: 0x1D686C8 Offset: 0x1D646C8 VA: 0x1D686C8
+514490-	public void .ctor(float NACILJPLKBG) { }
+514491-
+514492-	[CompilerGenerated]
+514493-	// RVA: 0x1D686F0 Offset: 0x1D646F0 VA: 0x1D686F0
+514494-	private void DONJDHEMJOP(float CJNHFNHJHPE) { }
+514495-}
+514496-
+514497-// Namespace: 
+514498-[CompilerGenerated]
+514499-[Serializable]
+514500-private sealed class FDAHDCHADGJ.<>c // TypeDefIndex: 8752
+514501-{
+514502-	// Fields
+514503-	public static readonly FDAHDCHADGJ.<>c <>9; // 0x0
+514504-	public static Func<Delegate, string> <>9__0_0; // 0x8
+514505-
+514506-	// Methods
+514507-
+514508-	// RVA: 0x1D688F8 Offset: 0x1D648F8 VA: 0x1D688F8
+514509-	internal string AMLJIEICHPA(Delegate d) { }
+514510-
+514511-	// RVA: 0x1D68924 Offset: 0x1D64924 VA: 0x1D68924
+514512-	public void .ctor() { }
+514513-
+514514-	// RVA: 0x1D6892C Offset: 0x1D6492C VA: 0x1D6892C
+514515-	private static void .cctor() { }
+514516-}
+514517-
+514518-// Namespace: 
+514519-[Extension]
+514520-public static class FDAHDCHADGJ // TypeDefIndex: 8753
+--
+515089-	public string KLHHABGHKHA { get; set; }
+515090-
+515091-	// Methods
+515092-
+515093-	[CompilerGenerated]
+515094-	// RVA: 0x1D6BB58 Offset: 0x1D67B58 VA: 0x1D6BB58
+515095-	public string LHCBKAFGHFJ() { }
+515096-
+515097-	// RVA: 0x1D6BB60 Offset: 0x1D67B60 VA: 0x1D6BB60
+515098-	protected void .ctor(CBOLFBECJGJ JGHIJMJNJLE) { }
+515099-
+515100-	[CompilerGenerated]
+515101-	// RVA: 0x1D6BB68 Offset: 0x1D67B68 VA: 0x1D6BB68
+515102-	public void JBFGJLEIIMC(string CJNHFNHJHPE) { }
+515103-
+515104-	[CompilerGenerated]
+515105-	// RVA: 0x1D6BB70 Offset: 0x1D67B70 VA: 0x1D6BB70
+515106-	public string GGOLGLLAOEP() { }
+515107-
+515108-	[CompilerGenerated]
+515109-	// RVA: 0x1D6BB78 Offset: 0x1D67B78 VA: 0x1D6BB78
+515110-	public void ALNPMBFHOMO(string CJNHFNHJHPE) { }
+515111-}
+515112-
+515113-// Namespace: 
+515114-public interface BPMLOCFCGLE // TypeDefIndex: 8778
+515115-{
+515116-	// Methods
+515117-
+515118-	// RVA: -1 Offset: -1 Slot: 0
+515119:	public abstract object EOHMFJFFFIN(Type ACCIHBHMFPN);
+515120-}
+515121-
+515122-// Namespace: 
+515123-private struct ArrayCopy64.$ArrayType$67 // TypeDefIndex: 8779
+515124-{}
+515125-
+515126-// Namespace: PrivateImplementationDetailsQOELAJF
+515127-internal class ArrayCopy64 // TypeDefIndex: 8780
+515128-{
+515129-	// Fields
+515130-	internal static ArrayCopy64.$ArrayType$67 $$field-0 = null; // 0x0
+515131-	internal static ArrayCopy64.$ArrayType$67 $$field-1 = null; // 0x43
+515132-	internal static ArrayCopy64.$ArrayType$67 $$field-2 = null; // 0x86
+515133-	internal static ArrayCopy64.$ArrayType$67 $$field-3 = null; // 0xC9
+515134-	internal static ArrayCopy64.$ArrayType$67 $$field-4 = null; // 0x10C
+515135-	internal static ArrayCopy64.$ArrayType$67 $$field-5 = null; // 0x14F
+515136-	internal static ArrayCopy64.$ArrayType$67 $$field-6 = null; // 0x192
+515137-	internal static ArrayCopy64.$ArrayType$67 $$field-7 = null; // 0x1D5
+515138-	internal static ArrayCopy64.$ArrayType$67 $$field-8 = null; // 0x218
+515139-	internal static ArrayCopy64.$ArrayType$67 $$field-9 = null; // 0x25B
+515140-	internal static ArrayCopy64.$ArrayType$67 $$field-10 = null; // 0x29E
+515141-	internal static ArrayCopy64.$ArrayType$67 $$field-11 = null; // 0x2E1
+515142-	internal static ArrayCopy64.$ArrayType$67 $$field-12 = null; // 0x324
+515143-	internal static ArrayCopy64.$ArrayType$67 $$field-13 = null; // 0x367
+515144-	internal static ArrayCopy64.$ArrayType$67 $$field-14 = null; // 0x3AA
+515145-	internal static ArrayCopy64.$ArrayType$67 $$field-15 = null; // 0x3ED
+515146-	internal static ArrayCopy64.$ArrayType$67 $$field-16 = null; // 0x430
+515147-	internal static ArrayCopy64.$ArrayType$67 $$field-17 = null; // 0x473
+515148-	internal static ArrayCopy64.$ArrayType$67 $$field-18 = null; // 0x4B6
+515149-	internal static ArrayCopy64.$ArrayType$67 $$field-19 = null; // 0x4F9
+515150-	internal static ArrayCopy64.$ArrayType$67 $$field-20 = null; // 0x53C
+515151-	internal static ArrayCopy64.$ArrayType$67 $$field-21 = null; // 0x57F
+515152-	internal static ArrayCopy64.$ArrayType$67 $$field-22 = null; // 0x5C2
+515153-	internal static ArrayCopy64.$ArrayType$67 $$field-23 = null; // 0x605
+515154-	internal static ArrayCopy64.$ArrayType$67 $$field-24 = null; // 0x648
+515155-	internal static ArrayCopy64.$ArrayType$67 $$field-25 = null; // 0x68B
+515156-	internal static ArrayCopy64.$ArrayType$67 $$field-26 = null; // 0x6CE
+515157-	internal static ArrayCopy64.$ArrayType$67 $$field-27 = null; // 0x711
+515158-	internal static ArrayCopy64.$ArrayType$67 $$field-28 = null; // 0x754
+515159-	internal static ArrayCopy64.$ArrayType$67 $$field-29 = null; // 0x797
+515160-	internal static ArrayCopy64.$ArrayType$67 $$field-30 = null; // 0x7DA
+515161-	internal static ArrayCopy64.$ArrayType$67 $$field-31 = null; // 0x81D
+515162-	internal static ArrayCopy64.$ArrayType$67 $$field-32 = null; // 0x860
+515163-	internal static ArrayCopy64.$ArrayType$67 $$field-33 = null; // 0x8A3
+515164-	internal static ArrayCopy64.$ArrayType$67 $$field-34 = null; // 0x8E6
+515165-	internal static ArrayCopy64.$ArrayType$67 $$field-35 = null; // 0x929
+515166-	internal static ArrayCopy64.$ArrayType$67 $$field-36 = null; // 0x96C
+515167-	internal static ArrayCopy64.$ArrayType$67 $$field-37 = null; // 0x9AF
+515168-	internal static ArrayCopy64.$ArrayType$67 $$field-38 = null; // 0x9F2
+515169-	internal static ArrayCopy64.$ArrayType$67 $$field-39 = null; // 0xA35
+515170-	internal static ArrayCopy64.$ArrayType$67 $$field-40 = null; // 0xA78
+515171-	internal static ArrayCopy64.$ArrayType$67 $$field-41 = null; // 0xABB
+515172-	internal static ArrayCopy64.$ArrayType$67 $$field-42 = null; // 0xAFE
+515173-	internal static ArrayCopy64.$ArrayType$67 $$field-43 = null; // 0xB41
+515174-	internal static ArrayCopy64.$ArrayType$67 $$field-44 = null; // 0xB84
+515175-	internal static ArrayCopy64.$ArrayType$67 $$field-45 = null; // 0xBC7
+515176-	internal static ArrayCopy64.$ArrayType$67 $$field-46 = null; // 0xC0A
+515177-	internal static ArrayCopy64.$ArrayType$67 $$field-47 = null; // 0xC4D
+515178-	internal static ArrayCopy64.$ArrayType$67 $$field-48 = null; // 0xC90
+515179-	internal static ArrayCopy64.$ArrayType$67 $$field-49 = null; // 0xCD3
+--
+755106-
+755107-	// RVA: 0x3E7D360 Offset: 0x3E79360 VA: 0x3E7D360
+755108-	public void Build() { }
+755109-
+755110-	// RVA: -1 Offset: -1
+755111-	public static LifetimeScope Find<T>(Scene CNONPGEIGJM) { }
+755112-	/* GenericInstMethod :
+755113-	|
+755114-	|-RVA: 0x1F00D24 Offset: 0x1EFCD24 VA: 0x1F00D24
+755115-	|-LifetimeScope.Find<object>
+755116-	*/
+755117-
+755118-	[CompilerGenerated]
+755119-	// RVA: 0x3E7F048 Offset: 0x3E7B048 VA: 0x3E7F048
+755120-	public void set_IsRoot(bool CJNHFNHJHPE) { }
+755121-
+755122-	// RVA: 0x3E7F054 Offset: 0x3E7B054 VA: 0x3E7F054
+755123-	private static LifetimeScope AEHMPLGPIPP(Type ACCIHBHMFPN, Scene CNONPGEIGJM) { }
+755124-
+755125-	// RVA: 0x3E7DA3C Offset: 0x3E79A3C VA: 0x3E7DA3C
+755126-	public void DisposeCore() { }
+755127-
+755128-	// RVA: 0x3E7F2A0 Offset: 0x3E7B2A0 VA: 0x3E7F2A0
+755129-	private static void ACCLHPGDPMP(LifetimeScope GIKMFMAOKPM) { }
+755130-
+755131-	[CompilerGenerated]
+755132-	// RVA: 0x3E7F320 Offset: 0x3E7B320 VA: 0x3E7F320
+755133-	private void HGBMEPINPNI(LifetimeScope CJNHFNHJHPE) { }
+755134-
+755135-	// RVA: 0x3E7E118 Offset: 0x3E7A118 VA: 0x3E7E118
+755136:	private static LifetimeScope EOHMFJFFFIN(NPOHNPKMIOA PEBKLNFMFGL) { }
+755137-
+755138-	[Obsolete("LifetimeScope.Push is obsolete. Use LifetimeScope.Enqueue instead.", False)]
+755139-	// RVA: 0x3E7F328 Offset: 0x3E7B328 VA: 0x3E7F328
+755140-	public static LifetimeScope.PGJELEMKEOA Push(NPOHNPKMIOA PEBKLNFMFGL) { }
+755141-
+755142-	// RVA: 0x3E7CF80 Offset: 0x3E78F80 VA: 0x3E7CF80
+755143-	private LifetimeScope HGJICIGNBNC() { }
+755144-
+755145-	// RVA: -1 Offset: -1
+755146-	public TScope CreateChild<TScope>(NPOHNPKMIOA PEBKLNFMFGL) { }
+755147-	/* GenericInstMethod :
+755148-	|
+755149-	|-RVA: 0x1F00888 Offset: 0x1EFC888 VA: 0x1F00888
+755150-	|-LifetimeScope.CreateChild<object>
+755151-	*/
+755152-
+755153-	// RVA: -1 Offset: -1
+755154-	public static LifetimeScope Find<T>() { }
+755155-	/* GenericInstMethod :
+755156-	|
+755157-	|-RVA: 0x1F00C90 Offset: 0x1EFCC90 VA: 0x1F00C90
+755158-	|-LifetimeScope.Find<object>
+755159-	*/
+755160-
+755161-	[RuntimeInitializeOnLoadMethod(4)]
+755162-	// RVA: 0x3E7F400 Offset: 0x3E7B400 VA: 0x3E7F400
+755163-	private static void SubscribeSceneEvents() { }
+755164-
+755165-	// RVA: 0x3E7F4C8 Offset: 0x3E7B4C8 VA: 0x3E7F4C8 Slot: 4
+755166-	public void Dispose() { }
+755167-
+755168-	// RVA: 0x3E7F56C Offset: 0x3E7B56C VA: 0x3E7F56C Slot: 7
+755169-	protected virtual void LDOOAEHPMDB(POIMHOOPGIP IMLCKIOGJAG) { }
+755170-
+755171-	// RVA: 0x3E7E724 Offset: 0x3E7A724 VA: 0x3E7E724
+755172-	private void JIIPHNGNOOJ(POIMHOOPGIP IMLCKIOGJAG) { }
+755173-
+755174-	// RVA: 0x3E7F58C Offset: 0x3E7B58C VA: 0x3E7F58C
+755175-	public LifetimeScope CreateChild(NPOHNPKMIOA PEBKLNFMFGL) { }
+755176-
+755177-	// RVA: 0x3E7ECC0 Offset: 0x3E7ACC0 VA: 0x3E7ECC0
+755178-	private static void OOEGKDIEHEK(LifetimeScope FJLAKPJAHJF) { }
+755179-
+755180-	// RVA: 0x3E7DF54 Offset: 0x3E79F54 VA: 0x3E7DF54
+755181-	public static LifetimeScope.PGJELEMKEOA Enqueue(Action<POIMHOOPGIP> IHCCOFAFOAG) { }
+755182-
+755183-	[CompilerGenerated]
+755184-	// RVA: 0x3E7F5E4 Offset: 0x3E7B5E4 VA: 0x3E7F5E4
+755185-	private void MJDHFJAFHPI(MNAMMGOAMHK CJNHFNHJHPE) { }
+755186-
+755187-	// RVA: 0x3E7D6A4 Offset: 0x3E796A4 VA: 0x3E7D6A4
+755188-	private static void LAADIKLPFHJ(LifetimeScope GIKMFMAOKPM) { }
+755189-
+755190-	[CompilerGenerated]
+755191-	// RVA: 0x3E7F5EC Offset: 0x3E7B5EC VA: 0x3E7F5EC
+755192-	public MNAMMGOAMHK get_Container() { }
+755193-
+755194-	[CompilerGenerated]
+755195-	// RVA: 0x3E7F5F4 Offset: 0x3E7B5F4 VA: 0x3E7F5F4
+755196-	public LifetimeScope get_Parent() { }
+--
+755914-	// RVA: 0x3E87494 Offset: 0x3E83494 VA: 0x3E87494
+755915-	public static Type PHONAEBEKCJ(Type CLINMMHEEHP) { }
+755916-
+755917-	// RVA: 0x3E875CC Offset: 0x3E835CC VA: 0x3E875CC
+755918-	public static Type[] IPDCJGHJDKH(Type BNOAHNBCCBH) { }
+755919-
+755920-	// RVA: 0x3E87704 Offset: 0x3E83704 VA: 0x3E87704
+755921-	public static Type OAJOCOKONBD(Type CLINMMHEEHP) { }
+755922-
+755923-	// RVA: 0x3E8783C Offset: 0x3E8383C VA: 0x3E8783C
+755924-	private static void .cctor() { }
+755925-}
+755926-
+755927-// Namespace: VContainer.Unity
+755928-[Serializable]
+755929-public struct ParentReference : ISerializationCallbackReceiver // TypeDefIndex: 14105
+755930-{
+755931-	// Fields
+755932-	[SerializeField]
+755933-	public string TypeName; // 0x0
+755934-	public LifetimeScope Object; // 0x8
+755935-	[CompilerGenerated]
+755936-	private Type <Type>k__BackingField; // 0x10
+755937-
+755938-	// Properties
+755939-	public Type Type { get; set; }
+755940-
+755941-	// Methods
+755942-
+755943-	// RVA: -1 Offset: -1
+755944:	public static ParentReference EOHMFJFFFIN<T>() { }
+755945-	/* GenericInstMethod :
+755946-	|
+755947-	|-RVA: 0x1F424AC Offset: 0x1F3E4AC VA: 0x1F424AC
+755948:	|-ParentReference.EOHMFJFFFIN<object>
+755949-	*/
+755950-
+755951-	// RVA: 0x3E87C9C Offset: 0x3E83C9C VA: 0x3E87C9C
+755952-	private void .ctor(Type ACCIHBHMFPN) { }
+755953-
+755954-	[CompilerGenerated]
+755955-	// RVA: 0x3E87CF8 Offset: 0x3E83CF8 VA: 0x3E87CF8
+755956-	private void set_Type(Type CJNHFNHJHPE) { }
+755957-
+755958-	[IsReadOnly]
+755959-	[CompilerGenerated]
+755960-	// RVA: 0x3E87D00 Offset: 0x3E83D00 VA: 0x3E87D00
+755961-	public Type get_Type() { }
+755962-
+755963-	// RVA: 0x3E87D08 Offset: 0x3E83D08 VA: 0x3E87D08 Slot: 4
+755964-	private void UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize() { }
+755965-
+755966-	// RVA: 0x3E87D44 Offset: 0x3E83D44 VA: 0x3E87D44 Slot: 5
+755967-	private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
+755968-}
+755969-
+755970-// Namespace: 
+755971-internal sealed class BDKBBHFBHCI : OAODLKONJGO // TypeDefIndex: 14106
+755972-{
+755973-	// Fields
+755974-	public static readonly BDKBBHFBHCI LMDGPINLALE; // 0x0
+755975-
+755976-	// Methods
+755977-
+755978-	// RVA: 0x3E87E4C Offset: 0x3E83E4C VA: 0x3E87E4C
+755979-	public void .ctor() { }
+755980-
+755981-	// RVA: 0x3E87E54 Offset: 0x3E83E54 VA: 0x3E87E54
+755982-	private static void .cctor() { }
+755983-
+755984-	// RVA: 0x3E87EBC Offset: 0x3E83EBC VA: 0x3E87EBC Slot: 4
+755985-	public object BEIPGNDMANI(MNAMMGOAMHK CHEHKDFNPLN) { }
+755986-}
+755987-
+755988-// Namespace: 
+755989-internal sealed class BGBOCLACJFK : NOKONJCLDFG, IDisposable // TypeDefIndex: 14107
+755990-{
+755991-	// Fields
+755992-	private readonly IReadOnlyList<NHEHCKGJALE> PJLLNHMJFAA; // 0x10
+755993-	private readonly LOBJODEILDI DMCHKCIPDIH; // 0x18
+755994-	private bool AOINBEFLBJA; // 0x20
+755995-
+755996-	// Methods
+755997-
+755998-	// RVA: 0x3E87EC4 Offset: 0x3E83EC4 VA: 0x3E87EC4 Slot: 5
+755999-	public void Dispose() { }
+756000-
+756001-	// RVA: 0x3E87ED0 Offset: 0x3E83ED0 VA: 0x3E87ED0 Slot: 4
+756002-	public bool JKEECGPKFJN() { }
+756003-
+756004-	// RVA: 0x3E85170 Offset: 0x3E81170 VA: 0x3E85170
+756005-	public void .ctor(IReadOnlyList<NHEHCKGJALE> PJLLNHMJFAA, LOBJODEILDI DMCHKCIPDIH) { }
+756006-}
+756007-
+756008-// Namespace: 
+--
+761124-	// Methods
+761125-
+761126-	// RVA: 0x2F5D64C Offset: 0x2F5964C VA: 0x2F5D64C Slot: 23
+761127-	public override void JDAPPGPGCAK() { }
+761128-
+761129-	// RVA: 0x2F5D9B8 Offset: 0x2F599B8 VA: 0x2F5D9B8 Slot: 20
+761130-	protected override bool CJPFGKDCODL(Product IPIHMPBGACB, PEIOMHGOMGI JPNMBDCKNBE, bool MLBCNNJFKMD = True) { }
+761131-
+761132-	// RVA: 0x2F5DF94 Offset: 0x2F59F94 VA: 0x2F5DF94 Slot: 12
+761133-	protected override void PJGCMKKGMGD(ProductDefinition[] OGHAICIDFCJ) { }
+761134-
+761135-	// RVA: 0x2F5E114 Offset: 0x2F5A114 VA: 0x2F5E114
+761136-	public void .ctor(FBNLMDFIPNE LJMAFPPJHCN) { }
+761137-
+761138-	// RVA: 0x2F5E184 Offset: 0x2F5A184 VA: 0x2F5E184 Slot: 15
+761139-	protected override void OOKCMLLKBBP(bool DPAHLILEOEJ) { }
+761140-}
+761141-
+761142-// Namespace: 
+761143-public interface FBNLMDFIPNE // TypeDefIndex: 14232
+761144-{
+761145-	// Properties
+761146-	public abstract MJPLIICMMGK MBPMLMMBLDG { get; set; }
+761147-
+761148-	// Methods
+761149-
+761150-	// RVA: -1 Offset: -1 Slot: 0
+761151-	public abstract MJPLIICMMGK JONCBEPKIPJ();
+761152-
+761153-	// RVA: -1 Offset: -1 Slot: 1
+761154:	public abstract FEFHGAHGKBK EOHMFJFFFIN(DGGBFKNKEAH NFECGHMPEJG);
+761155-
+761156-	// RVA: -1 Offset: -1 Slot: 2
+761157-	public abstract void ELBNEMOFKOM(MJPLIICMMGK CJNHFNHJHPE);
+761158-}
+761159-
+761160-// Namespace: 
+761161-public class PABDDHCGGID // TypeDefIndex: 14233
+761162-{
+761163-	// Fields
+761164-	[CompilerGenerated]
+761165-	private IKDJCPOJFNM <KGGMDODBEMF>k__BackingField; // 0x10
+761166-	[CompilerGenerated]
+761167-	private bool <IONHCJGNJFK>k__BackingField; // 0x14
+761168-	[CompilerGenerated]
+761169-	private int <CNDIGADHGMB>k__BackingField; // 0x18
+761170-	[CompilerGenerated]
+761171-	private List<string> <DGKCPIIANCF>k__BackingField; // 0x20
+761172-	[CompilerGenerated]
+761173-	private Nullable<long> <FHEOHJBNKPO>k__BackingField; // 0x28
+761174-
+761175-	// Properties
+761176-	public IKDJCPOJFNM AFMMNEIECOK { get; set; }
+761177-	public bool KOFPPABPFJI { get; set; }
+761178-	public int DPMBDJGAKEP { get; set; }
+761179-	public List<string> PPOHBBJFABG { get; set; }
+761180-	public Nullable<long> DHCEAPMKIHI { get; set; }
+761181-
+761182-	// Methods
+761183-
+761184-	[CompilerGenerated]
+761185-	// RVA: 0x2F5E334 Offset: 0x2F5A334 VA: 0x2F5E334
+761186-	public void CFECNJKDMPA(bool CJNHFNHJHPE) { }
+761187-
+761188-	[CompilerGenerated]
+761189-	// RVA: 0x2F5E340 Offset: 0x2F5A340 VA: 0x2F5E340
+761190-	public bool LJFBJNLAOLP() { }
+761191-
+761192-	[CompilerGenerated]
+761193-	// RVA: 0x2F5E348 Offset: 0x2F5A348 VA: 0x2F5E348
+761194-	public Nullable<long> EDJBFJENDNF() { }
+761195-
+761196-	[CompilerGenerated]
+761197-	// RVA: 0x2F5E354 Offset: 0x2F5A354 VA: 0x2F5E354
+761198-	public void JJMLNJJGCHM(int CJNHFNHJHPE) { }
+761199-
+761200-	[CompilerGenerated]
+761201-	// RVA: 0x2F5E35C Offset: 0x2F5A35C VA: 0x2F5E35C
+761202-	public IKDJCPOJFNM EPLDBAMLEGF() { }
+761203-
+761204-	// RVA: 0x2F5E364 Offset: 0x2F5A364 VA: 0x2F5E364
+761205-	public void .ctor() { }
+761206-
+761207-	[CompilerGenerated]
+761208-	// RVA: 0x2F5E36C Offset: 0x2F5A36C VA: 0x2F5E36C
+761209-	public void BAODIBDNAAL(Nullable<long> CJNHFNHJHPE) { }
+761210-
+761211-	[CompilerGenerated]
+761212-	// RVA: 0x2F5E374 Offset: 0x2F5A374 VA: 0x2F5E374
+761213-	public void DPHEDCDDAPG(List<string> CJNHFNHJHPE) { }
+761214-
+--
+778760-	public void CPFNHADBALK() { }
+778761-
+778762-	[CompilerGenerated]
+778763-	// RVA: 0x1BF92EC Offset: 0x1BF52EC VA: 0x1BF92EC
+778764-	public void ONBMAPABDJF(Action CJNHFNHJHPE) { }
+778765-
+778766-	[CompilerGenerated]
+778767-	// RVA: 0x1BF9388 Offset: 0x1BF5388 VA: 0x1BF9388
+778768-	public void DNCNBLMFBJA(Action CJNHFNHJHPE) { }
+778769-
+778770-	[CompilerGenerated]
+778771-	// RVA: 0x1BF9424 Offset: 0x1BF5424 VA: 0x1BF9424
+778772-	public void IHOJLHAMHCK(Action CJNHFNHJHPE) { }
+778773-}
+778774-
+778775-// Namespace: 
+778776-public class CMKPINLHDDD : NDJKDBCGGAD // TypeDefIndex: 14729
+778777-{
+778778-	// Methods
+778779-
+778780-	// RVA: 0x1BF94C0 Offset: 0x1BF54C0 VA: 0x1BF94C0
+778781-	private void .ctor(string FAFFJMONHLD) { }
+778782-
+778783-	// RVA: 0x1BF94F8 Offset: 0x1BF54F8 VA: 0x1BF94F8
+778784-	public void CPFNHADBALK(Action DMGLGPLFJHF) { }
+778785-
+778786-	// RVA: 0x1BF9570 Offset: 0x1BF5570 VA: 0x1BF9570
+778787-	public void BFJKAPLNBOD(Action JKAKIILMNJG) { }
+778788-
+778789-	// RVA: 0x1BF95E4 Offset: 0x1BF55E4 VA: 0x1BF95E4
+778790:	public static CMKPINLHDDD EOHMFJFFFIN(string FAFFJMONHLD) { }
+778791-}
+778792-
+778793-// Namespace: 
+778794-public class OJMJDBAOJLK : IComparer<int> // TypeDefIndex: 14730
+778795-{
+778796-	// Methods
+778797-
+778798-	// RVA: 0x1BF9650 Offset: 0x1BF5650 VA: 0x1BF9650 Slot: 4
+778799-	public int Compare(int KEFILECBPMF, int BHOOMCEABGH) { }
+778800-
+778801-	// RVA: 0x1BF9680 Offset: 0x1BF5680 VA: 0x1BF9680
+778802-	public void .ctor() { }
+778803-}
+778804-
+778805-// Namespace: 
+778806-public class EONGLONLKEL<T> : IComparer<T>, IComparer // TypeDefIndex: 14731
+778807-{
+778808-	// Fields
+778809-	private readonly Comparison<T> HPHBNKMEKGC; // 0x0
+778810-
+778811-	// Methods
+778812-
+778813-	// RVA: -1 Offset: -1
+778814-	public void .ctor(Comparison<T> GOGKLMOBAFH) { }
+778815-	/* GenericInstMethod :
+778816-	|
+778817-	|-RVA: 0x2395488 Offset: 0x2391488 VA: 0x2395488
+778818-	|-EONGLONLKEL<__Il2CppFullySharedGenericType>..ctor
+778819-	*/
+778820-
+778821-	// RVA: -1 Offset: -1 Slot: 4
+778822-	public int Compare(T KEFILECBPMF, T BHOOMCEABGH) { }
+778823-	/* GenericInstMethod :
+778824-	|
+778825-	|-RVA: 0x23954B8 Offset: 0x23914B8 VA: 0x23954B8
+778826-	|-EONGLONLKEL<__Il2CppFullySharedGenericType>.Compare
+778827-	*/
+778828-
+778829-	// RVA: -1 Offset: -1 Slot: 5
+778830-	public int Compare(object PBBLNLCCPDB, object LBMENOBHBDL) { }
+778831-	/* GenericInstMethod :
+778832-	|
+778833-	|-RVA: 0x23955CC Offset: 0x23915CC VA: 0x23955CC
+778834-	|-EONGLONLKEL<__Il2CppFullySharedGenericType>.Compare
+778835-	*/
+778836-}
+778837-
+778838-// Namespace: 
+778839-[Extension]
+778840-public static class IOIJADKNJCP // TypeDefIndex: 14732
+778841-{
+778842-	// Methods
+778843-
+778844-	[Extension]
+778845-	// RVA: -1 Offset: -1
+778846-	public static T[] CEEGDEKMDOO<T>(ArraySegment<T> AEAMAIHIFKL) { }
+778847-	/* GenericInstMethod :
+778848-	|
+778849-	|-RVA: 0x1EDBED4 Offset: 0x1ED7ED4 VA: 0x1EDBED4
+778850-	|-IOIJADKNJCP.CEEGDEKMDOO<__Il2CppFullySharedGenericType>
+--
+780054-	// Properties
+780055-	private static CIABKGEDAPE.MLEFLPIIPCK<T> BPOMMMEKFJB { get; }
+780056-
+780057-	// Methods
+780058-
+780059-	// RVA: -1 Offset: -1
+780060-	private static CIABKGEDAPE.MLEFLPIIPCK<T> LPIKFHGECJO() { }
+780061-	/* GenericInstMethod :
+780062-	|
+780063-	|-RVA: 0x21D0994 Offset: 0x21CC994 VA: 0x21D0994
+780064-	|-CIABKGEDAPE<object>.LPIKFHGECJO
+780065-	*/
+780066-
+780067-	// RVA: -1 Offset: -1
+780068-	private static CIABKGEDAPE.MLEFLPIIPCK<T> FAIPMANNKAO(ConstructorInfo CEDDJLIHBAG) { }
+780069-	/* GenericInstMethod :
+780070-	|
+780071-	|-RVA: 0x21D0A50 Offset: 0x21CCA50 VA: 0x21D0A50
+780072-	|-CIABKGEDAPE<object>.FAIPMANNKAO
+780073-	*/
+780074-
+780075-	// RVA: -1 Offset: -1
+780076-	private static CIABKGEDAPE.MLEFLPIIPCK<T> DHJALDDMOCE() { }
+780077-	/* GenericInstMethod :
+780078-	|
+780079-	|-RVA: 0x21D0BF0 Offset: 0x21CCBF0 VA: 0x21D0BF0
+780080-	|-CIABKGEDAPE<object>.DHJALDDMOCE
+780081-	*/
+780082-
+780083-	// RVA: -1 Offset: -1
+780084:	public static T EOHMFJFFFIN() { }
+780085-	/* GenericInstMethod :
+780086-	|
+780087-	|-RVA: 0x21D0CC0 Offset: 0x21CCCC0 VA: 0x21D0CC0
+780088:	|-CIABKGEDAPE<object>.EOHMFJFFFIN
+780089-	*/
+780090-}
+780091-
+780092-// Namespace: 
+780093-[Extension]
+780094-public static class PKJLOKGBHMA // TypeDefIndex: 14756
+780095-{
+780096-	// Fields
+780097-	private const float BBINJHMMCAP = 0.1;
+780098-
+780099-	// Methods
+780100-
+780101-	// RVA: 0x1BFBE48 Offset: 0x1BF7E48 VA: 0x1BFBE48
+780102-	public static float LLCMBACFIKK(float MCNCLIPGMEM = 0.1, float DKJJKJHEDJM = 0.1) { }
+780103-
+780104-	[Extension]
+780105-	// RVA: 0x1BFBF20 Offset: 0x1BF7F20 VA: 0x1BFBF20
+780106-	public static float DONIEHDOAME(float IMCJLJNEMKH) { }
+780107-
+780108-	[Extension]
+780109-	// RVA: 0x1BFBF30 Offset: 0x1BF7F30 VA: 0x1BFBF30
+780110-	public static float OIAIHHIBNHJ(float EJIGGKOCKMA) { }
+780111-
+780112-	// RVA: 0x1BFBE74 Offset: 0x1BF7E74 VA: 0x1BFBE74
+780113-	private static float IMLOPJPGPGH(float MJPEMHDHCCJ, float MCNCLIPGMEM, float DKJJKJHEDJM) { }
+780114-
+780115-	// RVA: 0x1BFBF40 Offset: 0x1BF7F40 VA: 0x1BFBF40
+780116-	public static float NFICJKHFKCM() { }
+780117-}
+780118-
+780119-// Namespace: 
+780120-[Extension]
+780121-public static class NCPLBFNFPCD // TypeDefIndex: 14757
+780122-{
+780123-	// Methods
+780124-
+780125-	[Extension]
+780126-	// RVA: 0x1BFBF60 Offset: 0x1BF7F60 VA: 0x1BFBF60
+780127-	public static void MPJLLJKBEDI(IDisposable GNIMLDNBNML) { }
+780128-}
+780129-
+780130-// Namespace: 
+780131-private struct <PrivateImplementationDetails>.__StaticArrayInitTypeSize=1498 // TypeDefIndex: 14758
+780132-{}
+780133-
+780134-// Namespace: 
+780135-private struct <PrivateImplementationDetails>.__StaticArrayInitTypeSize=2557 // TypeDefIndex: 14759
+780136-{}
+780137-
+780138-// Namespace: 
+780139-[CompilerGenerated]
+780140-internal sealed class <PrivateImplementationDetails> // TypeDefIndex: 14760
+780141-{
+780142-	// Fields
+780143-	internal static readonly <PrivateImplementationDetails>.__StaticArrayInitTypeSize=2557 0FF1E95720748D4830D66AF30357A46B80B1EFC157DB154CDD349A66DEDB8116 = null; // 0x0
+780144-	internal static readonly <PrivateImplementationDetails>.__StaticArrayInitTypeSize=1498 C329C275F4A56FB97554E84F6C63DDBF4BE434B2D5CDDF61D59A7DAF1D535FC4 = null; // 0x9FD
+780145-}
+780146-
+780147-// Namespace: 
+780148-[Extension]
