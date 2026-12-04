@@ -1,0 +1,43 @@
+========== PHASE 6 SUMMARY ==========
+
+=== Damage candidates ===
+2265 /root/SF2-ReverseEngineering/output/phase6/reports/damage-method-candidates.tsv
+
+=== Selected targets ===
+151 /root/SF2-ReverseEngineering/output/phase6/reports/phase6-targets.tsv
+
+=== Exported native analysis ===
+66687 /root/SF2-ReverseEngineering/output/phase6/native/phase6-native-analysis.txt
+
+=== Unresolved addresses ===
+0 /root/SF2-ReverseEngineering/output/phase6/native/unresolved-addresses.txt
+
+=== Call-chain matches ===
+0 /root/SF2-ReverseEngineering/output/phase6/reports/damage-callchain-hits.txt
+
+=== Ghidra export log ===
+INFO  Disassembled  1399 K (ConsoleTaskMonitor)  
+INFO  Disassembled  1400 K (ConsoleTaskMonitor)  
+INFO  Disassembled  1401 K (ConsoleTaskMonitor)  
+INFO  Disassembled  1403 K (ConsoleTaskMonitor)  
+INFO  Disassembled  1405 K (ConsoleTaskMonitor)  
+INFO  Disassembled  1406 K (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PreFight$$ViewerDisplayDamage (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.RaidDamageResultContent$$.ctor (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.RaidDamageResultContent$$HCIIGPFJFDO (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.HitsLogRulesSettings$$.ctor (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.HitsLogRulesSettings$$get_WriteStyle (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.HitsLogRulesSettings$$set_WriteAll (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.HitsLogRulesSettings$$set_WriteStyle (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.LogRulesSettings$$get_Hits (ConsoleTaskMonitor)  
+INFO  Function Core.Configs.Models.LogRulesSettings$$set_Hits (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$.ctor (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$BNBAFNOBOGM (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$HOPDLCBPCNB (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$IKKHECKCEJC (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$KEEOAHOAOPC (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$Render (ConsoleTaskMonitor)  
+INFO  Function Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_rectTransform (ConsoleTaskMonitor)  
+INFO  Function System.Reflection.InvalidFilterCriteriaException$$.ctor (ConsoleTaskMonitor)  
+INFO  Function System.Reflection.InvalidFilterCriteriaException$$.ctor (ConsoleTaskMonitor)  
+INFO  Function System.Reflection.InvalidFilterCriteriaException$$.ctor (ConsoleTaskMonitor)  

@@ -1,0 +1,11 @@
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/bin/Debug/net8.0/SF2Reconstruction.deps.json
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/bin/Debug/net8.0/SF2Reconstruction.dll
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/bin/Debug/net8.0/SF2Reconstruction.pdb
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.GeneratedMSBuildEditorConfig.editorconfig
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.AssemblyInfoInputs.cache
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.AssemblyInfo.cs
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.csproj.CoreCompileInputs.cache
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.dll
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/refint/SF2Reconstruction.dll
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/SF2Reconstruction.pdb
+/app/applet/SF2-ReverseEngineering/output/phase6/cs-reconstruction/obj/Debug/net8.0/ref/SF2Reconstruction.dll

@@ -1,0 +1,384 @@
+5:FUNCTION: Nekki.SF2.GUI.Fight.ComboModel$$CreateCritical
+6:ENTRY: 0342ce98
+7:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ComboModel$$CreateCritical(void)
+24:--- DECOMPILER OUTPUT ---
+481:FUNCTION: Nekki.SF2.GUI.Fight.ScreenModel$$ShowCritical
+482:ENTRY: 0365dab4
+483:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ScreenModel$$ShowCritical(void)
+519:--- DECOMPILER OUTPUT ---
+9745:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$get_WriteDamage
+9746:ENTRY: 03327ed0
+9747:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$get_WriteDamage(void)
+9752:--- DECOMPILER OUTPUT ---
+9765:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$set_WriteDamage
+9766:ENTRY: 03327ed8
+9767:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$set_WriteDamage(void)
+9773:--- DECOMPILER OUTPUT ---
+9787:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_HealthBarSpriteName
+9788:ENTRY: 036206c0
+9789:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_HealthBarSpriteName(void)
+9794:--- DECOMPILER OUTPUT ---
+9807:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_RaidHealthBarSpriteName
+9808:ENTRY: 03620560
+9809:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_RaidHealthBarSpriteName(void)
+9814:--- DECOMPILER OUTPUT ---
+9827:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$set_HealthBarSpriteName
+9828:ENTRY: 0361fd10
+9829:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$set_HealthBarSpriteName(void)
+9834:--- DECOMPILER OUTPUT ---
+9865:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$set_RaidHealthBarSpriteName
+9866:ENTRY: 0361fd08
+9867:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$set_RaidHealthBarSpriteName(void)
+9872:--- DECOMPILER OUTPUT ---
+9903:FUNCTION: Mono.Globalization.Unicode.MSCompatUnicodeTable$$BuildTailoringTables
+9904:ENTRY: 02e3c6d8
+9905:SIGNATURE: undefined Mono.Globalization.Unicode.MSCompatUnicodeTable$$BuildTailoringTables(void)
+9909:--- DECOMPILER OUTPUT ---
+10338:FUNCTION: Mono.Security.X509.X509Extension$$get_Critical
+10339:ENTRY: 02e23634
+10340:SIGNATURE: undefined Mono.Security.X509.X509Extension$$get_Critical(void)
+10345:--- DECOMPILER OUTPUT ---
+10358:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$.ctor
+10359:ENTRY: 01e3feec
+10360:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$.ctor(void)
+10365:--- DECOMPILER OUTPUT ---
+10391:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$ECMFKBCDFJP
+10392:ENTRY: 01e3f930
+10393:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$ECMFKBCDFJP(void)
+10408:--- DECOMPILER OUTPUT ---
+10552:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$Error
+10553:ENTRY: 01e3fc08
+10554:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$Error(void)
+10592:--- DECOMPILER OUTPUT ---
+11202:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$Exception
+11203:ENTRY: 01e3fa6c
+11204:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$Exception(void)
+11208:--- DECOMPILER OUTPUT ---
+11316:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$GIENGNEGHPJ
+11317:ENTRY: 01e3f960
+11318:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$GIENGNEGHPJ(void)
+11322:--- DECOMPILER OUTPUT ---
+11459:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$IKKABGMNJEI
+11460:ENTRY: 01e3fc94
+11461:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$IKKABGMNJEI(void)
+11614:--- DECOMPILER OUTPUT ---
+11722:FUNCTION: Nekki.SF2.GUI.CriticalErrorDialog$$get_Instance
+11723:ENTRY: 01e3fac4
+11724:SIGNATURE: undefined Nekki.SF2.GUI.CriticalErrorDialog$$get_Instance(void)
+11808:--- DECOMPILER OUTPUT ---
+12461:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$SetHitBarValue
+12462:ENTRY: 03620374
+12463:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$SetHitBarValue(void)
+12471:--- DECOMPILER OUTPUT ---
+12603:FUNCTION: System.Net.NetEventSource$$CriticalFailure
+12604:ENTRY: 03b5d020
+12605:SIGNATURE: undefined System.Net.NetEventSource$$CriticalFailure(void)
+12639:--- DECOMPILER OUTPUT ---
+12960:FUNCTION: System.Reflection.MethodBase$$get_IsSecurityCritical
+12961:ENTRY: 02f04d40
+12962:SIGNATURE: undefined System.Reflection.MethodBase$$get_IsSecurityCritical(void)
+12975:--- DECOMPILER OUTPUT ---
+12996:FUNCTION: System.Reflection.RuntimeConstructorInfo$$get_IsSecurityCritical
+12997:ENTRY: 02f1484c
+12998:SIGNATURE: undefined System.Reflection.RuntimeConstructorInfo$$get_IsSecurityCritical(void)
+13003:--- DECOMPILER OUTPUT ---
+13016:FUNCTION: System.Reflection.RuntimeMethodInfo$$get_IsSecurityCritical
+13017:ENTRY: 02f13e00
+13018:SIGNATURE: undefined System.Reflection.RuntimeMethodInfo$$get_IsSecurityCritical(void)
+13023:--- DECOMPILER OUTPUT ---
+13036:FUNCTION: System.Runtime.ConstrainedExecution.CriticalFinalizerObject$$.ctor
+13037:ENTRY: 02ef653c
+13038:SIGNATURE: undefined System.Runtime.ConstrainedExecution.CriticalFinalizerObject$$.ctor(void)
+13043:--- DECOMPILER OUTPUT ---
+13056:FUNCTION: System.Runtime.ConstrainedExecution.CriticalFinalizerObject$$Finalize
+13057:ENTRY: 02ef8808
+13058:SIGNATURE: undefined System.Runtime.ConstrainedExecution.CriticalFinalizerObject$$Finalize(void)
+13063:--- DECOMPILER OUTPUT ---
+13076:FUNCTION: System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension$$.ctor
+13077:ENTRY: 03b0ad08
+13078:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension$$.ctor(void)
+13139:--- DECOMPILER OUTPUT ---
+13223:FUNCTION: System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension$$.ctor
+13224:ENTRY: 03b0c7c4
+13225:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509BasicConstraintsExtension$$.ctor(void)
+13229:--- DECOMPILER OUTPUT ---
+13737:FUNCTION: System.Security.Cryptography.X509Certificates.X509EnhancedKeyUsageExtension$$.ctor
+13738:ENTRY: 03b0adf0
+13739:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509EnhancedKeyUsageExtension$$.ctor(void)
+13743:--- DECOMPILER OUTPUT ---
+13821:FUNCTION: System.Security.Cryptography.X509Certificates.X509EnhancedKeyUsageExtension$$.ctor
+13822:ENTRY: 03b18d64
+13823:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509EnhancedKeyUsageExtension$$.ctor(void)
+13827:--- DECOMPILER OUTPUT ---
+14195:FUNCTION: System.Security.Cryptography.X509Certificates.X509Extension$$.ctor
+14196:ENTRY: 03b1944c
+14197:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509Extension$$.ctor(void)
+14201:--- DECOMPILER OUTPUT ---
+14217:FUNCTION: System.Security.Cryptography.X509Certificates.X509Extension$$get_Critical
+14218:ENTRY: 03b19470
+14219:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509Extension$$get_Critical(void)
+14224:--- DECOMPILER OUTPUT ---
+14237:FUNCTION: System.Security.Cryptography.X509Certificates.X509Extension$$set_Critical
+14238:ENTRY: 03b19478
+14239:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509Extension$$set_Critical(void)
+14245:--- DECOMPILER OUTPUT ---
+14260:FUNCTION: System.Security.Cryptography.X509Certificates.X509KeyUsageExtension$$.ctor
+14261:ENTRY: 03b0aed8
+14262:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509KeyUsageExtension$$.ctor(void)
+14266:--- DECOMPILER OUTPUT ---
+14337:FUNCTION: System.Security.Cryptography.X509Certificates.X509KeyUsageExtension$$.ctor
+14338:ENTRY: 03b19af0
+14339:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509KeyUsageExtension$$.ctor(void)
+14343:--- DECOMPILER OUTPUT ---
+14405:FUNCTION: System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor
+14406:ENTRY: 03b0afc0
+14407:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor(void)
+14411:--- DECOMPILER OUTPUT ---
+14477:FUNCTION: System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor
+14478:ENTRY: 03b1a600
+14479:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor(void)
+14483:--- DECOMPILER OUTPUT ---
+15276:FUNCTION: System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor
+15277:ENTRY: 03b1a84c
+15278:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor(void)
+15282:--- DECOMPILER OUTPUT ---
+16015:FUNCTION: System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor
+16016:ENTRY: 03b1aaa8
+16017:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor(void)
+16021:--- DECOMPILER OUTPUT ---
+16668:FUNCTION: System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor
+16669:ENTRY: 03b0fd50
+16670:SIGNATURE: undefined System.Security.Cryptography.X509Certificates.X509SubjectKeyIdentifierExtension$$.ctor(void)
+16674:--- DECOMPILER OUTPUT ---
+17374:FUNCTION: System.Threading.Thread$$BeginCriticalRegion
+17375:ENTRY: 03036a3c
+17376:SIGNATURE: undefined System.Threading.Thread$$BeginCriticalRegion(void)
+17380:--- DECOMPILER OUTPUT ---
+17776:FUNCTION: System.Threading.Thread$$EndCriticalRegion
+17777:ENTRY: 03037030
+17778:SIGNATURE: undefined System.Threading.Thread$$EndCriticalRegion(void)
+17782:--- DECOMPILER OUTPUT ---
+17820:FUNCTION: UniRx.Async.AsyncUnityEventHandler$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+17821:ENTRY: 03bceabc
+17822:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+17862:--- DECOMPILER OUTPUT ---
+17910:FUNCTION: UniRx.Async.AsyncUnityEventHandler<Vector2>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+17911:ENTRY: 02bf3198
+17912:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<Vector2>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+17952:--- DECOMPILER OUTPUT ---
+18000:FUNCTION: UniRx.Async.AsyncUnityEventHandler<__Il2CppFullySharedGenericType>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18001:ENTRY: 02bf4094
+18002:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<__Il2CppFullySharedGenericType>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18074:--- DECOMPILER OUTPUT ---
+18127:FUNCTION: UniRx.Async.AsyncUnityEventHandler<bool>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18128:ENTRY: 02bf1164
+18129:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<bool>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18169:--- DECOMPILER OUTPUT ---
+18217:FUNCTION: UniRx.Async.AsyncUnityEventHandler<float>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18218:ENTRY: 02bf2990
+18219:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<float>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18259:--- DECOMPILER OUTPUT ---
+18307:FUNCTION: UniRx.Async.AsyncUnityEventHandler<int>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18308:ENTRY: 02bf1940
+18309:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<int>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18349:--- DECOMPILER OUTPUT ---
+18397:FUNCTION: UniRx.Async.AsyncUnityEventHandler<object>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18398:ENTRY: 02bf215c
+18399:SIGNATURE: undefined UniRx.Async.AsyncUnityEventHandler<object>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18439:--- DECOMPILER OUTPUT ---
+18487:FUNCTION: UniRx.Async.UniTaskCompletionSource$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18488:ENTRY: 03bc8104
+18489:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+18697:--- DECOMPILER OUTPUT ---
+18903:FUNCTION: UniRx.Async.UniTaskCompletionSource<AsyncUnit>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+18904:ENTRY: 02bab010
+18905:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<AsyncUnit>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+19113:--- DECOMPILER OUTPUT ---
+19322:FUNCTION: UniRx.Async.UniTaskCompletionSource<Unit>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+19323:ENTRY: 02badd08
+19324:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<Unit>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+19532:--- DECOMPILER OUTPUT ---
+19740:FUNCTION: UniRx.Async.UniTaskCompletionSource<ValueTuple<bool,-AsyncUnit>>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+19741:ENTRY: 02baa718
+19742:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<ValueTuple<bool,-AsyncUnit>>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+19950:--- DECOMPILER OUTPUT ---
+20161:FUNCTION: UniRx.Async.UniTaskCompletionSource<ValueTuple<bool,-ValueTuple<bool,-AsyncUnit>>>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+20162:ENTRY: 02ba9e18
+20163:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<ValueTuple<bool,-ValueTuple<bool,-AsyncUnit>>>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+20371:--- DECOMPILER OUTPUT ---
+20583:FUNCTION: UniRx.Async.UniTaskCompletionSource<__Il2CppFullySharedGenericType>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+20584:ENTRY: 02bae870
+20585:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<__Il2CppFullySharedGenericType>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+20827:--- DECOMPILER OUTPUT ---
+21105:FUNCTION: UniRx.Async.UniTaskCompletionSource<bool>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+21106:ENTRY: 02bab910
+21107:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<bool>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+21315:--- DECOMPILER OUTPUT ---
+21523:FUNCTION: UniRx.Async.UniTaskCompletionSource<float>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+21524:ENTRY: 02bad408
+21525:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<float>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+21733:--- DECOMPILER OUTPUT ---
+21941:FUNCTION: UniRx.Async.UniTaskCompletionSource<int>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+21942:ENTRY: 02bac20c
+21943:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<int>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+22151:--- DECOMPILER OUTPUT ---
+22359:FUNCTION: UniRx.Async.UniTaskCompletionSource<object>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted
+22360:ENTRY: 02bacb04
+22361:SIGNATURE: undefined UniRx.Async.UniTaskCompletionSource<object>$$System.Runtime.CompilerServices.ICriticalNotifyCompletion.UnsafeOnCompleted(void)
+22569:--- DECOMPILER OUTPUT ---
+22779:FUNCTION: UniWebViewLogger$$Critical
+22780:ENTRY: 03f5f334
+22781:SIGNATURE: undefined UniWebViewLogger$$Critical(void)
+22787:--- DECOMPILER OUTPUT ---
+23491:FUNCTION: Nekki.SF2.GUI.Fight.PreFight$$ViewerDisplayDamage
+23492:ENTRY: 030fc7f8
+23493:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PreFight$$ViewerDisplayDamage(void)
+23534:--- DECOMPILER OUTPUT ---
+23541:FUNCTION: Nekki.SF2.GUI.Fight.RaidDamageResultContent$$.ctor
+23542:ENTRY: 034abac0
+23543:SIGNATURE: undefined Nekki.SF2.GUI.Fight.RaidDamageResultContent$$.ctor(void)
+23579:--- DECOMPILER OUTPUT ---
+23627:FUNCTION: Nekki.SF2.GUI.Fight.RaidDamageResultContent$$HCIIGPFJFDO
+23628:ENTRY: 034abb44
+23629:SIGNATURE: undefined Nekki.SF2.GUI.Fight.RaidDamageResultContent$$HCIIGPFJFDO(void)
+23738:--- DECOMPILER OUTPUT ---
+24055:FUNCTION: Nekki.SF2.GUI.Fight.RaidDamageResultContent$$Init
+24056:ENTRY: 034abcec
+24057:SIGNATURE: undefined Nekki.SF2.GUI.Fight.RaidDamageResultContent$$Init(void)
+24061:--- DECOMPILER OUTPUT ---
+24380:FUNCTION: Nekki.SF2.GUI.Fight.RaidDamageResultContent$$OnButtonOkClick
+24381:ENTRY: 034abedc
+24382:SIGNATURE: undefined Nekki.SF2.GUI.Fight.RaidDamageResultContent$$OnButtonOkClick(void)
+24386:--- DECOMPILER OUTPUT ---
+24522:FUNCTION: Nekki.SF2.GUI.Fight.ViewerFight$$DisplayDamage
+24523:ENTRY: 036bee30
+24524:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ViewerFight$$DisplayDamage(void)
+24528:--- DECOMPILER OUTPUT ---
+24671:FUNCTION: Nekki.SF2.GUI.Fight.PreFight$$SetHealthBarVisible
+24672:ENTRY: 030fc634
+24673:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PreFight$$SetHealthBarVisible(void)
+24677:--- DECOMPILER OUTPUT ---
+24684:FUNCTION: Nekki.SF2.GUI.Fight.ScreenModel$$SetHealthBarVisible
+24685:ENTRY: 0365db38
+24686:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ScreenModel$$SetHealthBarVisible(void)
+24690:--- DECOMPILER OUTPUT ---
+33450:FUNCTION: Nekki.SF2.GUI.Fight.ViewerFight$$SetHealthBarVisible
+33451:ENTRY: 036be38c
+33452:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ViewerFight$$SetHealthBarVisible(void)
+33456:--- DECOMPILER OUTPUT ---
+42205:FUNCTION: Nekki.SF2.GUI.Fight.ScreenModel$$CallEventBlockHit
+42206:ENTRY: 0365edd4
+42207:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ScreenModel$$CallEventBlockHit(void)
+42211:--- DECOMPILER OUTPUT ---
+42668:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$.ctor
+42669:ENTRY: 03327ef8
+42670:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$.ctor(void)
+42675:--- DECOMPILER OUTPUT ---
+42688:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$get_WriteAll
+42689:ENTRY: 03327ebc
+42690:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$get_WriteAll(void)
+42694:--- DECOMPILER OUTPUT ---
+42707:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$get_WriteStyle
+42708:ENTRY: 03327ee4
+42709:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$get_WriteStyle(void)
+42714:--- DECOMPILER OUTPUT ---
+42727:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$set_WriteAll
+42728:ENTRY: 03327ec4
+42729:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$set_WriteAll(void)
+42735:--- DECOMPILER OUTPUT ---
+42749:FUNCTION: Core.Configs.Models.HitsLogRulesSettings$$set_WriteStyle
+42750:ENTRY: 03327eec
+42751:SIGNATURE: undefined Core.Configs.Models.HitsLogRulesSettings$$set_WriteStyle(void)
+42757:--- DECOMPILER OUTPUT ---
+42771:FUNCTION: Core.Configs.Models.LogRulesSettings$$get_Hits
+42772:ENTRY: 034a1194
+42773:SIGNATURE: undefined Core.Configs.Models.LogRulesSettings$$get_Hits(void)
+42778:--- DECOMPILER OUTPUT ---
+42791:FUNCTION: Core.Configs.Models.LogRulesSettings$$set_Hits
+42792:ENTRY: 034a119c
+42793:SIGNATURE: undefined Core.Configs.Models.LogRulesSettings$$set_Hits(void)
+42798:--- DECOMPILER OUTPUT ---
+42829:FUNCTION: Nekki.SF2.GUI.Dialogs.Raids.RaidPlayersRoll$$ShowNotEnoughDamageHint_ForPlayer
+42830:ENTRY: 03581154
+42831:SIGNATURE: undefined Nekki.SF2.GUI.Dialogs.Raids.RaidPlayersRoll$$ShowNotEnoughDamageHint_ForPlayer(void)
+42835:--- DECOMPILER OUTPUT ---
+43472:FUNCTION: Nekki.SF2.GUI.Dialogs.Raids.RaidViewCell$$ShowDamageHint
+43473:ENTRY: 036af5bc
+43474:SIGNATURE: undefined Nekki.SF2.GUI.Dialogs.Raids.RaidViewCell$$ShowDamageHint(void)
+43478:--- DECOMPILER OUTPUT ---
+44343:FUNCTION: Nekki.SF2.GUI.Dialogs.Raids.RaidViewContainer$$ShowNotEnoughDamageHint
+44344:ENTRY: 031e2564
+44345:SIGNATURE: undefined Nekki.SF2.GUI.Dialogs.Raids.RaidViewContainer$$ShowNotEnoughDamageHint(void)
+44349:--- DECOMPILER OUTPUT ---
+45425:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$.ctor
+45426:ENTRY: 03620568
+45427:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$.ctor(void)
+45466:--- DECOMPILER OUTPUT ---
+45507:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$ABOIEFEPBBF
+45508:ENTRY: 0361fd7c
+45509:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$ABOIEFEPBBF(void)
+45513:--- DECOMPILER OUTPUT ---
+45929:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$BBEJMLOCNNM
+45930:ENTRY: 03620264
+45931:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$BBEJMLOCNNM(void)
+45935:--- DECOMPILER OUTPUT ---
+46101:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$BNBAFNOBOGM
+46102:ENTRY: 03620510
+46103:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$BNBAFNOBOGM(void)
+46126:--- DECOMPILER OUTPUT ---
+46151:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$CJBJILOKLDI
+46152:ENTRY: 0361f9b0
+46153:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$CJBJILOKLDI(void)
+46157:--- DECOMPILER OUTPUT ---
+46222:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$DefineLevelNumber
+46223:ENTRY: 0361fa3c
+46224:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$DefineLevelNumber(void)
+46228:--- DECOMPILER OUTPUT ---
+46266:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$HOPDLCBPCNB
+46267:ENTRY: 036205f8
+46268:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$HOPDLCBPCNB(void)
+46321:--- DECOMPILER OUTPUT ---
+46379:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$IKKHECKCEJC
+46380:ENTRY: 03620454
+46381:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$IKKHECKCEJC(void)
+46411:--- DECOMPILER OUTPUT ---
+46452:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$Init
+46453:ENTRY: 03620388
+46454:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$Init(void)
+46458:--- DECOMPILER OUTPUT ---
+46876:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$JCCAPMJPHOM
+46877:ENTRY: 0361fb5c
+46878:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$JCCAPMJPHOM(void)
+46882:--- DECOMPILER OUTPUT ---
+46973:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$KEEOAHOAOPC
+46974:ENTRY: 036204c0
+46975:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$KEEOAHOAOPC(void)
+46998:--- DECOMPILER OUTPUT ---
+47023:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$ONHOMNIFFEN
+47024:ENTRY: 0361f804
+47025:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$ONHOMNIFFEN(void)
+47029:--- DECOMPILER OUTPUT ---
+47155:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$PHLFFKHKCMD
+47156:ENTRY: 0361fac4
+47157:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$PHLFFKHKCMD(void)
+47161:--- DECOMPILER OUTPUT ---
+47329:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$Render
+47330:ENTRY: 036203a4
+47331:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$Render(void)
+47378:--- DECOMPILER OUTPUT ---
+47415:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$SetValBarValue
+47416:ENTRY: 0361fb48
+47417:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$SetValBarValue(void)
+47421:--- DECOMPILER OUTPUT ---
+47517:FUNCTION: Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_rectTransform
+47518:ENTRY: 0361fd18
+47519:SIGNATURE: undefined Nekki.SF2.GUI.Fight.PlayerLifeBar$$get_rectTransform(void)
+47547:--- DECOMPILER OUTPUT ---
+47980:FUNCTION: Nekki.SF2.GUI.Fight.ScreenModel$$SetLockLifeUpdate
+47981:ENTRY: 0365d9e8
+47982:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ScreenModel$$SetLockLifeUpdate(void)
+47986:--- DECOMPILER OUTPUT ---
+57339:FUNCTION: Nekki.SF2.GUI.Fight.ViewerFight$$SetLockLifeUpdate
+57340:ENTRY: 036bea7c
+57341:SIGNATURE: undefined Nekki.SF2.GUI.Fight.ViewerFight$$SetLockLifeUpdate(void)
+57345:--- DECOMPILER OUTPUT ---
